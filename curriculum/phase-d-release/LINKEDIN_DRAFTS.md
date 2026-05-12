@@ -6,23 +6,30 @@
 
 ---
 
-## Post 27 · The curriculum exists
+## Post 27 · The curriculum + drill harness exist
 
-*[Post ships after Phase C pilot Week 1 — students onboarded, before any results.]*
+*[Updated 2026-05-12 to reflect that both `closer-curriculum` and `closer-sparring` are PUBLIC as of today. Original "after Phase C Week 1" framing replaced with "shipping the methodology + working drill harness now; pilot pending."]*
 
 Most sales pedagogy collapses three different things into one blur: what closes a single deal, what builds a top-decile career, and what's empirically true about persuasion.
 
 The collapse is the reason the field is mostly folklore.
 
-I've spent eight weeks building a curriculum that keeps them separate.
+Over the past few weeks I built a curriculum that keeps them separate.
 
 Closer Curriculum: a ten-stage behavioral-mechanics pedagogy built on top of the Closing Evidence Atlas (the Bayesian meta-analysis of 35 closing techniques I published earlier this year).
 
-Seven mastery layers. Five primary tracks. 16 source extractions. Pre-registered methodology. Atlas-governed technique inventory.
+Seven mastery layers. Five primary tracks. Sixteen schema-compliant source extractions. Atlas-governed technique inventory — six of the most-taught closing moves are flagged untested-in-database and routed to recognition-only drills. Two more carry replication concerns.
 
-N=3 pilot starts this week.
+Shipped alongside: Closer Sparring — a drill harness with fifteen schema-tagged buyer personas. Pick a buyer. Pre-register the technique you intend to deploy. Run the conversation. Get a scorecard against the Stage-4 rubric: delivery cleanness × recognition correctness × persona-response match. Contraindicated deployments flagged red.
 
-The substrate is open: github.com/Moranetz/closer-curriculum.
+Status: pre-release. N=3 pilot pending.
+
+Both repos are open. The empirical substrate, the pedagogy, the drill harness — receipts only.
+
+github.com/Moranetz/closer-curriculum
+github.com/Moranetz/closer-sparring
+
+If you teach `assumptive close` or `feel-felt-found` as proven, the question isn't whether they work in your one deal. It's whether your evidence base goes past that.
 
 ---
 
