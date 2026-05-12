@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Raw source PDFs / audio (per RESEARCH_METHODOLOGY.md §7.3 — too large for git, local-only)
+sources/
+*.pdf
+*.mp3
+*.m4a
+*.wav
+
+# Per-student ledger contents (PRIVACY — never commit per ledger/SCHEMA.md §4)
+curriculum/ledger/deals/
+
+# Pilot data (PRIVACY — student-local until aggregated consent)
+pilot/aggregates/raw/
+
+# Build artifacts
+node_modules/
+dist/
+build/
+.next/
+
+# Environment
+.env
+.env.local

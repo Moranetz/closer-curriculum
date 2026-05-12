@@ -1,0 +1,55 @@
+# Closer Curriculum Outcome Ledger — per-deal template
+# Copy this file to deals/{deal_id}.yaml and edit.
+# Pre-registered block is LOCKED at deal open — never edit after.
+
+deal_id: ""                                  # kebab-case, e.g., acme-corp-2026-q2
+opened_date: ""                              # ISO date
+substrate_choice: ""                         # 1 own-product | 2 partner | 3 contract | 4 charity
+buyer_persona_id: ""                         # match from PERSONAS.md, or "novel-{tag}"
+
+pre_registered:                              # LOCK AT OPEN — never edit
+  forecast_close_probability: 0.0            # 0.05 granularity
+  forecast_close_date: ""                    # ISO date
+  forecast_deal_value: 0                     # USD
+  forecast_cycle_days: 0
+  expected_techniques_deployed: []           # [taxonomy_ids from Atlas]
+  expected_decision_criterion_primary: ""    # one phrase
+  expected_stakeholder_count: 0
+  expected_objections: []                    # [price, timing, authority, status-quo, other...]
+  hypothesis_under_test: ""                  # one sentence
+  pre_registration_timestamp: ""             # ISO datetime
+
+calls: []                                    # append-only — never edit existing entries
+# Example call entry:
+# - call_id: discovery-1
+#   date: 2026-05-15
+#   duration_min: 30
+#   attendees:
+#     - { name: "J. Smith", role: "VP Eng (champion candidate)" }
+#   techniques_deployed: [calibrated-question, labeling, summary-close]
+#   techniques_intentional: [calibrated-question, labeling]   # didn't plan summary-close
+#   forecast_close_probability_updated: 0.30
+#   stage_transition: "open -> discovery"
+#   notes: "tested spend-authority; he passed. Champion installed."
+#   next_step_named: true
+#   next_step_date: 2026-05-22
+
+outcome:                                     # set when status changes to terminal
+  status: open                               # open | won | lost | disqualified
+  closed_date: ""
+  closed_value: 0
+  observed_cycle_days: 0
+  observed_techniques_that_worked: []
+  observed_techniques_that_backfired: []
+  observed_decision_criterion: ""
+
+postmortem:                                  # required on lost / disqualified
+  named_failure_modes: []                    # e.g., ["L3 F4 champion-without-power"]
+  counterfactual: ""                         # ≤100 words
+  pattern_observed: ""                       # confirms/contradicts/refines + pattern name
+  lessons: []                                # 1-3 specific behavior changes
+
+calibration:                                 # auto-computed at outcome
+  brier_score_close_probability: 0.0
+  forecast_vs_outcome_value_pct_off: 0.0
+  forecast_vs_outcome_cycle_days_off: 0
