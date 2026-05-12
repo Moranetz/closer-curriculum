@@ -1,0 +1,104 @@
+front,back,tags
+What is the mechanism of `fitd` (foot-in-the-door)?,"Small initial compliance creates self-perception of being a compliant person; subsequent larger request is harder to refuse without identity inconsistency. Behavioral: commitment-consistency + self-perception theory.",compliance fitd mechanism
+What is the Atlas prior on `fitd`?,Well-studied (Burger 1999 meta-analysis; Pascual & Guéguen 2005). But effect substantially smaller than Freedman & Fraser 1966 original; significant heterogeneity by request-similarity, request-gap, identity-relevance.,compliance fitd verdict
+What is the canonical practitioner source for `fitd`?,"Cialdini 1984 'Influence' (Commitment & Consistency chapter); also Hopkins 1980, Sandler 1996.",compliance fitd source
+What is the primary failure mode of `fitd`?,"Reverse-causation: in commercial repeat-game contexts, the small ask itself can poison the target if perceived as transactional. Atlas tags it well-studied; Burger 1999 flags heterogeneity.",compliance fitd failure
+What is the mechanism of `ditf` (door-in-the-face)?,"Large initial request creates perception of concession when retreating to target; reciprocity norm activated. Behavioral: perceptual contrast + reciprocity-of-concessions.",compliance ditf mechanism
+What is the Atlas prior on `ditf`?,Partially-studied (O'Keefe & Hale 1998 meta-analysis; replication concerns; effect size modest and condition-dependent).,compliance ditf verdict
+What is the canonical practitioner source for `ditf`?,Cialdini 1984; Voss 2016 uses it as 'extreme anchor' in negotiation.,compliance ditf source
+What is the primary failure mode of `ditf`?,"Initial request must be plausible enough to not insult; if absurd, the technique reads as manipulation and damages rapport. Concession must arrive close in time.",compliance ditf failure
+What is the mechanism of `lowball`?,Initial small commitment binds participant; raised price after commitment is harder to refuse than same price offered initially. Behavioral: commitment-consistency exploited via post-commitment cost reveal.,compliance lowball mechanism
+What is the Atlas prior on `lowball`?,Partially-studied (Cialdini et al. 1978; Burger & Petty 1981). Most lab-replicated of the high-pressure compliance moves.,compliance lowball verdict
+What is the primary failure mode of `lowball` in repeat-game?,"Catastrophic in repeat-game commercial contexts — the buyer experiences the post-commitment reveal as deception and remembers it at renewal. Curriculum tags ethics-flagged, route to Stage 3 only.",compliance lowball failure
+What is the mechanism of `tna` (that's-not-all)?,Sequential added bonuses before counter-offer activates reciprocity and that's-not-all anchor effect. Behavioral: incremental value-anchoring + reciprocity.,compliance tna mechanism
+What is the Atlas prior on `tna`?,Partially-studied (Burger 1986; Pollock et al. 1998). Effect heterogeneous by domain.,compliance tna verdict
+What is a contraindication for `tna`?,Buyer who reads the bonus-stack as pressure rather than value — typically procurement specialists or persuasion-knowledge-high buyers. Backfires.,compliance tna failure
+What is the mechanism of `disrupt-then-reframe` (DTR)?,Unexpected pattern disruption creates micro-confusion; reframe in same breath bypasses critical evaluation. Behavioral: cognitive-load + reframe sequencing.,compliance dtr mechanism
+What is the Atlas prior on `disrupt-then-reframe`?,Well-studied for original effect; REPLICATION CONCERNS per Carpenter 2013. Critical anti-citation.,compliance dtr verdict
+What is the failure mode of `disrupt-then-reframe`?,The Carpenter 2013 cupcake-study replication failed. Curriculum routes to Stage 3 recognition only; do not drill as deployable until Atlas-G3 verdict.,compliance dtr failure
+What is the mechanism of `reciprocity`?,"Norm of reciprocation creates obligation following unsolicited gift, favor, or concession. Behavioral: social-exchange norm + asymmetric obligation.",cialdini reciprocity mechanism
+What is the Atlas prior on `reciprocity`?,Well-studied. One of the strongest single-principle survivors in Cialdini's six.,cialdini reciprocity verdict
+What is the canonical practitioner source for `reciprocity`?,"Cialdini 1984; Sandler 1996; Voss 2016 (concession-pairing). Origin: Regan 1971, Hare Krishna airport-flower studies.",cialdini reciprocity source
+What is a contraindication for `reciprocity` in repeat-game?,Over-leveraged reciprocity (frequent gifts to same buyer) degrades into transactional perception. Best as occasional asymmetric concession.,cialdini reciprocity failure
+What is the mechanism of `scarcity`?,Loss-aversion + reactance: limited availability raises perceived value and urgency. Behavioral: prospect theory asymmetry + psychological reactance.,cialdini scarcity mechanism
+What is the Atlas prior on `scarcity`?,Well-studied. Effect robust; manufactured scarcity backfires when detected.,cialdini scarcity verdict
+What is the primary failure mode of `scarcity`?,"Manufactured scarcity (false deadlines, false stock-outs) detected by buyer = trust collapse + reactance against operator. Genuine scarcity only.",cialdini scarcity failure
+What is the mechanism of `authority`?,Heuristic deference to expertise / status reduces deliberation cost. Behavioral: source-credibility heuristic; cognitive-economy under uncertainty.,cialdini authority mechanism
+What is the Atlas prior on `authority`?,"Partially-studied. Central effect well-replicated (Milgram-era); commercial-context studies thinner. Specific-credential authority beats titular.",cialdini authority verdict
+What is a contraindication for `authority`?,Titular authority claims (impressive title only) without specific expertise = persuasion-knowledge trigger. Specificity-of-credential is the discriminator.,cialdini authority failure
+What is the mechanism of `social-proof`?,Uncertainty resolved by observing others' behavior; conformity heuristic activates. Behavioral: informational + normative social influence (Deutsch & Gerard 1955).,cialdini social-proof mechanism
+What is the Atlas prior on `social-proof`?,Well-studied. Effect robust; effectiveness depends heavily on similarity-to-observed and ambiguity-of-situation.,cialdini social-proof verdict
+What is the primary failure mode of `social-proof`?,Generic social-proof ('thousands of customers') has low specificity-effect. Named peers in same industry / role / stage carry far more weight than aggregate numbers.,cialdini social-proof failure
+What is the mechanism of `liking`?,"Affect transfer from liked source to evaluated offer; similarity activates in-group cooperative heuristics. Behavioral: affect-as-information; heuristic-systematic dual process.",cialdini liking mechanism
+What is the Atlas prior on `liking`?,Partially-studied. Central effect real; magnitude over-claimed in practitioner literature.,cialdini liking verdict
+What is the primary failure mode of `liking` in B2B?,Confusing 'warmth-of-interaction' with 'accuracy-of-other-model' — L3 F12. Liking is necessary but not sufficient; rapport ≠ understanding.,cialdini liking failure
+What is the mechanism of `commitment-consistency`?,Prior public stance creates pressure to act consistently. Behavioral: self-perception + cognitive dissonance reduction.,cialdini cc mechanism
+What is the Atlas prior on `commitment-consistency`?,Partially-studied. Public + written + effortful commitments compound the effect.,cialdini cc verdict
+What is the canonical practitioner source for `commitment-consistency`?,"Cialdini 1984; SPIN linkage questions (Rackham 1988); Sandler.",cialdini cc source
+What is the mechanism of `loss-framing`?,Asymmetric weighting of losses vs. gains; status-quo bias activated. Behavioral: prospect theory + endowment effect.,framing loss-framing mechanism
+What is the Atlas prior on `loss-framing`?,Well-studied (broad framing literature; Tversky & Kahneman 1981).,framing loss-framing verdict
+What is the canonical practitioner source for `loss-framing`?,Tversky & Kahneman 1981; Dixon & Adamson 2011 ('cost of inaction'); Cialdini 2021.,framing loss-framing source
+What is the mechanism of `gain-framing`?,Outcome-positive framing matches promotion-focus regulatory state. Behavioral: regulatory-fit.,framing gain-framing mechanism
+What is the Atlas prior on `gain-framing`?,Partially-studied. Effect heterogeneous by buyer's regulatory focus; not a universal positive.,framing gain-framing verdict
+What is the mechanism of `regulatory-fit`?,Matching buyer's regulatory focus (prevention vs. promotion) to message frame increases fluency and persuasion. Behavioral: Higgins 1997.,framing reg-fit mechanism
+What is the Atlas prior on `regulatory-fit`?,Well-studied (Higgins lab + commercial applications).,framing reg-fit verdict
+What is the mechanism of `concrete-construal`?,Psychologically-near framing matches near-construal of immediate decisions. Behavioral: Construal-Level Theory (Trope & Liberman 2010).,framing construal mechanism
+What is the Atlas prior on `concrete-construal`?,Well-studied. Robust effect in immediate-decision contexts.,framing construal verdict
+What is the mechanism of `assumptive` close?,"Default-option psychology; reframes decision from 'if' to 'which'. Behavioral: status-quo bias exploitation, but at decision moment.",close assumptive mechanism
+What is the Atlas prior on `assumptive` close?,UNTESTED-IN-DATABASE. Folklore-risk-high. Curriculum routes to Stage 3 recognition only.,close assumptive verdict
+Why does the field teach `assumptive` close?,Felt-power in delivery + occasional in-the-moment wins create confirmation-bias loops. Practitioner canon has not been Atlas-tested.,close assumptive failure
+What is the mechanism of `alternative-choice` close?,"Narrows decision space; default option reduces overwhelm. Behavioral: choice-architecture default-option effect.",close alt-choice mechanism
+What is the Atlas prior on `alternative-choice`?,UNTESTED-IN-DATABASE. Folklore-risk-high.,close alt-choice verdict
+What is the mechanism of `summary-close`?,Explicit summary of agreed value reduces decision uncertainty. Behavioral: cognitive-fluency + commitment-consistency at close moment.,close summary mechanism
+What is the Atlas prior on `summary-close`?,Partially-studied (SPIN need-payoff overlap).,close summary verdict
+What stacks well with `summary-close`?,`spin-need-payoff` (buyer-generated benefits feed the summary); `mutual-close-plan` (summary triggers MAP construction).,close summary stack
+What is the mechanism of `trial-close`?,Elicits intermediate commitment; surfaces objections early. Behavioral: micro-commitment + objection-surfacing.,close trial mechanism
+What is the Atlas prior on `trial-close`?,Partially-studied.,close trial verdict
+What is the mechanism of `takeaway` close?,Activates reactance and loss aversion; creates pursuit dynamic. Behavioral: psychological reactance + scarcity-overlap.,close takeaway mechanism
+What is the Atlas prior on `takeaway`?,"UNTESTED-IN-DATABASE under this label; scarcity-overlap evidence exists.",close takeaway verdict
+What is a contraindication for `takeaway`?,"Buyer who reads walk-away as bluff — typically procurement specialists or experienced negotiators. Requires credible BATNA to deploy.",close takeaway failure
+What is the mechanism of `ben-franklin` close?,Systematic enumeration favors seller's framing (more pros pre-loaded). Behavioral: choice-architecture + framing.,close ben-franklin mechanism
+What is the Atlas prior on `ben-franklin`?,UNTESTED-IN-DATABASE. Folklore-risk-high.,close ben-franklin verdict
+What is the mechanism of `puppy-dog` close?,Endowment effect after possession. Behavioral: prospect theory endowment effect (Kahneman et al. 1991).,close puppy-dog mechanism
+What is the Atlas prior on `puppy-dog`?,Partially-studied (endowment literature provides mechanism support).,close puppy-dog verdict
+What is the mechanism of `sharp-angle` close?,Locks objection into commitment via conditional concession. Behavioral: commitment-consistency exploitation under live pressure.,close sharp-angle mechanism
+What is the Atlas prior on `sharp-angle`?,UNTESTED-IN-DATABASE. Folklore-risk-high. Ethics-flagged in repeat-game.,close sharp-angle verdict
+What is the mechanism of `calibrated-question`?,Open-ended how/what-stem invites buyer-generated elaboration; converts no-stance to problem-solving stance. Behavioral: open-question form + autonomy preservation.,question calibrated mechanism
+What is the Atlas prior on `calibrated-question`?,Well-studied via MI/OARS literature (1500+ RCTs in motivational-interviewing).,question calibrated verdict
+What is the canonical practitioner source for `calibrated-question`?,"Voss 2016; Miller & Rollnick 2012 (MI); Rackham 1988 (SPIN implication/need-payoff is structurally calibrated).",question calibrated source
+What is the primary failure mode of `calibrated-question`?,Regression to leading-question phrasing under live pressure (L4 F13). 'Don't you think the timeline favors moving sooner?' signals as calibrated but functions as anchoring.,question calibrated failure
+What is the mechanism of `labeling` (affect labeling)?,Verbalizing emotion reduces amygdala activation (Lieberman 2007 fMRI); signals empathy. Behavioral: affect-labeling effect.,question labeling mechanism
+What is the Atlas prior on `labeling`?,Well-studied (Lieberman 2007 + replications).,question labeling verdict
+What is the primary failure mode of `labeling`?,Deployed as script ('it seems like...' 6+ times per call) — persuasion-knowledge fires; effect inverts.,question labeling failure
+What is the mechanism of `mirroring`?,"Last-3-words echo signals attention; minimal-encourager extends counterparty turn. Behavioral: minimal-encouragers from MI.",question mirroring mechanism
+What is the Atlas prior on `mirroring`?,Partially-studied. Commercial-context studies thinner than MI clinical.,question mirroring verdict
+What is the mechanism of `accusation-audit`?,"Preemptively naming buyer's likely objections inoculates against them. Behavioral: inoculation theory (McGuire 1964).",question accusation mechanism
+What is the Atlas prior on `accusation-audit`?,UNTESTED-IN-DATABASE.,question accusation verdict
+What is the mechanism of `spin-implication`?,Elicits buyer-generated cost of the problem; raises perceived problem severity. Behavioral: self-persuasion + problem-magnification.,question spin-i mechanism
+What is the Atlas prior on `spin-implication`?,Partially-studied (Rackham's IBM data; minimal independent replication).,question spin-i verdict
+What is the mechanism of `spin-need-payoff`?,Elicits buyer-generated benefits; pre-commits buyer to solution rationale. Behavioral: self-persuasion + commitment.,question spin-np mechanism
+What is the Atlas prior on `spin-need-payoff`?,Partially-studied.,question spin-np verdict
+What is the mechanism of `extreme-anchor`?,Initial number anchors counterparty's adjustment; subsequent moves measured relative to anchor. Behavioral: anchoring-and-adjustment (Tversky & Kahneman 1974).,negotiation anchor mechanism
+What is the Atlas prior on `extreme-anchor`?,Well-studied. One of the most-replicated effects in behavioral economics.,negotiation anchor verdict
+What is the mechanism of `precise-anchor`?,Precise numbers signal information; counterparty adjusts less than to round numbers. Behavioral: scale-precision-as-signal (Mason et al. 2013).,negotiation precise mechanism
+What is the Atlas prior on `precise-anchor`?,Well-studied (Mason et al. 2013).,negotiation precise verdict
+What is the mechanism of `anchor-with-range`?,Range anchors with backed-bottom outperform point anchors in collaborative negotiation. Behavioral: scale-of-acceptance signaling (Ames & Mason 2015).,negotiation range mechanism
+What is the Atlas prior on `anchor-with-range`?,Partially-studied (Ames & Mason 2015).,negotiation range verdict
+What is the mechanism of `bracketing` (Voss)?,Offers a range that brackets target; counterparty meets in middle. Behavioral: anchor-with-target-midpoint (Voss-specific framing).,negotiation bracketing mechanism
+What is the Atlas prior on `bracketing`?,UNTESTED-IN-DATABASE under this specific label.,negotiation bracketing verdict
+What is the mechanism of `feel-felt-found`?,"Validates concern (feel), then social-proof reframes (felt → found). Behavioral: empathy + social-proof composite.",objection ffx mechanism
+What is the Atlas prior on `feel-felt-found`?,UNTESTED-IN-DATABASE. Folklore-risk-high. Scripted-cliche risk.,objection ffx verdict
+What is the mechanism of `isolate-and-conquer`?,Elicits commitment that this is the ONLY objection; remove it and commitment follows. Behavioral: commitment + closing-condition isolation.,objection isolate mechanism
+What is the Atlas prior on `isolate-and-conquer`?,UNTESTED-IN-DATABASE.,objection isolate verdict
+What is the mechanism of `reverse-objection` (boomerang)?,Reframes objection as a reason to buy. Behavioral: reframing + presupposition.,objection reverse mechanism
+What is the Atlas prior on `reverse-objection`?,UNTESTED-IN-DATABASE. Folklore-risk-high. Brittle technique.,objection reverse verdict
+What is the mechanism of `silence` (strategic)?,Discomfort-with-silence pushes counterparty to fill it (often with concession or commitment). Behavioral: social-pressure-via-pause.,environment silence mechanism
+What is the Atlas prior on `silence`?,UNTESTED-IN-DATABASE.,environment silence verdict
+What is the primary failure mode of `silence`?,Broken too early (3s instead of 7s) loses the effect; held too long becomes hostile.,environment silence failure
+What is the mechanism of `mutual-close-plan` (MAP)?,"Explicit shared timeline reduces stalls; multi-threading via named stakeholders. Behavioral: commitment-consistency + accountability via written artifact.",environment map mechanism
+What is the Atlas prior on `mutual-close-plan`?,"UNTESTED-IN-DATABASE under label; commercial-data evidence (Gong/SBI) exists.",environment map verdict
+What is the mechanism of `multi-threading`?,Parallel relationships across stakeholders prevents single-point-of-failure on close. Behavioral: redundancy + champion-power-distribution.,environment multi-threading mechanism
+What is the Atlas prior on `multi-threading`?,"UNTESTED-IN-DATABASE academically; Challenger Customer (CEB 2015) commercial data strongly supports.",environment multi-threading verdict
+Which six techniques are folklore-risk-HIGH in the Atlas?,"`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`. All UNTESTED-IN-DATABASE. Stage 3 recognition only.",folklore-risk-high
+Which Atlas technique is the canonical anti-folklore citation?,"`disrupt-then-reframe` — well-studied original effect but Carpenter 2013 replication concerns. The curriculum cites both sides.",anti-folklore
+Which Atlas technique has the strongest empirical base?,"`calibrated-question` — backed by MI/OARS literature (1500+ RCTs). Closer rivals: `extreme-anchor`, `precise-anchor`, `loss-framing`, `labeling`.",strongest-evidence
