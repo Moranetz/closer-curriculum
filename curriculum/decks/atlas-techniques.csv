@@ -1,6 +1,6 @@
 front,back,tags
 What is the mechanism of `fitd` (foot-in-the-door)?,"Small initial compliance creates self-perception of being a compliant person; subsequent larger request is harder to refuse without identity inconsistency. Behavioral: commitment-consistency + self-perception theory.",compliance fitd mechanism
-What is the Atlas prior on `fitd`?,Well-studied (Burger 1999 meta-analysis; Pascual & Guéguen 2005). But effect substantially smaller than Freedman & Fraser 1966 original; significant heterogeneity by request-similarity, request-gap, identity-relevance.,compliance fitd verdict
+What is the Atlas prior on `fitd`?,"Well-studied (Burger 1999 meta-analysis; Pascual & Guéguen 2005). But effect substantially smaller than Freedman & Fraser 1966 original; significant heterogeneity by request-similarity, request-gap, identity-relevance.",compliance fitd verdict
 What is the canonical practitioner source for `fitd`?,"Cialdini 1984 'Influence' (Commitment & Consistency chapter); also Hopkins 1980, Sandler 1996.",compliance fitd source
 What is the primary failure mode of `fitd`?,"Reverse-causation: in commercial repeat-game contexts, the small ask itself can poison the target if perceived as transactional. Atlas tags it well-studied; Burger 1999 flags heterogeneity.",compliance fitd failure
 What is the mechanism of `ditf` (door-in-the-face)?,"Large initial request creates perception of concession when retreating to target; reciprocity norm activated. Behavioral: perceptual contrast + reciprocity-of-concessions.",compliance ditf mechanism
