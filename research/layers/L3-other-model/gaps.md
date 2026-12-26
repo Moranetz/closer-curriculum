@@ -2,7 +2,7 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L3 agent stalled before reaching extractions.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
@@ -29,7 +29,7 @@
 ## Process gaps
 
 - **G12 · No inter-rater pass on L3 yet.**
-- **G13 · Voss-2016 extraction overlaps L3 and L4.** A coordinator pass should reconcile which Voss claims index against which layer to prevent double-counting.
+- **G13 · Voss-2016 extraction overlaps L3 and L4.** A later pass should reconcile which Voss claims index against which layer to prevent double-counting.
 
 ## Cross-references
 

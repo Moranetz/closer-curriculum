@@ -2,7 +2,7 @@
 
 > Named ways technique-mastery fails — not the techniques themselves failing in studies (Atlas owns that), but the *operator's relationship to technique* failing. Each mode: mechanism, observable signature, downstream consequence, contraindication.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L4 agent stalled mid-write. Cross-reference `atlas-crossref.md` at this path for per-technique Atlas verdicts.
+**Status:** v0.1 — drafted 2026-05-12. Cross-reference `atlas-crossref.md` at this path for per-technique Atlas verdicts.
 
 ---
 

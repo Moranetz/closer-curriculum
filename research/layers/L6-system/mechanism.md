@@ -40,7 +40,7 @@ L6 decomposes into six primitives. Each has a definition, a measurement, a compe
 
 **Measurement.** Brier score across the rep's pipeline over a rolling 8-week window. Standard sales-ops decomposition into commit / upside / best-case maps to discrete probability bands (commit ≈90%, upside ≈70%, best-case ≈40–50%); the rep's actual close rate in each bucket is the calibration check.
 
-**Competence threshold.** ≥75% forecast accuracy over an 8-week window — per `MASTERY_CURRICULUM_PLAN.md` §4 Stage-7 gate. Equivalent to a Brier score below ~0.18 on the three-bucket discrete forecast. Top-decile sales-ops literature (forrester-2022-forecast-accuracy) reports median rep forecast accuracy at 45–55%; the 75% threshold is intentionally ambitious.
+**Competence threshold.** ≥75% forecast accuracy over an 8-week window — per the original plan §4 Stage-7 gate. Equivalent to a Brier score below ~0.18 on the three-bucket discrete forecast. Top-decile sales-ops literature (forrester-2022-forecast-accuracy) reports median rep forecast accuracy at 45–55%; the 75% threshold is intentionally ambitious.
 
 **Literature anchors.** This primitive is the **direct transfer** from the Good Judgment Project. Specifically:
 - `tetlock-gardner-2015` — the ten superforecaster commandments (granularity, frequent updating, balance under/over-confidence, distinguish degrees of doubt).
@@ -59,7 +59,7 @@ The mapping is literal. Sales forecasting is a probabilistic forecasting problem
 
 **Measurement.** Time from qualification-fail signal (no economic buyer identified, no compelling event, no decision criteria, no paper process) to CRM stage demotion or close-lost. Operationalized as days from signal to action.
 
-**Competence threshold.** Median signal-to-disqualification latency under 7 days; the rep can name two deals disqualified against revenue pressure in the current quarter (per `MASTERY_CURRICULUM_PLAN.md` Stage 7 gate). The disqualification must be against revenue pressure — disqualifying a free-lead is not the test; disqualifying a $200K deal that is genuinely a no-decision deal is.
+**Competence threshold.** Median signal-to-disqualification latency under 7 days; the rep can name two deals disqualified against revenue pressure in the current quarter (per the original plan Stage 7 gate). The disqualification must be against revenue pressure — disqualifying a free-lead is not the test; disqualifying a $200K deal that is genuinely a no-decision deal is.
 
 **Literature anchors.** `keenan-2018-gap-selling` (no-decision-as-real-competitor framing); MEDDPICC canon (`meddpicc-canon`); `weinberg-2015-new-sales` (the territory-plan removal discipline).
 
@@ -157,5 +157,5 @@ Open questions that no source in the bibliography fully addresses, parked here f
 
 - `bibliography.md` — sources cited above.
 - `failure-modes.md` — the named failure modes when each primitive is weak.
-- `MASTERY_CURRICULUM_PLAN.md` §4 Stage 7 — gate criteria operationalized.
+- the original plan §4 Stage 7 — gate criteria operationalized.
 - `closing-evidence-atlas/taxonomy/techniques.md` — L4 techniques that this layer governs the deployment of, not the execution of.

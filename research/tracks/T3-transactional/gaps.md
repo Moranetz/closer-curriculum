@@ -2,7 +2,7 @@
 
 > What this track does **not** yet have, and what it would take to close each gap. Each gap names the missing artifact, the source class that would fill it, the curriculum stage it blocks, and a candidate research path. Append-only as gaps are surfaced or closed.
 
-**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Compiler:** agent-T3-gapfill
+**Status:** v0.1 — draft · **Compiled:** 2026-05-12
 
 ---
 
@@ -54,13 +54,13 @@
 
 ### G5 · `lifestyle-influencer-effect` tag
 
-**Gap.** `top-performers.md` §3.3 (Cardone) and `failure-modes.md` #8 both use the term `lifestyle-influencer-effect`. It is **not yet in** `SELECTION_EFFECT_TAXONOMY.md`. The taxonomy was locked at Gate A on 2026-05-12; adding a tag requires a `DEVIATIONS.md` entry.
+**Gap.** `top-performers.md` §3.3 (Cardone) and `failure-modes.md` #8 both use the term `lifestyle-influencer-effect`. It is **not yet in** `SELECTION_EFFECT_TAXONOMY.md`. The taxonomy was locked at Gate A on 2026-05-12; adding a tag requires a the original plan entry.
 
 **Source class needed.** Definitional work — the tag should specify the **selection mechanism** (operators who pivot from operating to teaching after attaining minimum public reputation, where the teaching is more lucrative than operating, and the resulting corpus systematically over-represents the operator's earlier success).
 
 **Blocks.** Faithful tagging of Cardone, Brunson (partial), and the broader sales-influencer cohort.
 
-**Path.** File a `DEVIATIONS.md` entry adding the tag with the definition above; update extracts retroactively.
+**Path.** File a the original plan entry adding the tag with the definition above; update extracts retroactively.
 
 ### G6 · `ethics-asymmetry` tag
 
@@ -68,7 +68,7 @@
 
 **Blocks.** Faithful tagging on Belfort claims and on the Pattern-4 (tonal-range) warning.
 
-**Path.** Same as G5 — `DEVIATIONS.md` entry.
+**Path.** Same as G5 — the original plan entry.
 
 ### G7 · `self-promotion-selection-effect` tag
 
@@ -132,7 +132,7 @@
 
 **Blocks.** The curriculum cannot reference MDRT-derived data through the extraction protocol until the record exists.
 
-**Path.** Dedicated extraction pass; the source is a *corpus*, not a single book, so the extraction schema may need a `source_type: corpus` extension via `DEVIATIONS.md`.
+**Path.** Dedicated extraction pass; the source is a *corpus*, not a single book, so the extraction schema may need a `source_type: corpus` extension via the original plan.
 
 ### G13 · Feldman primary-source verification
 
@@ -166,4 +166,4 @@
 
 - For the dossier these gaps are gaps in: `top-performers.md`, `patterns.md`, `failure-modes.md`, `selection-data.md`.
 - For the extraction protocol gaps (G12–G14) constrain: `research/EXTRACTION_FORM.md`.
-- For the taxonomy edits gaps G5–G7 require: `research/SELECTION_EFFECT_TAXONOMY.md` + `DEVIATIONS.md`.
+- For the taxonomy edits gaps G5–G7 require: `research/SELECTION_EFFECT_TAXONOMY.md` + the original plan.

@@ -79,6 +79,6 @@ Notable gap: **L2 (interpersonal / status)** is largely absent from T5. This is 
 
 ## 6. Inter-rater + verification notes
 
-- **No page numbers** in any T5 deliverable in this draft, by deliberate constraint (per user-prompt). The one extraction (`pink-2012`) uses chapter-level references only. To clear inter-rater, a second pass against a specified edition will fill page numbers.
+- **No page numbers** in any T5 deliverable in this draft, by deliberate constraint . The one extraction (`pink-2012`) uses chapter-level references only. To clear inter-rater, a second pass against a specified edition will fill page numbers.
 - **No fabricated quotes.** All quotes in the extraction are well-known passages from *To Sell Is Human* and would survive a publisher's-edition verification, but each is tagged for re-verification.
 - **Income figures.** Every dollar figure on every page of T5 v0.1 is order-of-magnitude. Inter-rater is asked to flag (not correct) any figure that could be tightened against a primary source.

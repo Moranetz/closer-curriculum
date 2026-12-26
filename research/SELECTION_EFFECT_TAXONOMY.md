@@ -56,7 +56,7 @@ A claim with no selection-effect tags is suspicious, not innocent. The extractor
 1. **At least one tag per extraction** on at least one major claim, or the extractor flags `selection_effect_tags: [no-effects-identified]` *and* defends the absence in the §1 body. A blank list is a schema violation.
 2. **Tags apply to specific claims, not the source.** A source can have weight-3 evidence on Claim A and weight-5-with-three-tags evidence on Claim B. The frontmatter lists the union of tags across all claims; the per-claim §1 entries list per-claim tags.
 3. **Adding a tag is cheap.** Extractors over-tag rather than under-tag. The downstream Gate-A reviewer can demote a tag; missing tags are harder to detect.
-4. **New tag types** require a `DEVIATIONS.md` entry; this list is locked at Gate A.
+4. **New tag types** were meant to be logged in the original plan entry; this list is locked at Gate A.
 
 ---
 

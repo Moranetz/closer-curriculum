@@ -2,7 +2,7 @@
 
 > Named ways the other-model layer fails: the rep constructs the wrong buyer in their head and acts on it. Each mode: mechanism, observable signature, downstream consequence, contraindication. Cites L3 bibliography on disk.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L3 agent stalled mid-write.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 

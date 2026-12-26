@@ -59,7 +59,7 @@
 
 ## Notes on the bibliography
 
-- **23 sources total.** Within Marion's target range of ~25 (per MASTERY_CURRICULUM_PLAN.md §3 estimate).
+- **23 sources total.** Within Marion's target range of ~25 (per the original plan §3 estimate).
 - **Big-5 / extraversion finding is the load-bearing anti-folklore lesson at this layer.** Three primary meta-analyses (Barrick-Mount 1991, Barrick-Mount-Judge 2001) all converge: extraversion's correlation with sales performance is ≈.10–.15, conscientiousness is ≈.25. The folk theory ("you have to be an extrovert to sell") is empirically defensible only as a weak directional signal, and dominated by conscientiousness in the same datasets. The curriculum must lead with this.
 - **Vazire SOKA is the single most important paper for Layer 2 pedagogy.** It mathematically requires external feedback for self-model accuracy on observable traits. Justifies the entire blind-reviewer rubric at Stage 1 gate.
 - **Johnstone *Impro* is the single most important adjacent-domain text.** Status work is unsolved without it; the curriculum's STATUS-POSTURE primitive is unreadable without his vocabulary.

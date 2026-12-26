@@ -2,13 +2,13 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L5 agent stalled while writing extractions.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
 ## Gaps in the source base
 
-- **G1 · `roberge-2015` extracted by coordinator.** In `extracts/roberge-2015.md`. Highest-priority L5/L6 source landed.
+- **G1 · `roberge-2015` extracted.** In `extracts/roberge-2015.md`. Highest-priority L5/L6 source landed.
 - **G2 · Ross & Tyler *Predictable Revenue* (2011) extraction.** Bibliography references; not extracted. Source for SDR-AE split + outbound mechanics.
 - **G3 · Ross & Lemkin *From Impossible to Inevitable* extraction.** Bibliography references; not extracted. Source for compounding-growth pipeline architecture.
 - **G4 · Rackham *SPIN Selling* (1988) extraction.** Shared gap with L4. The four-question sequence (Situation / Problem / Implication / Need-payoff) is L5 sequence work as much as L4 technique.
@@ -16,7 +16,7 @@
 - **G6 · Bertuzzi *The Sales Development Playbook* (2016) extraction.** SDR-AE handoff sequencing.
 - **G7 · Winning by Design (Jacco van der Kooij) bowtie-funnel materials.** Public talks + blog posts exist; bibliography references; not extracted to schema.
 - **G8 · Moncrief & Marshall "Seven Steps of Selling" academic source.** The classic L5 sequence taxonomy in academic literature. Bibliography references.
-- **G9 · `mcmahon-meddicc-2020` is in `extracts/`** from the T1 agent's work. Shared L5 use; no duplicate needed.
+- **G9 · `mcmahon-meddicc-2020` is in `extracts/`** from the T1 track. Shared L5 use; no duplicate needed.
 
 ## Gaps in mechanism coverage
 

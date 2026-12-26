@@ -1,8 +1,8 @@
 # T3 — Transactional-Volume Closer · Top Performers
 
-> Named operators with public output across the four T3 sub-domains: real estate, insurance, used cars / dealer floor, and high-volume direct-response / D2C. Each entry lists public artifacts, claimed performance metrics with verification status, and the narrow thing the operator is uniquely identified with. Track definition per `MASTERY_CURRICULUM_PLAN.md` §1: *top-1% close rate on a high-throughput pipeline.*
+> Named operators with public output across the four T3 sub-domains: real estate, insurance, used cars / dealer floor, and high-volume direct-response / D2C. Each entry lists public artifacts, claimed performance metrics with verification status, and the narrow thing the operator is uniquely identified with. Track definition per the original plan §1: *top-1% close rate on a high-throughput pipeline.*
 
-**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Compiler:** agent-t3-research
+**Status:** v0.1 — draft · **Compiled:** 2026-05-12
 
 **Hard exclusions** (per inclusion gate + curriculum doctrine, restated here so a reader knows the bench was filtered):
 

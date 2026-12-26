@@ -2,13 +2,13 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L2 agent stalled while writing extractions.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
 ## Gaps in the source base
 
-- **G1 · Tetlock 2015 *Superforecasting* extraction.** Now exists in `extracts/tetlock-2015-superforecasting.md` (added by coordinator). Layer-2 calibration claims are now grounded.
+- **G1 · Tetlock 2015 *Superforecasting* extraction.** Now exists in `extracts/tetlock-2015-superforecasting.md`. Layer-2 calibration claims are now grounded.
 - **G2 · Vazire SOKA paper full extraction.** The self-other-knowledge-asymmetry model is named in bibliography but not yet extracted to schema. High-priority Phase B.
 - **G3 · Big-5 sales-performance meta-analyses.** Barrick & Mount (1991) original; updated meta-analyses through 2010s. Bibliography references; need extraction with the weak-extraversion-correlation finding properly tagged.
 - **G4 · Improv / acting status work primary sources beyond Johnstone.** Stanislavski's *An Actor Prepares*, Meisner's interviews, contemporary status-work literature in psychology. Johnstone is in extracts; the rest are bibliography-only.

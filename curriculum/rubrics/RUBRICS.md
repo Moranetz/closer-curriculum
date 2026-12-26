@@ -319,4 +319,4 @@ For Phase A v0.1: rubrics are pre-registered but inter-rater validation has not 
 
 - Each stage README references its rubric here.
 - `research/methodology.md §9` — inter-rater protocol parent.
-- `DEVIATIONS.md` — rubric anchor revisions logged here.
+- the original plan — rubric anchor revisions logged here.

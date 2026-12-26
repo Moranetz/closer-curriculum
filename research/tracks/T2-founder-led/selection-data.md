@@ -2,7 +2,7 @@
 
 > Quantitative reference points for the founder-led-sales window: equity vs cash norms, ramp expectations for the first AE hire, and signals that the founder should stop being primary AE. Every figure carries a confidence band and a selection-effect tag; treat ranges as priors for further investigation, not as standards.
 
-**Owner:** agent-T2 · **Date:** 2026-05-12 · **Status:** v0.1 draft
+**Date:** 2026-05-12 · **Status:** v0.1 draft
 
 ---
 

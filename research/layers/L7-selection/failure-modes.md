@@ -2,7 +2,7 @@
 
 > Named ways the selection layer fails: top-decile skill in a bottom-decile context, top-decile context squandered through bad selection, mid-decile skill trapped in a comp plan that pays for the wrong behavior. Each mode: mechanism, observable signature, downstream consequence, contraindication.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L7 agent stalled mid-write.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 

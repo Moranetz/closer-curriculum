@@ -2,7 +2,7 @@
 
 > The bridge between the Closing Evidence Atlas's 35-technique taxonomy and the curriculum's Layer-4 (Technique) mastery work. One table; one verdict-tracking convention; one stage-routing rule.
 
-**Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** Phase A coordinator output. Re-syncs each time Atlas updates its `taxonomy/techniques.md` or publishes new Phase-3 verdicts.
+**Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** draft. Re-syncs each time Atlas updates its `taxonomy/techniques.md` or publishes new Phase-3 verdicts.
 
 ---
 
@@ -123,7 +123,6 @@ Each Atlas cluster maps to a different curriculum-stage emphasis:
 1. **The curriculum plan references "39 techniques"; the Atlas taxonomy v0.1 has 35.** Per the Closer Foundation program memory, the taxonomy grew 35 → 39 during cataloging. This cross-reference reflects v0.1 (35). **Action:** sync after Atlas-G1 lock-in publishes v1.0.
 2. **`takeaway` overlaps `scarcity` evidence.** Atlas prior tags it `untested-in-database under this label; scarcity-overlap evidence exists.` Cross-reference treats it as supported-by-overlap; a Phase-3 finding could narrow this.
 3. **`mutual-close-plan` and `multi-threading` have strong commercial data** (Gong, SBI, Challenger Customer) but no academic database hits. The Atlas's inclusion criteria may exclude commercial-data evidence; the curriculum should not. **Action:** tag these as evidence-supported-via-industry-not-academic.
-4. **The L4 agent is drafting `mechanism.md`, `failure-modes.md`, `bibliography.md` in parallel.** This cross-reference may need a follow-up reconciliation pass once those land.
 
 ---
 
@@ -132,4 +131,4 @@ Each Atlas cluster maps to a different curriculum-stage emphasis:
 - After every Atlas Phase-3 verdict batch: re-sync the verdict column.
 - After every taxonomy version bump: re-sync the technique list.
 - After every curriculum-stage rubric update: re-sync the stage column.
-- Deviations: logged in `~/Developer/closer-curriculum/DEVIATIONS.md` with date and reason.
+- Deviations: logged in `~/Developer/closer-the original plan with date and reason.

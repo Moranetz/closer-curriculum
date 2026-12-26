@@ -2,7 +2,7 @@
 
 > Named ways the substrate layer fails. Each mode: mechanism (in behavioral-science vocabulary), observable signature (what a coach would see), downstream consequence (which higher layer it caps), contraindication (what NOT to do about it).
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L1 agent stalled mid-write. Cites the L1 bibliography on disk.
+**Status:** v0.1 — drafted 2026-05-12. Cites the L1 bibliography on disk.
 
 ---
 

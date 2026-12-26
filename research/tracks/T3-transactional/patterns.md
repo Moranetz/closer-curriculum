@@ -2,7 +2,7 @@
 
 > Recurring mechanism claims that appear across **three or more unrelated** T3 operators. "Unrelated" means: no shared trainer lineage, no co-authorship, no employer overlap at the time the claim was formed. Patterns are the substrate for Layer-4 and Layer-5 curriculum content; they are *not* yet validated against Atlas verdicts. A pattern surviving here means three independent operators independently arrived at the same mechanism, not that the mechanism is causal.
 
-**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Compiler:** agent-T3-gapfill · **Read with:** `top-performers.md` (named operators), `failure-modes.md` (where each pattern can break the operator).
+**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Read with:** `top-performers.md` (named operators), `failure-modes.md` (where each pattern can break the operator).
 
 ---
 

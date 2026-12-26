@@ -40,7 +40,7 @@ Total Phase C build scope: ~4 distinct components requiring net new code.
 
 ### Build burden
 
-~Zero. Tooling exists; coordinator-side aggregation is manual in Phase C.
+~Zero. Tooling exists; Local aggregation is manual in Phase C.
 
 ---
 
@@ -125,7 +125,7 @@ Per Stage 6+ deal: load template from `ledger-template.yaml`, populate, lock pre
 
 ### Implementation
 
-- v0.1: bare file system. Student copies `ledger-template.yaml` to `deals/{deal_id}.yaml`, edits manually. Coordinator-side aggregation script computes Brier scores etc.
+- v0.1: bare file system. Student copies `ledger-template.yaml` to `deals/{deal_id}.yaml`, edits manually. Local aggregation script computes Brier scores etc.
 - v0.2: CLI tool extending `~/Developer/sales-instrument/log_outreach.py`.
 - v1.0: web app at `ledger.closer-curriculum.org`.
 
@@ -158,7 +158,7 @@ Per gate test:
 
 ---
 
-## 7 · Coordinator-side aggregator
+## 7 · Local aggregator
 
 ### Functional spec
 

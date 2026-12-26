@@ -94,7 +94,7 @@ Per `~/Developer/closer-curriculum/research/layers/L7-selection/mechanism.md`:
 
 **Component A — Memo structural completeness.** All 7 L7 primitives addressed; 4 rejected alternatives documented; leave-trigger written; exit-option-value estimate present.
 
-**Component B — Honest aptitude assessment.** L1–L6 weaknesses named, not hidden. Coordinator audits against retention-test data.
+**Component B — Honest aptitude assessment.** L1–L6 weaknesses named, not hidden. Check against retention-test data.
 
 **Component C — Comp-plan models for ≥3 candidate roles** with sensitivity analysis.
 
@@ -111,7 +111,7 @@ Each year: re-open the selection memo. Re-evaluate against the leave-trigger con
 | Symptom | Likely cause | Remedy |
 |---|---|---|
 | Memo chooses on prestige | L7 F9 (leave-for-logo) | force comp-plan model and territory-diligence redo |
-| Memo doesn't acknowledge weak layer | identity-protection | coordinator-led aptitude readout shared with student |
+| Memo doesn't acknowledge weak layer | identity-protection | aptitude readout shared with student |
 | Peer-review flags missed L7 mode | normal — revise | memo v0.2 with named addition |
 | Memo claims all 5 tracks equally fit | F-mode: hedging | force ranking with explicit primary + backup |
 | No leave-trigger | F12 (no-exit-option-value planning) | mandatory pre-registration |

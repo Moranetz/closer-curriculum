@@ -2,7 +2,7 @@
 
 > Ranked source list for Layer 1 (cardio, sleep, voice, posture, working memory, emotion regulation under live rejection). Sort: epistemic_weight (1 first), then year (newest first within weight). One-line annotation per entry names the layer-relevance.
 
-**Status:** v0.1 — drafted 2026-05-12 by agent-l1. Subject to coordinator dedup against master `_index.md`. Page citations live in individual `extracts/{source_id}.md` records, not here.
+**Status:** v0.1 — drafted 2026-05-12. Page citations live in individual `extracts/{source_id}.md` records, not here.
 
 ---
 

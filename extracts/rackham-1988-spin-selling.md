@@ -15,7 +15,6 @@ atlas_referenced_techniques:
   - summary-close
   - trial-close
   - loss-framing
-extracted_by: agent-phaseB-extractor
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

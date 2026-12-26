@@ -13,7 +13,6 @@ atlas_referenced_techniques:
   - calibrated-question
   - reframe
   - social-proof
-extracted_by: agent-T5-research-operator
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

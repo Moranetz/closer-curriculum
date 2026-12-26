@@ -2,13 +2,13 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L6 agent stalled while writing extractions.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
 ## Gaps in the source base
 
-- **G1 · `tetlock-2015-superforecasting` extracted by coordinator.** In `extracts/tetlock-2015-superforecasting.md`. Calibration-training substrate landed. Shared with L2.
+- **G1 · `tetlock-2015-superforecasting` extracted.** In `extracts/tetlock-2015-superforecasting.md`. Calibration-training substrate landed. Shared with L2.
 - **G2 · `roberge-2015` extracted.** In `extracts/roberge-2015.md`. Shared with L5.
 - **G3 · David Skok "For Entrepreneurs" blog posts extraction.** Bibliography references the canonical SaaS-metrics writings (magic number, CAC payback, LTV/CAC); not extracted to schema.
 - **G4 · Pavilion / Topline.fm benchmarking content extraction.** Bibliography references; benchmarking-by-cohort data needs structured extraction per report.

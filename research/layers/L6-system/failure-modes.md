@@ -247,4 +247,4 @@ The other ten modes are real but second-order to these three.
 - `mechanism.md` — primitives each mode indexes against.
 - `bibliography.md` — source IDs cited above.
 - `gaps.md` — known unknowns left open.
-- `MASTERY_CURRICULUM_PLAN.md` §4 Stage 7 — curriculum gates each mode is tested against.
+- the original plan §4 Stage 7 — curriculum gates each mode is tested against.

@@ -14,7 +14,6 @@ atlas_referenced_techniques:
   - pain-funnel
   - mutual-action-plan
   - founder-discovery-interview
-extracted_by: agent-T2
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

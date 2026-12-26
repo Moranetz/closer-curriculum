@@ -32,7 +32,7 @@
 
 - **Missing.** This pass extracted Whyte-2020 *MEDDICC* (forthcoming as separate record) at chapter-level granularity but did not yet extract Roberge 2015, McMahon 2021 *Qualified Sales Leader*, Iannarino 2017/2018, Sanders 2016 *Dealstorming*, or Reimer 2022 *Mega Deal Secrets* as full extraction records. T1 patterns above were derived from prior reading + this pass's synthesis, not from a structured extraction of each source.
 - **Why it matters.** Inter-rater protocol (`EXTRACTION_FORM.md` §inter-rater) requires per-source records to be auditable. Pattern claims above currently rest on the agent's synthesis; the per-source records are the discipline that prevents drift.
-- **Candidate path.** Spawn one extraction agent per book; ~4–8h each per methodology table.
+- **Candidate path.** One summary per book.
 
 ## G6 · The role of the SE (sales engineer) in T1 deals
 

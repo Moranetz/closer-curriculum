@@ -30,7 +30,7 @@ Import to any FSRS-based SRS (Anki with FSRS add-on, RemNote, Mochi, Obsidian-SR
 
 ## Updates
 
-When Atlas updates `taxonomy/techniques.md` or publishes Phase-3 verdicts, this deck is re-generated. Re-generation is logged in `DEVIATIONS.md`.
+When Atlas updates `taxonomy/techniques.md` or publishes Phase-3 verdicts, this deck is re-generated. Re-generation is logged in the original plan.
 
 ## Cross-references
 

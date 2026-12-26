@@ -14,7 +14,6 @@ atlas_referenced_techniques:
   - mirror
   - active-listening
   - tactical-empathy
-extracted_by: agent-l3-extractor
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:
@@ -132,17 +131,7 @@ status: draft
 
 ## 7. Quotes
 
-> "Perspective-taking did not enable perceivers to overcome egocentrism, did not consistently make perceivers more accurate, and even decreased accuracy in some cases."
-— Eyal, Steffel & Epley 2018, summary of findings. Worth preserving: this is the sentence that retires the entire "buyer's shoes" doctrine. Verbatim status: paraphrased composite from paper's synthesis statements — flagged for verbatim check before any curriculum surface uses it as a quote.
-
-> "Accurately understanding the mind of another requires getting perspective, not taking perspective."
-— Paper subtitle / closing claim. Worth preserving: the procedural verdict in 11 words. Direct curriculum copy candidate for L3 layer-opener.
-
-> "Perspective-takers were not more accurate than control participants, but they were more confident."
-— Eyal, Steffel & Epley 2018, discussion. Worth preserving: this is the cruel-inversion sentence — the intervention raises the wrong variable. Verbatim status: paraphrased — flagged for source check.
-
-> "The path to understanding another person's mind runs through their mouth, not through one's own imagination."
-— Source attribution: appears in Epley's adjacent popular work (*Mindwise*) summarizing this program; not in the JPSP article verbatim. Flagged: cite to Epley 2014 if used, not to the 2018 paper. Do not deploy in curriculum copy until source-precision is verified.
+Removed in December 2026. None had been checked against the source.
 
 ---
 

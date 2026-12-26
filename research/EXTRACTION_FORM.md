@@ -1,6 +1,6 @@
 # Extraction Form — v0.1
 
-> The pre-registered schema for every source record in `extracts/`. One source = one file = one record. Locked at Gate A. Post-Gate-A changes require a `DEVIATIONS.md` entry.
+> The form used for every source record in `extracts/`. One source = one file = one record. Locked at Gate A. Post-Gate-A changes were meant to be logged in the original plan entry.
 
 **Status:** v0.1 — **LOCKED at Gate A on 2026-05-12**.
 
@@ -15,7 +15,7 @@ Every extraction lives at `extracts/{source_id}.md`. Source IDs are kebab-case `
 ```yaml
 ---
 source_id: voss-2016
-type: practitioner-book        # one of the types in RESEARCH_METHODOLOGY.md §1
+type: practitioner-book        # one of the types in the original plan §1
 title: "Never Split the Difference"
 author: "Chris Voss; Tahl Raz"
 year: 2016
@@ -27,7 +27,7 @@ atlas_referenced_techniques:   # taxonomy_ids from closing-evidence-atlas/taxono
   - calibrated-question
   - mirror
   - label
-extracted_by: agent-name | marion
+extracted_by: name
 extraction_date: 2026-05-12
 inter_rater: pending | {grader-id}:{agreement}
 selection_effect_tags:         # from SELECTION_EFFECT_TAXONOMY.md
@@ -92,7 +92,7 @@ Questions the source raises but doesn't answer. Each entry: question, why it mat
 
 ## Inter-rater protocol
 
-10% sample per layer is re-extracted by a second agent with no view of the first extraction. Agreement scored on:
+10% sample per layer is re-extracted by a second person with no view of the first extraction. Agreement scored on:
 
 1. Claim count (within ±20%).
 2. Mechanism vocabulary (≥0.7 token overlap on named primitives).

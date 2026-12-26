@@ -2,7 +2,7 @@
 
 > The 10 ways T3 operators reliably break — career-terminating, ethics-terminating, or income-terminating. Each entry: a named failure, the mechanism that produces it, the operators / sources that surface it, the curriculum stage that should preempt it, and the diagnostic signal a coach can use to spot it early.
 
-**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Compiler:** agent-T3-gapfill
+**Status:** v0.1 — draft · **Compiled:** 2026-05-12
 
 A T3 curriculum that teaches the patterns in `patterns.md` without teaching these failures produces a worse operator, not a better one. The patterns are weapons; the failures are what those weapons do when pointed at the operator.
 

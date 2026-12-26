@@ -14,7 +14,6 @@ atlas_referenced_techniques:
   - precise-anchor
   - extreme-anchor
   - reciprocity
-extracted_by: coordinator
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

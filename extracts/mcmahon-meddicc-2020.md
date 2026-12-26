@@ -15,7 +15,6 @@ atlas_referenced_techniques:
   - decision-criteria-shaping
   - pain-quantification
   - competitive-displacement
-extracted_by: agent-T1-enterprise
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

@@ -2,7 +2,7 @@
 
 > What Layer 1 actually is, decomposed into named primitives. The physiological + cognitive floor that caps every other sales-skill layer. Failure mode when weak: energy collapse mid-quarter; tilt after a hard "no."
 
-**Status:** v0.1 — drafted 2026-05-12 by agent-l1. Primitive names locked at this version; revisions logged via `DEVIATIONS.md`.
+**Status:** v0.1 — drafted 2026-05-12. Primitive names locked at this version; revisions logged via the original plan.
 
 ---
 

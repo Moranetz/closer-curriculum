@@ -9,7 +9,6 @@ epistemic_weight: 4
 layers_addressed: [L2, L3, L5]
 tracks_relevant: [T1, T2, T4]
 atlas_referenced_techniques: []
-extracted_by: agent-L2-self-model
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:
@@ -117,4 +116,4 @@ Verbatim quotes are deferred to inter-rater review against a specified edition (
 
 ---
 
-*Schema-compliance note. Per `RESEARCH_METHODOLOGY.md` §10, this extraction does not invent page numbers. Section-level references are used in the interim; the §7 quotes block is reserved but unfilled rather than fabricated.*
+*Schema-compliance note. Per the original plan §10, this extraction does not invent page numbers. Section-level references are used in the interim; the §7 quotes block is reserved but unfilled rather than fabricated.*

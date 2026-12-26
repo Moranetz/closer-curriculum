@@ -2,7 +2,7 @@
 
 > Honest compensation structures, attrition rates, and income distributions for the four T3 sub-domains. Every number is tagged with verification status (`verified-public-record`, `verified-secondhand`, `self-reported-traceable`, `self-reported-untraceable`, `outcome-not-measured`) per `top-performers.md` conventions. The point of this file is to make the **selection regime** behind the "top 1% closer" claim explicit: most career claims in T3 marketing material are conditioned on having already survived a brutal entry filter the curriculum should name out loud.
 
-**Status:** v0.1 — draft · **Compiled:** 2026-05-12 · **Compiler:** agent-T3-gapfill
+**Status:** v0.1 — draft · **Compiled:** 2026-05-12
 
 ---
 

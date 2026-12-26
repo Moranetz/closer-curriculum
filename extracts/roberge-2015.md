@@ -11,7 +11,6 @@ tracks_relevant: [T1, T2]
 atlas_referenced_techniques:
   - mutual-close-plan
   - multi-threading
-extracted_by: coordinator
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

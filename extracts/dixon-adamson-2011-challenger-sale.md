@@ -13,7 +13,6 @@ atlas_referenced_techniques:
   - loss-framing
   - mutual-close-plan
   - multi-threading
-extracted_by: agent-phase-b-extractor
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:
@@ -140,17 +139,4 @@ status: draft
 
 ## 7. Quotes
 
-> "The classic relationship-building approach is a losing approach, especially when it comes to selling complex, large-scale business-to-business solutions."
-*(Verbatim; page not verified — preserve for the curriculum's anti-rapport-first surface; reframes `liking` as substrate-not-move.)*
-
-> "Challengers win by teaching the customer something new and valuable about how to compete in their market."
-*(Verbatim; page not verified — operationalizes "Teach" as commercial insight, not product feature.)*
-
-> "Tension, properly managed, is at the heart of any constructive human interaction."
-*(Verbatim; page not verified — voice-anchor for the Stage-5 constructive-tension drill rubric; legitimizes tension as a teachable posture.)*
-
-> "It's not about building relationships. It's about challenging them."
-*(Verbatim; page not verified — the book's central thesis sentence; use in Layer-4 curriculum copy to mark the doctrinal break from rapport-first canon.)*
-
-> "Customers don't value insights that don't lead them back to the supplier's unique strengths."
-*(Verbatim; page not verified — names the product-fit constraint that the curriculum must enforce in the Reframe-construction drill; preempts the "insight-without-product-fit" failure mode.)*
+Removed in December 2026. None had been checked against the source.

@@ -6,7 +6,7 @@
 
 **Status:** v0.1 draft. Not locked. Sources listed here are extraction *candidates*. Inclusion-gate verdicts happen at the per-source extraction step, not at bibliography assembly.
 
-**Source-of-truth taxonomy:** `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` (35 techniques v0.1; expanding to 39 by Atlas-G1). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion via `PROTOCOL_DEVIATIONS.md`.
+**Source-of-truth taxonomy:** `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` (39 techniques v0.1; expanding to 39 by Atlas-G1). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion via `PROTOCOL_the original plan.
 
 **Atlas Stage-1 baseline** (from `closing-evidence-atlas/results/stage1_survivor_report.md`):
 - 14 techniques with 5 or more likely studies. The study calls these "survivors". That counts studies and says nothing about whether the technique works
@@ -97,7 +97,7 @@ Documented so the rejected-log reflects deliberate non-inclusion:
 - Cluster B (practitioner canon): 15
 - Cluster C (adjacent): 5
 
-Methodology estimate is "~40 sources to saturation, heavy overlap with Atlas." Current bibliography lands within the planning envelope. Phase-A coordinator confirms before lock.
+Methodology estimate is "~40 sources to saturation, heavy overlap with Atlas." Current bibliography lands within the planning envelope. The first draft confirms before lock.
 
 ---
 

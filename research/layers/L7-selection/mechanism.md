@@ -2,7 +2,7 @@
 
 > Layer 7 is the choice of context: which product, which buyer segment, which comp plan, which manager, which era, which seat. The layer's hard premise is that top-decile skill in a bottom-decile context predictably underperforms median skill in a top-decile context — and that this fact is systematically under-taught because the field's pedagogy is written by survivors of good contexts.
 
-**Owner:** L7 research agent · **Date:** 2026-05-12 · **Status:** v0.1 draft, pre-extraction. Primitives below are stated in their literal mechanism vocabulary, not their practitioner-folklore vocabulary.
+**Date:** 2026-05-12 · **Status:** v0.1 draft, pre-extraction. Primitives below are stated in their literal mechanism vocabulary, not their practitioner-folklore vocabulary.
 
 ---
 

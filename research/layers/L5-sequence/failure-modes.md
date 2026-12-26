@@ -2,7 +2,7 @@
 
 > The 13 modes by which an operator with adequate Layer 4 technique loses deals at the sequence level. Sorted by frequency-in-bibliography. Each mode names the primitive(s) from `mechanism.md` whose absence produces it and the bibliography source(s) that name it.
 
-**Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Agent:** L5-failure-modes-agent
+**Owner:** Marion Moranetz · **Drafted:** 2026-05-12
 **Status:** v0.1 — first pass. Cross-confirmed entries (≥2 unrelated sources) marked with †.
 
 ---

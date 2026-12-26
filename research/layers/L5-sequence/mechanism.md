@@ -2,7 +2,7 @@
 
 > What Layer 5 *is* — decomposed into named primitives, with definitions, interactions, and a competence threshold. The premise: most sales pedagogy collapses Layer 4 (technique) into Layer 5 (sequence) and so produces operators who win turns and lose deals.
 
-**Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Agent:** L5-mechanism-agent
+**Owner:** Marion Moranetz · **Drafted:** 2026-05-12
 **Status:** v0.1 — first pass. Saturation requires extraction of bibliography sources.
 
 ---

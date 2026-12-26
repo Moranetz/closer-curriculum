@@ -15,7 +15,6 @@ atlas_referenced_techniques:
   - prosodic-certainty-signal
   - outside-option-anchoring
   - objection-preempt
-extracted_by: agent-T3-gapfill
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

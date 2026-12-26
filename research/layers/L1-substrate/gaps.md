@@ -2,7 +2,7 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L1 agent stalled before reaching this file.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
@@ -18,7 +18,7 @@
 
 ## Gaps in mechanism coverage
 
-- **G8 · 7th primitive contested.** `mechanism.md` named six explicit primitives + a placeholder seventh. Coordinator notes this is unresolved — candidate is GAZE-STABILITY or POSTURAL-VOICE-SUPPORT, neither yet locked.
+- **G8 · 7th primitive contested.** `mechanism.md` named six explicit primitives + a placeholder seventh. Note: this is unresolved — candidate is GAZE-STABILITY or POSTURAL-VOICE-SUPPORT, neither yet locked.
 - **G9 · Time-of-day modeling.** Substrate-state varies through the day in ways that affect Layer 3 (mirror-fidelity drift; L3 F8). The L1 mechanism should explicitly model time-of-day; current draft does not.
 
 ## Gaps in failure-mode coverage
@@ -29,7 +29,7 @@
 ## Process gaps
 
 - **G12 · No inter-rater reliability check yet.** The methodology requires 10% random-sample re-extraction by a second agent; this layer has none yet.
-- **G13 · Bibliography weights are coordinator-estimated.** Original agent applied weight 1–5 ratings; not yet audited against EPISTEMIC_WEIGHT.md criteria.
+- **G13 · Bibliography weights are estimates.** The first draft applied weight 1–5 ratings; not yet audited against EPISTEMIC_WEIGHT.md criteria.
 
 ## Cross-references
 

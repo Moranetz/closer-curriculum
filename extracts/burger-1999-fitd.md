@@ -13,7 +13,6 @@ atlas_referenced_techniques:
   - commitment-consistency
   - reciprocity
   - liking
-extracted_by: agent-l4-extractor
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

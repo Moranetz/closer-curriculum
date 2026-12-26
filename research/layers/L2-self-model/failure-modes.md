@@ -91,7 +91,7 @@ Primitive abbreviations (per `mechanism.md`):
 
 **Observable signature.** 80+ calls / week, no recordings reviewed; CRM updated obsessively; pipeline reports color-coded; weekly call-block calendar full; deal velocity unchanged. Operator describes themselves as "grinding" and reports exhaustion proportional to effort, not output.
 
-**Downstream consequence.** Burnout at month 14 (per `MASTERY_CURRICULUM_PLAN.md` §9 honest-limits note). Operator interprets the burnout as proof they "weren't built for this" rather than as a system failure.
+**Downstream consequence.** Burnout at month 14 (per the original plan §9 honest-limits note). Operator interprets the burnout as proof they "weren't built for this" rather than as a system failure.
 
 **Primitive that broke.** AL (affect-literacy — anxious-activation tagged as "energy"; no return-to-baseline ritual). Cascades into CE (the operator thinks they're working hard, can't see they're working noisily).
 

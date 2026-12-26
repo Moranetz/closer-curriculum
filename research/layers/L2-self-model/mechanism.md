@@ -141,7 +141,7 @@ For a curriculum that gates progression, every primitive must produce a number. 
 
 Pre-Stage-1 baseline (most operators): ±25–40%, with chronic over-rating of charisma and chronic under-rating of filler rate.
 
-Post-Stage-1 gate (per MASTERY_CURRICULUM_PLAN.md §4 Stage 1): ±10% on novel clip.
+Post-Stage-1 gate (per the original plan §4 Stage 1): ±10% on novel clip.
 
 Top-decile target (lifetime): ±5% on novel clip, with separate calibration on each of the five primitives.
 

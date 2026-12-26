@@ -13,7 +13,6 @@ atlas_referenced_techniques:
   - principled-negotiation
   - interest-based-framing
   - objective-criteria
-extracted_by: agent-T4-negotiator
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

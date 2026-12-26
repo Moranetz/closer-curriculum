@@ -2,13 +2,13 @@
 
 > Known holes in the T2 research that v0.1 cannot close. Each gap names the question, why the current corpus cannot answer it, and the smallest next research step that would.
 
-**Owner:** agent-T2 · **Date:** 2026-05-12 · **Status:** v0.1 draft
+**Date:** 2026-05-12 · **Status:** v0.1 draft
 
 ---
 
 ## 1. Disambiguate "Janelle Tam" referent
 
-`top-performers.md` §3 flags this. Marion named Janelle Tam in `MASTERY_CURRICULUM_PLAN.md §1` as a T2 exemplar; the public search space returns at least three plausible referents (research scientist, indie-SaaS founder, sales coach). **Action:** Marion identifies the canonical Janelle Tam before any patterns or extracts attributed to her can be ratified.
+`top-performers.md` §3 flags this. Marion named Janelle Tam in the original plan §1` as a T2 exemplar; the public search space returns at least three plausible referents (research scientist, indie-SaaS founder, sales coach). **Action:** Marion identifies the canonical Janelle Tam before any patterns or extracts attributed to her can be ratified.
 
 ---
 

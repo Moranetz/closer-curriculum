@@ -2,8 +2,8 @@
 
 > Ranked source list for L5 (multi-turn deal choreography: discovery → demo → objection → close → expansion). Sorted by `epistemic_weight` ascending (1 = strongest), then by `year` descending within weight. One-line annotation per source; full extraction lives at `extracts/{source_id}.md` once written.
 
-**Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Agent:** L5-bibliography-agent
-**Status:** v0.1 — first pass. Saturation target per `RESEARCH_METHODOLOGY.md §3` is ~35 sources; this is 22.
+**Owner:** Marion Moranetz · **Drafted:** 2026-05-12
+**Status:** v0.1 — first pass. Saturation target per the original plan §3` is ~35 sources; this is 22.
 
 **Scope reminder.** Layer 5 is *sequence*: how individual moves (Layer 4) get strung into multi-turn, multi-stakeholder, multi-week deals. It is NOT individual technique selection (L4), NOT pipeline math (L6), NOT career strategy (L7). The most common pedagogy failure is collapsing L4 into L5 — treating "what move to run now" as identical to "what stage to advance the deal to next."
 
@@ -49,7 +49,7 @@
 | # | source_id | Title / venue | Year | Atlas-tagged | One-line annotation |
 |---|---|---|---|---|---|
 | 21 | lemkin-saastr-archives | SaaStr / Lemkin essays + podcast — public-access archives | 2012– | n/a | High-volume tactical sequencing essays (closing rates by stage, "9 sales clichés that are actually true"). Vocabulary candidate, not evidence-backed without replication. Selection: `author-also-practitioner`, `industry-specific`, `survivorship-of-bestseller` (SaaStr brand). |
-| 22 | topline-pavilion-interviews | Topline.fm + Pavilion interview archives — public episodes | 2020– | n/a | Multi-performer interview corpus; useful for *pattern* claims requiring ≥3 unrelated top performers (per `RESEARCH_METHODOLOGY.md §4.3`). Selection: `self-selected-respondents`, `author-survivorship`, `survivorship-of-bestseller` (only successful CROs invited). |
+| 22 | topline-pavilion-interviews | Topline.fm + Pavilion interview archives — public episodes | 2020– | n/a | Multi-performer interview corpus; useful for *pattern* claims requiring ≥3 unrelated top performers (per the original plan §4.3`). Selection: `self-selected-respondents`, `author-survivorship`, `survivorship-of-bestseller` (only successful CROs invited). |
 
 ---
 
@@ -58,8 +58,8 @@
 - **Top-performer ride-along corpora.** Per the Phase-A plan, this is the highest-value / highest-cost L5 substrate and the field's largest gap. No public corpus exists at the size required for pattern claims.
 - **Independent replications of MEDDIC / Challenger.** Both methodologies have wide enterprise adoption and zero peer-reviewed effect-size studies that I can verify exist without inventing citations.
 - **Academic call-pattern coding studies beyond Rackham 1988.** A handful exist (Moncrief & Marshall 1985; Hawes 1989); throughput on these is low because raw call corpora are proprietary.
-- **Comp-plan / cadence-discipline interaction studies.** Layer 6 / Layer 7 boundary; need to coordinate with those agents to avoid double-extraction.
+- **Comp-plan / cadence-discipline interaction studies.** Layer 6 / Layer 7 boundary; need to coordinate with those layers to avoid double-extraction.
 
 ## Sort key
 
-Sorted by `epistemic_weight` ascending, then `year` descending within weight, per `RESEARCH_METHODOLOGY.md §11.1` and `EPISTEMIC_WEIGHT.md`.
+Sorted by `epistemic_weight` ascending, then `year` descending within weight, per the original plan §11.1` and `EPISTEMIC_WEIGHT.md`.

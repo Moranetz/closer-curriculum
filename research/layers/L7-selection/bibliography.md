@@ -2,7 +2,7 @@
 
 > Layer 7 is *selection*: the choice of product, market, comp plan, manager, segment, and era a rep operates inside. The single layer where top-decile skill in a bottom-decile context predictably underperforms median-skill in a top-decile context. This bibliography ranks sources by epistemic weight per `research/EPISTEMIC_WEIGHT.md`. Source IDs are placeholders until extraction records are filed in `extracts/`.
 
-**Owner:** L7 research agent · **Date:** 2026-05-12 · **Status:** v0.1 draft (pre-extraction). Source list to be saturated via subsequent passes; this is the ranked entry set, not the closed set.
+**Date:** 2026-05-12 · **Status:** v0.1 draft (pre-extraction). Source list to be saturated via subsequent passes; this is the ranked entry set, not the closed set.
 
 **Layer scope tag:** L7-only sources are rare. Most cited works address L7 *and* other layers (typically L5 sequence + L6 system). The `layers_addressed` field in each extraction frontmatter resolves multi-layer attribution; this bibliography lists every source where L7 is a primary contribution.
 
@@ -75,7 +75,7 @@ These are the workhorse of L7. All are self-selected-respondent surveys; **every
 | 22 | `murphy-topel-2016-earnings` | Murphy, K. M., & Topel, R. H. (2016). "Human Capital Investment, Inequality, and Economic Growth." *Journal of Labor Economics* 34(S2). | 5 | Labor-econ baseline on income concentration in commission-rich fields. Useful for mechanism vocabulary, not directly causal on rep choice. |
 | 23 | `taleb-2007-fooled-randomness` | Taleb, N. N. (2007). *Fooled by Randomness.* Random House. | 5 | Adjacent-domain framing for survivorship in commission-paid careers; useful as vocabulary anchor for `author-survivorship` reasoning. |
 | 24 | `kahneman-2011-tf-slow` | Kahneman, D. (2011). *Thinking, Fast and Slow* — chapter on "Illusion of Validity" and hiring decisions. | 5 | Substrate for why managers over-attribute outcomes to individual rep skill rather than territory + plan + product fit. Indirect L7 evidence. |
-| 25 | `saastr-podcast-sales-era` | SaaStr Podcast. Founder-led-sales era transition episodes (Lemkin + guests). | 5 | Practitioner color, not pattern; included to satisfy the founder-led-era documentation requirement in `MASTERY_CURRICULUM_PLAN.md §2` (referenced in methodology). |
+| 25 | `saastr-podcast-sales-era` | SaaStr Podcast. Founder-led-sales era transition episodes (Lemkin + guests). | 5 | Practitioner color, not pattern; included to satisfy the founder-led-era documentation requirement in the original plan §2` (referenced in methodology). |
 
 ---
 

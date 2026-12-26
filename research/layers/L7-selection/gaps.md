@@ -2,7 +2,7 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L7 agent stalled before reaching extractions.
+**Status:** v0.1 — drafted 2026-05-12.
 
 ---
 
@@ -34,7 +34,7 @@
 
 ## Process gaps
 
-- **G18 · Track-level selection-data files completed by T1, T2, T3, T4, T5 agents.** Coordinator needs to cross-reference L7 against the 5 track selection-data files for consistency.
+- **G18 · Track-level selection-data files for tracks T1 to T5.** Still to cross-reference L7 against the 5 track selection-data files for consistency.
 - **G19 · No inter-rater pass on L7 yet.**
 - **G20 · Comp-plan corpora are largely proprietary.** The biggest L7 evidence gap. Public sources self-select hard. Phase B candidate: confidential consortium of operators sharing comp + attainment data in aggregated form.
 

@@ -13,7 +13,7 @@
 
 By gate-pass, the student can:
 
-- Map each of the 35 Atlas techniques to its mechanism (in behavioral-science vocabulary), its Atlas verdict, its canonical practitioner source, its primary failure mode, and its contraindication — at ≥95% recall.
+- Map each of the 39 Atlas techniques to its mechanism (in behavioral-science vocabulary), its Atlas verdict, its canonical practitioner source, its primary failure mode, and its contraindication — at ≥95% recall.
 - Tag deployed techniques in held-out call transcripts at ≥85% inter-rater agreement.
 - Distinguish technique-supported claims from folklore-pending-verdict claims, with explicit Atlas-cross-reference per call.
 - Identify the six folklore-risk-high techniques and articulate why the field teaches them despite no evidence.
@@ -80,7 +80,7 @@ Per `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`:
 
 **Conducted end of Week 10.**
 
-**Component A — Spaced-repetition retention.** Locked-card-set quiz: 35 techniques × 6 prompt types = 210 prompts. Pass = ≥95% on held-out subset.
+**Component A — Spaced-repetition retention.** Locked-card-set quiz: 39 techniques × 6 prompt types = 210 prompts. Pass = ≥95% on held-out subset.
 
 **Component B — Transcript-tagging on novel transcripts.** Drill 3.2 redo. Pass = κ ≥ 0.7 across 2 novel transcripts.
 

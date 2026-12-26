@@ -98,7 +98,7 @@ Per `~/Developer/closer-curriculum/research/layers/L6-system/mechanism.md`:
 
 **Component D — Coaching-1:1 simulation.** ≥3/4 sessions with specific diagnosis + fit intervention.
 
-**Component E — Pre-mortem.** Names ≥3 of 7 layers in plausible failure scenarios. Coordinator audits for the "blame-everything-external" failure-mode (L3 F11).
+**Component E — Pre-mortem.** Names ≥3 of 7 layers in plausible failure scenarios. Check for the "blame-everything-external" failure-mode (L3 F11).
 
 ## 5 · Retention test (90 days post-pass)
 

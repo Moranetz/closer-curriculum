@@ -2,7 +2,7 @@
 
 > Documented ways the $0 → $10M founder-led motion fails. Each entry: the failure mode, the mechanism, who named it, and the signal that distinguishes it from adjacent-but-different failures. Failure-mode catalogues are themselves selection-biased — autopsies are written by survivors. Strong `author-survivorship` standing tag applies.
 
-**Owner:** agent-T2 · **Date:** 2026-05-12 · **Status:** v0.1 draft
+**Date:** 2026-05-12 · **Status:** v0.1 draft
 
 ---
 

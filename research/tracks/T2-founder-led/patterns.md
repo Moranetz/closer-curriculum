@@ -4,7 +4,7 @@
 >
 > A pattern qualifies only if (a) ≥3 named founders independently exhibit it, (b) at least two of those founders come from different motion archetypes (PLG / outbound / hybrid), and (c) the pattern survives the contraindication check stated at the end of each entry.
 
-**Owner:** agent-T2 · **Date:** 2026-05-12 · **Status:** v0.1 draft
+**Date:** 2026-05-12 · **Status:** v0.1 draft
 
 ---
 

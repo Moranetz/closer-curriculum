@@ -104,7 +104,7 @@ A continued 8-week pipeline at maintained or improved metrics. Drift → return 
 | Forecast accuracy <50% (worse than random on binary) | L6 calibration absent; F11 (over-confidence) | force 5% granularity; review each prediction |
 | Postmortems blame buyer / product / market | F11 in L3 (absence-of-counterfactual updating) | require named L1–L5 attribution + counterfactual |
 | Substrate degrades (HRV drops, voice fatigues) | L1 carry broken under live conditions | return to Stage 0 drills; extend Stage 6 by 4 weeks |
-| Pre-registration "fits" exactly | post-hoc revision contamination | reset; coordinator-led re-registration with timestamps |
+| Pre-registration "fits" exactly | post-hoc revision contamination | reset; re-registration with timestamps |
 
 ## 8 · Cross-references
 

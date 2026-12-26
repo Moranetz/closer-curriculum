@@ -1,6 +1,6 @@
 # Phase C — Pilot Protocol v0.1
 
-> Pre-registered protocol for the N=3 pilot cohort through Stages 0–4. Atlas-style pre-registration discipline applied to curriculum validation. Outcomes published regardless of result. **Execution requires humans; coordinator cannot run.**
+> Planned protocol for the N=3 pilot cohort through Stages 0–4. It has not run, and it is not registered anywhere. Outcomes published regardless of result.
 
 **Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** Phase C v0.1 protocol. Locked at Gate C — deviations logged.
 
@@ -11,7 +11,7 @@
 Three failure modes a public release without pilot cannot detect:
 
 1. **Schema discipline doesn't survive contact with humans.** The methodology may be internally consistent and externally unusable.
-2. **Gate-test rubrics fail inter-rater reliability at scale.** Coordinator pseudo-pass surfaced schema-issues; pilot is where they're tested.
+2. **Gate-test rubrics fail inter-rater reliability at scale.** A first trial of the form surfaced schema-issues; pilot is where they're tested.
 3. **Stage-progression assumptions are wrong.** Estimated 44 weeks to Stage 9; actual may be 30 or 80 depending on substrate distributions in the pilot population.
 
 The pilot is the curriculum's own `sales-instrument`-style A/B test. Pre-registered, transparent, outcome-published.
@@ -126,7 +126,7 @@ Negative findings ("technique delivery transfers worse than expected") are thems
 - Weekly written digest to each student summarizing their data.
 - Bi-weekly coordinator-only audit pass on rubric application.
 - Monthly cohort-level review meeting.
-- Schema-deviation tracking in DEVIATIONS.md.
+- Schema-deviation tracking in the original plan.
 - Inter-rater reliability monitoring.
 
 Coordinator cannot replace human reviewers in the gate-test loop. Reviewer recruitment is the bottleneck.
@@ -150,4 +150,4 @@ Pilot is necessary, not sufficient.
 - `CALIBRATION_HARNESS_SPEC.md` — the technical infrastructure required.
 - All curriculum/stage-{0-4}/README.md files — what's being piloted.
 - All curriculum/rubrics/RUBRICS.md — what reviewers grade against.
-- `~/Developer/closer-curriculum/MASTERY_CURRICULUM_PLAN.md §10` — Phase C original spec.
+- `~/Developer/closer-the original plan §10` — Phase C original spec.

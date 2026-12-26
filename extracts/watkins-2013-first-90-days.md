@@ -9,7 +9,6 @@ epistemic_weight: 4
 layers_addressed: [L7, L6, L2]
 tracks_relevant: [T1, T2, T5]
 atlas_referenced_techniques: []
-extracted_by: agent-phase-b
 extraction_date: 2026-05-12
 inter_rater: pending
 selection_effect_tags:

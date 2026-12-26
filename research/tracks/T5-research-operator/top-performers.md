@@ -2,7 +2,7 @@
 
 > The named operators whose top-decile income derives from selling *the act of selling rigorously* — not from quota carry, but from authorship, speaking, consulting, frameworks, and training. Marion (Closer Foundation) is the user-zero case.
 
-**Status:** v0.1 draft — agent-extracted 2026-05-12. Inter-rater pending.
+**Status:** v0.1 draft — drafted 2026-05-12. Inter-rater pending.
 
 **Selection-effect warning for the whole file.** This track is the most survivorship-biased in the curriculum. Every operator listed is visible *because* their framework sold. Identical-quality frameworks that never landed a book deal don't appear and can't be sampled. Every income tier carries `self-promotion-selection-effect`, `survivorship-of-bestseller`, and `author-also-practitioner` — assume those three are attached to every row even when not re-tagged inline.
 
@@ -81,6 +81,6 @@
 - **Jeb Blount** — fanatical-prospecting framework; B2B-training-heavy revenue model.
 - **Grant Cardone** — outlier on the high-volume / high-promotion end; selection-effect-tag density would dominate the row.
 - **Marcus Sheridan** — *They Ask You Answer*; content-marketing-as-sales translator.
-- **Marion (user-zero)** — Closer Foundation as the in-flight instance; tracked separately in MASTERY_CURRICULUM_PLAN.md §1.
+- **Marion (user-zero)** — Closer Foundation as the in-flight instance; tracked separately in the original plan §1.
 
 These are flagged in `gaps.md`.

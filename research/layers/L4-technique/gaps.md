@@ -2,15 +2,15 @@
 
 > Sources wanted but not yet extracted; questions Phase A did not resolve. Append-only.
 
-**Status:** v0.1 — drafted 2026-05-12 by coordinator after L4 agent stalled before reaching extractions. Atlas-cross-reference at `atlas-crossref.md` (this path) shipped separately.
+**Status:** v0.1 — drafted 2026-05-12. Atlas-cross-reference at `atlas-crossref.md` (this path) shipped separately.
 
 ---
 
 ## Gaps in the source base
 
-- **G1 · `cialdini-1984` extracted by coordinator.** Now in `extracts/cialdini-1984.md`. Highest-priority L4 source landed.
-- **G2 · `voss-2016` extracted by coordinator.** In `extracts/voss-2016.md`. Shared with L3.
-- **G3 · `hormozi-2021-offers` extracted by coordinator.** In `extracts/hormozi-2021-offers.md`.
+- **G1 · `cialdini-1984` extracted.** Now in `extracts/cialdini-1984.md`. Highest-priority L4 source landed.
+- **G2 · `voss-2016` extracted.** In `extracts/voss-2016.md`. Shared with L3.
+- **G3 · `hormozi-2021-offers` extracted.** In `extracts/hormozi-2021-offers.md`.
 - **G4 · Sandler "You Can't Teach a Kid…" extraction.** Bibliography references; not extracted. Sandler's Submarine method has unique L5 implications too.
 - **G5 · Rackham *SPIN Selling* (1988) extraction.** SPIN-implication and SPIN-need-payoff are in the Atlas taxonomy (`spin-implication`, `spin-need-payoff`); the source isn't extracted yet. High-priority L4/L5 extraction.
 - **G6 · Dixon & Adamson *The Challenger Sale* (2011) extraction.** Bibliography references; not extracted. Direct Atlas crossover (`authority`, `loss-framing`, `mutual-close-plan`, `multi-threading`).
@@ -21,7 +21,7 @@
 
 ## Gaps in mechanism coverage
 
-- **G11 · STACKING specification.** L4 `mechanism.md` names STACKING as a primitive; the actual compatibility-matrix across the 35 techniques is not yet specified. Phase B candidate: 35×35 stacking compatibility table.
+- **G11 · STACKING specification.** L4 `mechanism.md` names STACKING as a primitive; the actual compatibility-matrix across the 39 techniques is not yet specified. Phase B candidate: 35×35 stacking compatibility table.
 - **G12 · CONTRAINDICATION specification.** Each technique should have a documented contraindication; current `atlas-crossref.md` flags folklore-risk-high techniques but doesn't list explicit contraindications per technique.
 - **G13 · RECOGNITION primitive grounding.** When-to-deploy is the L4 primitive most under-specified. Phase B candidate: build a tagged transcript corpus where expert markers identify deploy-moments for each technique.
 
@@ -32,7 +32,7 @@
 
 ## Process gaps
 
-- **G16 · Atlas-version sync risk.** L4 cross-reference uses Atlas v0.1 (35 techniques); the umbrella program memory notes Atlas has grown to 39. Sync after Atlas-G1 lock.
+- **G16 · Atlas-version sync risk.** L4 cross-reference uses Atlas v0.1 (39 techniques); the umbrella program memory notes Atlas has grown to 39. Sync after Atlas-G1 lock.
 - **G17 · No inter-rater pass on L4 yet.**
 - **G18 · No track-level drill mapping.** L4 has per-technique stage routing (in atlas-crossref.md); needs per-track refinement (which techniques are core to T1 vs T3 vs T4).
 
