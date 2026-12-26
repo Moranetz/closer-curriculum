@@ -148,7 +148,7 @@ The threshold is intentionally below 100% because the field's literature on tech
 
 Three reasons, in priority order:
 
-1. **It's where folklore lives.** L1 (substrate) is a well-studied sports-science problem. L2 (self-model) is metacognition; the literature is mature. L3 (other-model) is social-cognition; mature. L5–L7 are organizational and selection problems with their own honest empirical baselines. L4 is where 35 named techniques claim to work, and where 15 of them have zero peer-reviewed evidence. The field's confidence-evidence gap is concentrated here.
+1. **It's where folklore lives.** L1 (substrate) is a well-studied sports-science problem. L2 (self-model) is metacognition; the literature is mature. L3 (other-model) is social-cognition; mature. L5–L7 are organizational and selection problems with their own honest empirical baselines. L4 is where most of the named techniques sit, and for several of them my search found no direct test. That search also missed studies it should have found, so the gap may be smaller than it looks. The field's confidence-evidence gap is concentrated here.
 
 2. **It's where the practitioner canon overdetermines training.** Every sales training program over-indexes on L4. The result: vocabulary saturation, delivery underexercise, contraindication ignorance, stacking by accident. Curriculum L4 work is largely about restoring the operations the canon collapses.
 
