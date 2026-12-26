@@ -2,7 +2,7 @@
 
 > **STATUS: Pre-release v0.1.** Phase C pilot pending. Methodology + scaffolding shipped; outcome data does not yet exist. Read [`GATE_A_DIGEST.md`](GATE_A_DIGEST.md) for the honest receipts and [`curriculum/phase-c-pilot/PROTOCOL.md`](curriculum/phase-c-pilot/PROTOCOL.md) for what comes next.
 
-A behavioral-mechanics curriculum for sales mastery. Built on a Bayesian meta-analysis of sales-closing techniques (the [Closing Evidence Atlas](https://github.com/Moranetz/closing-evidence-atlas)). Seven mastery layers, five primary tracks, ten gated stages, Atlas-governed technique inventory. Pre-registered methodology. Honest receipts.
+A behavioral-mechanics curriculum for sales mastery. Built on the [Closing Evidence Atlas](https://github.com/Moranetz/closing-evidence-atlas), a search for experiments behind sales-closing techniques. Several of its early results have since been corrected. Seven mastery layers, five primary tracks, ten gated stages, Atlas-governed technique inventory.
 
 ---
 
