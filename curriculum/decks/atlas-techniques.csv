@@ -1,6 +1,6 @@
 front,back,tags
 What is the mechanism of `fitd` (foot-in-the-door)?,"Small initial compliance creates self-perception of being a compliant person; subsequent larger request is harder to refuse without identity inconsistency. Behavioral: commitment-consistency + self-perception theory.",compliance fitd mechanism
-What is the Atlas prior on `fitd`?,Well-studied (Burger 1999 meta-analysis; Pascual & Guéguen 2005). But effect substantially smaller than Freedman & Fraser 1966 original; significant heterogeneity by request-similarity, request-gap, identity-relevance.,compliance fitd verdict
+What is the Atlas prior on `fitd`?,"Well-studied (Burger 1999 meta-analysis; Pascual & Guéguen 2005). But effect substantially smaller than Freedman & Fraser 1966 original; significant heterogeneity by request-similarity, request-gap, identity-relevance.",compliance fitd verdict
 What is the canonical practitioner source for `fitd`?,"Cialdini 1984 'Influence' (Commitment & Consistency chapter); also Hopkins 1980, Sandler 1996.",compliance fitd source
 What is the primary failure mode of `fitd`?,"Reverse-causation: in commercial repeat-game contexts, the small ask itself can poison the target if perceived as transactional. Atlas tags it well-studied; Burger 1999 flags heterogeneity.",compliance fitd failure
 What is the mechanism of `ditf` (door-in-the-face)?,"Large initial request creates perception of concession when retreating to target; reciprocity norm activated. Behavioral: perceptual contrast + reciprocity-of-concessions.",compliance ditf mechanism
@@ -14,8 +14,8 @@ What is the mechanism of `tna` (that's-not-all)?,Sequential added bonuses before
 What is the Atlas prior on `tna`?,Partially-studied (Burger 1986; Pollock et al. 1998). Effect heterogeneous by domain.,compliance tna verdict
 What is a contraindication for `tna`?,Buyer who reads the bonus-stack as pressure rather than value — typically procurement specialists or persuasion-knowledge-high buyers. Backfires.,compliance tna failure
 What is the mechanism of `disrupt-then-reframe` (DTR)?,Unexpected pattern disruption creates micro-confusion; reframe in same breath bypasses critical evaluation. Behavioral: cognitive-load + reframe sequencing.,compliance dtr mechanism
-What is the Atlas prior on `disrupt-then-reframe`?,Well-studied for original effect; REPLICATION CONCERNS per Carpenter 2013. Critical anti-citation.,compliance dtr verdict
-What is the failure mode of `disrupt-then-reframe`?,The Carpenter 2013 cupcake-study replication failed. Curriculum routes to Stage 3 recognition only; do not drill as deployable until Atlas-G3 verdict.,compliance dtr failure
+What is the Atlas prior on `disrupt-then-reframe`?,"Well-studied. Carpenter & Boster 2009, a meta-analysis, found it raised compliance (r = .28 overall, .20 in sales).",compliance dtr verdict
+What is the failure mode of `disrupt-then-reframe`?,"It works by confusing the buyer, who may feel tricked later. The curriculum keeps it at Stage 3, recognition only.",compliance dtr failure
 What is the mechanism of `reciprocity`?,"Norm of reciprocation creates obligation following unsolicited gift, favor, or concession. Behavioral: social-exchange norm + asymmetric obligation.",cialdini reciprocity mechanism
 What is the Atlas prior on `reciprocity`?,Well-studied. One of the strongest single-principle survivors in Cialdini's six.,cialdini reciprocity verdict
 What is the canonical practitioner source for `reciprocity`?,"Cialdini 1984; Sandler 1996; Voss 2016 (concession-pairing). Origin: Regan 1971, Hare Krishna airport-flower studies.",cialdini reciprocity source
@@ -100,5 +100,5 @@ What is the Atlas prior on `mutual-close-plan`?,"UNTESTED-IN-DATABASE under labe
 What is the mechanism of `multi-threading`?,Parallel relationships across stakeholders prevents single-point-of-failure on close. Behavioral: redundancy + champion-power-distribution.,environment multi-threading mechanism
 What is the Atlas prior on `multi-threading`?,"UNTESTED-IN-DATABASE academically; Challenger Customer (CEB 2015) commercial data strongly supports.",environment multi-threading verdict
 Which six techniques are folklore-risk-HIGH in the Atlas?,"`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`. All UNTESTED-IN-DATABASE. Stage 3 recognition only.",folklore-risk-high
-Which Atlas technique is the canonical anti-folklore citation?,"`disrupt-then-reframe` — well-studied original effect but Carpenter 2013 replication concerns. The curriculum cites both sides.",anti-folklore
+Which technique did this curriculum wrongly say had failed replication?,"`disrupt-then-reframe`. It cited a 2013 paper about a different technique, ""but you are free"". The real meta-analysis (Carpenter & Boster 2009) found an effect.",anti-folklore
 Which Atlas technique has the strongest empirical base?,"`calibrated-question` — backed by MI/OARS literature (1500+ RCTs). Closer rivals: `extreme-anchor`, `precise-anchor`, `loss-framing`, `labeling`.",strongest-evidence

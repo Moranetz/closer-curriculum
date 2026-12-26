@@ -30,7 +30,7 @@ Source types differ in epistemic weight, format, throughput, and what they can v
 | **Practitioner canon (books)** | PDF + chapter-by-chapter extraction; per-book *claims index* with Atlas cross-reference | 4–8 hr / book | Named techniques (cross-checked against Atlas); mechanism vocabulary; failure-mode catalogs |
 | **Adjacent-domain literature** (trial law, debate, improv, hostage, copywriting) | Same as practitioner canon | 4–8 hr / book | Cross-domain mechanism transfer; calibrates anti-folklore by showing the same skill named differently in 3+ fields |
 | **Public speaker corpora** (already in `persuasion-trainer`) | Schema normalization only — already tagged | minutes | Layer 4 drill substrate; example bank for technique recognition |
-| **Marion's `sales-instrument` outreach data** | Live schema; already pre-registered | live | Stage-6 calibration baseline; reply-rate ground truth against named techniques |
+| **Marion's `sales-instrument` outreach data** | Plan written, no data yet | not started | Stage-6 calibration baseline; reply-rate ground truth against named techniques |
 | **Fresh top-performer ride-along corpus** | Recording + consent + Whisper + per-turn annotation | 8–12 hr / call incl. annotation | Highest-value, highest-cost; gold-standard Layer 5 substrate |
 | **Industry data + comp-plan corpora** | RepVue / Glassdoor / public 10-K analysis | 1 hr per source | Layer 7 (selection) ground truth on where top-decile skill maps to top-decile income |
 

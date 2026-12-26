@@ -27,7 +27,7 @@ A technique with Atlas verdict `folklore` does not enter Stage-3 or Stage-4 dril
 | `ditf` | Door-in-the-face | compliance | partially-studied | medium | recognition: extreme-then-retreat; delivery: concession-as-signal; stacking: anchors `extreme-anchor` | S3 + S4 |
 | `lowball` | Low-ball | compliance | partially-studied | medium-high | recognition: commit-then-raise; delivery: post-commitment price reveal; stacking: dangerous in repeat-game | S3 only (ethics-flagged) |
 | `tna` | That's-not-all | compliance | partially-studied | medium | recognition: serial bonuses before counter; delivery: cadence of additions; stacking: pairs with `reciprocity` | S3 + S4 |
-| `disrupt-then-reframe` | Disrupt-then-reframe | compliance | well-studied (original); replication concerns | high (Carpenter 2013 caution) | recognition: pattern-interrupt window; delivery: micro-confusion + reframe in same breath; stacking: brittle | S3 only |
+| `disrupt-then-reframe` | Disrupt-then-reframe | compliance | well-studied (meta-analysis: Carpenter & Boster 2009) | medium | recognition: pattern-interrupt window; delivery: micro-confusion + reframe in same breath; stacking: brittle | S3 only |
 | **B · Cialdini six principles** | | | | | | |
 | `reciprocity` | Reciprocity | social-cue | well-studied | low | recognition: unsolicited concession opportunity; delivery: asymmetric gift; stacking: foundation under most compliance moves | S3 + S4 + S5 |
 | `scarcity` | Scarcity | framing | well-studied | low-medium (overused → backfire) | recognition: real vs. manufactured scarcity; delivery: time-bound concrete constraint; stacking: with `loss-framing` | S3 + S4 + S5 |
@@ -60,7 +60,7 @@ A technique with Atlas verdict `folklore` does not enter Stage-3 or Stage-4 dril
 | `extreme-anchor` | Extreme anchor | negotiation-anchor | well-studied | low | recognition: opening-number moment; delivery: defensible extreme; stacking: with `ditf` | S3 + S4 + S5 |
 | `precise-anchor` | Precise number anchor | negotiation-anchor | well-studied (Mason et al. 2013) | low | recognition: any pricing offer; delivery: 3-significant-figure precision; stacking: under `extreme-anchor` | S3 + S4 + S5 |
 | `anchor-with-range` | Range anchor | negotiation-anchor | partially-studied (Ames & Mason 2015) | low-medium | recognition: collaborative-frame negotiation; delivery: backed-bottom range; stacking: with `bracketing` | S3 + S4 |
-| `bracketing` | Bracketing | negotiation-anchor | untested-in-database under this label | medium | recognition: target-anchored negotiation; delivery: target-as-midpoint range; stacking: with `anchor-with-range` | S3 only (pending verdict) |
+| `bracketing` | Bracketing | negotiation-anchor | partially-studied (Ames & Mason 2015) | medium | recognition: target-anchored negotiation; delivery: target-as-midpoint range; stacking: with `anchor-with-range` | S3 only (pending verdict) |
 | **G · Post-objection** | | | | | | |
 | `feel-felt-found` | Feel-felt-found | post-objection | untested-in-database | high (scripted-cliche risk) | recognition: emotion-spike objection; delivery: structured but unscripted; stacking: with `social-proof` | S3 only (pending verdict) |
 | `isolate-and-conquer` | Isolate-the-objection | post-objection | untested-in-database | medium | recognition: surface-objection moment; delivery: "is this the only thing standing between us?" stem; stacking: with `commitment-consistency` | S3 + S4 (advanced) |
@@ -76,7 +76,7 @@ A technique with Atlas verdict `folklore` does not enter Stage-3 or Stage-4 dril
 
 The Atlas verdict column updates when Atlas Phase 3 ships per-technique findings. Until then:
 
-- **`well-studied` (prior)** — Phase A treats as deployable-with-monitoring. Atlas Phase 3 could still demote (e.g., DTR's well-studied original effect with Carpenter-2013 replication concerns).
+- **`well-studied` (prior)** — Phase A treats as deployable-with-monitoring. Atlas Phase 3 could still demote.
 - **`partially-studied` (prior)** — Phase A treats as deployable with explicit selection-effect tagging.
 - **`untested-in-database` (prior)** — Phase A treats as *folklore-pending-verdict*. Drilled at Stage 3 for recognition only. Does not enter Stage 4–5 drills as a deployable move until Atlas-G3 promotes.
 

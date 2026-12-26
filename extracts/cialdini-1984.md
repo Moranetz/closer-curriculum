@@ -87,7 +87,7 @@ status: draft
   - *Selection effects*: meta-analytic effect smaller than Freedman & Fraser 1966 original; situational moderators substantial.
 
 - **Claim 9.** Disrupt-then-reframe (unexpected pattern disruption followed by reframe in same breath) bypasses critical evaluation. (Ch. *Commitment and Consistency*, sub-section; expanded in 2016 *Pre-Suasion*.)
-  - *Atlas verdict*: `disrupt-then-reframe` taxonomy_id — well-studied for original effect; **replication concerns** per Carpenter 2013.
+  - *Atlas verdict*: `disrupt-then-reframe` taxonomy_id — well-studied. A 2009 meta-analysis (Carpenter & Boster) found an effect, smaller in sales.
   - *Selection effects*: classic Davis & Knowles 1999 cupcake study failed to replicate at scale.
 
 ## 2. Mechanism vocabulary
@@ -115,7 +115,7 @@ status: draft
 
 - **Single-shot framing.** Cialdini's source studies are dominated by single-shot compliance contexts; the curriculum operates primarily in repeat-game commercial contexts where some principles flip sign. The Atlas-cross-reference flags these where known.
 - **Defense-as-recipient-only.** Cialdini frames the defense as recipient awareness; the curriculum adds the operator-side discipline (don't deploy techniques whose mechanism doesn't survive the buyer reading the transcript at renewal).
-- **DTR claim outdated.** The Carpenter 2013 replication concerns post-date the 1984 publication; the 2021 edition partially updates but the rhetoric in the original survives in derivative practitioner training.
+- **DTR post-dates this book.** The technique was first published in 1999 (Davis & Knowles).
 
 ## 6. Open questions raised
 

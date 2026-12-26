@@ -8,7 +8,7 @@
 
 ## F1 · DEPLOYING ATLAS-DEMOTED TECHNIQUES WITH CONFIDENCE
 
-**Mechanism.** Practitioner canon teaches roughly 35 named techniques. Per Atlas priors, ~13 are `untested-in-database` and several `well-studied` techniques (notably `disrupt-then-reframe` per Carpenter 2013) carry replication concerns. An operator confident in folklore moves loses calibration without losing self-trust.
+**Mechanism.** Practitioner canon teaches roughly 35 named techniques. Per Atlas priors, ~13 are `untested-in-database`. An operator confident in folklore moves loses calibration without losing self-trust.
 
 **Observable signature.** Operator names a structural-close ("Ben Franklin," "sharp-angle") as a go-to; cites a practitioner source; never references the empirical record.
 
@@ -166,5 +166,5 @@
 
 - `atlas-crossref.md` (this path) — per-technique Atlas verdicts.
 - `mechanism.md` (this path) — recognition / delivery / recovery / contraindication / stacking primitives.
-- `bibliography.md` (this path) — Cialdini, Voss, Hormozi, Sandler, SPIN, Challenger, Burger 1999, O'Keefe & Hale 1998, Carpenter 2013, MI / OARS literature.
+- `bibliography.md` (this path) — Cialdini, Voss, Hormozi, Sandler, SPIN, Challenger, Burger 1999, O'Keefe & Hale 1998, Carpenter & Boster 2009, MI / OARS literature.
 - L3 F1 / F5 / F12 are the upstream Layer-3 failures that feed L4 F3, F6, F13.

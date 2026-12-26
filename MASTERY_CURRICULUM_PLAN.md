@@ -182,7 +182,7 @@ The curriculum is unbuildable without an operationalized practice layer. Substan
 - **`closing-evidence-atlas`** — empirical-truth verdict on every technique (Layer 4 governance).
 - **`close-detector`** (stub) — will tag closing-technique deployment in live transcripts (Layer 4 + 5 measurement).
 - **`closer-sparring`** (stub) — local-first persona library + real-time scoring (Stage 4–5 drills).
-- **`sales-instrument`** — pre-registered A/B test on Marion's own cold outreach (Stage 6 reference architecture).
+- **`sales-instrument`** — a planned A/B test on Marion's own cold outreach (Stage 6 reference architecture). It has not started.
 
 ### Gaps to build for the curriculum
 
@@ -306,7 +306,7 @@ The plan ships in four phases, each with explicit gates. Marion reviews at each 
 
 Several adjacent things might look like overlap with this plan. They are not.
 
-- **The Atlas** establishes empirical truth on individual techniques. The curriculum operationalizes Atlas survivors into a teachable progression. Different artifact, same evidence base.
+- **The Atlas** lists the techniques and the studies its search found. Its effect sizes and its count of untested techniques were withdrawn in December 2026. The curriculum operationalizes Atlas survivors into a teachable progression. Different artifact, same evidence base.
 - **`persuasion-trainer`** is a drill harness with curated speaker chunks. The curriculum uses it as the Stage-3/4 drill substrate. The trainer is not itself the curriculum.
 - **`charisma-training-game`** addresses Layer 2 substrate. The curriculum incorporates it as Stage-1 content. The game is not the curriculum.
 - **`sales-instrument`** is Marion's own self-experiment. The curriculum uses its schema as the Stage-6 outcome-ledger pattern, generalized across students.

@@ -61,7 +61,7 @@ status: draft
 - **Claim 4.** "Commercial Teaching" must be a *Reframe* — surface a problem the customer didn't know they had, where the source's solution is uniquely positioned to resolve it.
   - *Practitioner mechanism*: insight that disrupts the customer's mental model creates a new buying criterion the source's product satisfies and competitors don't.
   - *Literal mechanism*: agenda-setting effect plus `disrupt-then-reframe` cousin; sets evaluation criteria the seller controls.
-  - *Atlas verdict*: partial — adjacent to `disrupt-then-reframe` (well-studied original, replication concerns per Carpenter 2013) and `loss-framing`.
+  - *Atlas verdict*: partial — adjacent to `disrupt-then-reframe` (well-studied; smaller effect in sales, Carpenter & Boster 2009) and `loss-framing`.
   - *Direction*: positive on outcome `seller-controlled buying criteria`.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -125,7 +125,7 @@ status: draft
 
 - **Conflict with relationship-selling canon.** The book actively positions against the rapport-first / trust-first orthodoxy (Mackay 1988; Tracy 1995). Curriculum note: not a clean Atlas-supported demotion of `liking` — `liking` remains substrate-level — but the book correctly identifies that *substrate ≠ move*. Relationship-builder reps confuse substrate maintenance for primary technique.
 - **Conflict with discovery-only orthodoxy.** SPIN-as-interrogation framing (where the rep asks until the buyer surfaces their own pain) is treated as insufficient in complex deals where the buyer does not know the pain. Curriculum note: complementary, not contradictory — SPIN works inside a Challenger sequence as the post-reframe consolidation move.
-- **"Teach, Tailor, Take Control" as scripted sequence risks `disrupt-then-reframe` folklore.** The reframe move shares mechanism family with DTR, which has replication concerns (Carpenter 2013). Curriculum note: tag the reframe move with the same epistemic humility the Atlas applies to DTR.
+- **"Teach, Tailor, Take Control" as scripted sequence is not `disrupt-then-reframe`.** DTR confuses the buyer first; Challenger teaches them something. Studies of one are not evidence for the other.
 - **"4.5× lift" headline is a moderated correlation, not a causal estimate.** The book occasionally narrates it as causal. Curriculum note: every curriculum surface that cites the 4.5× number must accompany it with the moderator (complex sales only) and the selection-effect tags.
 - **Conflict with B2B-6.8-stakeholders finding (Adamson, Toman, Spenner 2015).** *The Challenger Sale* (2011) talks primarily about the rep–buyer dyad; the 2015 follow-up undermines the dyad framing by showing buying is a consensus problem. Curriculum note: extract the 2015 book as a separate record; do not let 2011 stand alone as the B2B model.
 

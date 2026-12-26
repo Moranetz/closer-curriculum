@@ -58,7 +58,7 @@ Phase A shipped **71 markdown files** — full Phase-A scaffolding for every one
 
 These survive multi-agent agreement; the rest live in their respective `mechanism.md` / `failure-modes.md`.
 
-1. **Most-folklore-risk techniques cluster in the structural-close family.** Six of the eight structural closes (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, plus `feel-felt-found` and `reverse-objection`) are `untested-in-database` per Atlas priors. They're taught everywhere and tested nowhere. The curriculum routes them to Stage-3 recognition only.
+1. **Most-folklore-risk techniques cluster in the structural-close family.** Six of the eight structural closes (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, plus `feel-felt-found` and `reverse-objection`) are `untested-in-database` per Atlas priors. The curriculum routes them to Stage-3 recognition only. (December 2026: alternative-choice has since turned up in one study of trust. The first search missed published work, so read "untested" as "not found yet".)
 
 2. **The L3 anti-folklore anchor is real.** Per `eyal-steffel-epley-2018`, perspective-*taking* (instructed) does NOT improve interpersonal accuracy; perspective-*getting* (asking) does. This is the strongest single anti-folklore finding in the research base; it inverts the dominant practitioner advice.
 
@@ -85,7 +85,7 @@ These survive multi-agent agreement; the rest live in their respective `mechanis
 Aggregated from all 12 `gaps.md` files in priority order:
 
 1. **Inter-rater reliability pass.** Methodology requires 10% sample re-extraction by a second agent. Zero done. **Single highest-priority Phase-B work** to validate Phase A.
-2. **Atlas-grade meta-analyses unextracted.** Burger 1999 (FITD), O'Keefe & Hale 1998 (DITF), Eyal-Steffel-Epley 2018 (perspective-taking), Webb 2012 (emotion-regulation), Carpenter 2013 (DTR replication failure). All weight-1 or weight-2; all currently bibliography-only. ~5 extractions.
+2. **Atlas-grade meta-analyses unextracted.** Burger 1999 (FITD), O'Keefe & Hale 1998 (DITF), Eyal-Steffel-Epley 2018 (perspective-taking), Webb 2012 (emotion-regulation), Carpenter & Boster 2009 (disrupt-then-reframe). All weight-1 or weight-2; all currently bibliography-only. ~5 extractions.
 3. **Practitioner canon extractions deferred.** Rackham SPIN, Dixon & Adamson Challenger, Sandler, Keenan GAP, Watkins First 90 Days. ~5 extractions. The L4 + L5 + L7 layers depend on these.
 4. **Top-performer ride-along corpora.** Phase-A could not source these. Gold-standard L5 evidence base. Phase-B candidate: consent-and-recording partnership with named operators via Pavilion / Bowery / direct.
 5. **Stacking compatibility matrix** for L4 (35×35 technique pairs). Named primitive; not specified.
@@ -131,7 +131,7 @@ These are the choices Phase B will execute against. Pre-registered here so the p
 1. **Approve Phase B execution under the same methodology + schemas, or amend.** Default-proceed-on-silence per cross-session rule §4.
 2. **Phase-B sub-task priority.** Suggested order from §3:
    - B1 — Inter-rater pass on all 11 existing extracts (single highest-priority validation).
-   - B2 — 5 Atlas-grade meta-analysis extractions (Burger 1999, O'Keefe & Hale 1998, Eyal-Steffel-Epley 2018, Webb 2012, Carpenter 2013).
+   - B2 — 5 Atlas-grade meta-analysis extractions (Burger 1999, O'Keefe & Hale 1998, Eyal-Steffel-Epley 2018, Webb 2012, Carpenter & Boster 2009).
    - B3 — 5 practitioner canon extractions (Rackham, Dixon & Adamson, Sandler, Keenan, Watkins).
    - B4 — Persona library expansion in `closer-sparring`.
    - B5 — Scoring rubric build + inter-rater validation.

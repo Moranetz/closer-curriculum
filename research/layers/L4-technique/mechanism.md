@@ -116,7 +116,7 @@ The 35-technique Atlas taxonomy is the noun layer L4 operates on. L4 mastery is 
 
 L4 mastery *is*:
 
-- Selecting one of the 14 survivor-tier techniques (or honestly using a fragile / DESERT technique with explicit awareness of the missing evidence base) in real time.
+- Selecting one of the 14 techniques with 5 or more likely studies (or honestly using a fragile / DESERT technique with explicit awareness of the missing evidence base) in real time.
 - Executing it with phonetic / lexical / timing fluency.
 - Recovering when it misses.
 - Refusing to deploy it when contraindicated.

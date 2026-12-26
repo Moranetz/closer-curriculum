@@ -2,7 +2,7 @@
 
 > **STATUS: Pre-release v0.1.** Phase C pilot pending. Methodology + scaffolding shipped; outcome data does not yet exist. Read [`GATE_A_DIGEST.md`](GATE_A_DIGEST.md) for the honest receipts and [`curriculum/phase-c-pilot/PROTOCOL.md`](curriculum/phase-c-pilot/PROTOCOL.md) for what comes next.
 
-A behavioral-mechanics curriculum for sales mastery. Built on a pre-registered Bayesian meta-analysis of 35 closing techniques (the [Closing Evidence Atlas](https://github.com/Moranetz/closing-evidence-atlas)). Seven mastery layers, five primary tracks, ten gated stages, Atlas-governed technique inventory. Pre-registered methodology. Honest receipts.
+A behavioral-mechanics curriculum for sales mastery. Built on a Bayesian meta-analysis of sales-closing techniques (the [Closing Evidence Atlas](https://github.com/Moranetz/closing-evidence-atlas)). Seven mastery layers, five primary tracks, ten gated stages, Atlas-governed technique inventory. Pre-registered methodology. Honest receipts.
 
 ---
 
@@ -38,7 +38,7 @@ This one keeps them separate on purpose.
 
 | Practitioner canon | This curriculum |
 |---|---|
-| Names a top performer; cites their book; teaches their technique | Cross-references the technique against pre-registered meta-analysis verdicts; teaches only what survives |
+| Names a top performer; cites their book; teaches their technique | Cross-references the technique against meta-analysis verdicts; teaches only what survives |
 | "Build rapport" / "be empathetic" | Tags perspective-getting (asking) vs. perspective-taking (instructed) per Eyal-Steffel-Epley 2018 — only the first improves accuracy |
 | "Top performers do X" | Pre-registers what we'll observe before checking, then publishes the gap honestly |
 | Assumes substrate | Tests substrate (HRV + sleep + voice + working memory) as Stage 0 |
@@ -49,11 +49,11 @@ This one keeps them separate on purpose.
 
 This curriculum sits on top of the **Closer Foundation** research program — five interlocking repositories:
 
-- [`closing-evidence-atlas`](https://github.com/Moranetz/closing-evidence-atlas) — pre-registered systematic review + Bayesian meta-analysis of named sales-closing techniques.
+- [`closing-evidence-atlas`](https://github.com/Moranetz/closing-evidence-atlas) — systematic review and Bayesian meta-analysis of named sales-closing techniques.
 - `close-detector` — transformer classifier tagging closing-technique deployment in transcripts (stub).
 - `closer-sparring` — local-first practice agent with persona library and real-time scoring (in build).
 - `delta-mechanics` — Tan et al. 2016 replication on Cornell ChangeMyView corpus.
-- [`sales-instrument`](https://github.com/Moranetz/sales-instrument) — pre-registered 4-arm A/B test on personal cold outreach pipeline.
+- [`sales-instrument`](https://github.com/Moranetz/sales-instrument) — a planned four-arm test of cold outreach openers. It has not started.
 
 The curriculum (this repo) is the pedagogical layer that converts those instruments into a teachable progression. Cross-repo coherence is the value — each piece reads as one program, not disconnected weekend projects.
 

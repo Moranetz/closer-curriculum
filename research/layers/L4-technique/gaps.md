@@ -16,7 +16,7 @@
 - **G6 · Dixon & Adamson *The Challenger Sale* (2011) extraction.** Bibliography references; not extracted. Direct Atlas crossover (`authority`, `loss-framing`, `mutual-close-plan`, `multi-threading`).
 - **G7 · Keenan *Gap Selling* (2018) extraction.** Bibliography references; not extracted. Adjacent to Atlas `spin-implication` but with sharper problem-magnification framing.
 - **G8 · Burger 1999 FITD meta-analysis** and **O'Keefe & Hale 1998 DITF meta-analysis** — direct Atlas-grade weight-1 sources. Need full extractions; bibliography mentions them as Atlas-priors.
-- **G9 · Carpenter 2013 DTR replication concern.** The canonical anti-folklore citation for `disrupt-then-reframe`. Needs extraction.
+- **G9 · Carpenter & Boster 2009 on DTR.** Corrected December 2026: this said "Carpenter 2013 replication concern", which is a paper about a different technique. Abstract read; full text still needs extraction.
 - **G10 · Belfort *Way of the Wolf* extraction (with ethics tags).** F7 in failure-modes flags the contamination risk; need a tagged extraction so the curriculum can teach recognition without endorsement.
 
 ## Gaps in mechanism coverage
