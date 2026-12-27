@@ -1,6 +1,6 @@
 # Outcome Ledger — Schema v0.1
 
-> Per-deal logging template that generalizes the `sales-instrument` architecture to any curriculum-grade student in Stages 6–9. Pre-registered hypothesis, deployed-technique tags, outcome at named horizons, named-failure-mode attribution on loss.
+> Per-deal logging template that generalizes the `sales-instrument` architecture to any curriculum-grade student in Stages 6–9. A prediction written down before the deal plays out, deployed-technique tags, outcome at named horizons, named-failure-mode attribution on loss.
 
 **Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** Phase B v0.1. Locked at Gate B.
 
@@ -14,7 +14,7 @@ Three reasons the ledger is non-optional:
 
 1. **The student needs it to retain L6 calibration.** Tetlock-grade calibration requires outcome-tracked predictions. The ledger is the substrate.
 2. **The curriculum needs it for Phase-D outcome auditing.** Without it, we have no way to know whether students reach top-decile.
-3. **The student's market-value benefits from it.** Per Marion's positioning thesis: an operator who can show 18 months of pre-registered predictions vs. observed outcomes has a credential other operators don't.
+3. **It's hard to remember being wrong.** A prediction with a date on it can't be quietly revised after the deal closes. "Pre-registered" below only means it was written in this file first. Nobody outside checks it.
 
 ---
 
