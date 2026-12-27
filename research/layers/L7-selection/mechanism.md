@@ -170,7 +170,7 @@ The curriculum's L7 stage explicitly teaches the *interaction-level* reasoning, 
 
 ## 3 · What L7 is *not*
 
-Pre-registered exclusions, to prevent scope creep:
+Exclusions set in advance, to prevent scope creep:
 
 - **Not negotiation tactics.** Tactic-level moves are L4. Selection-level moves are L7. A great calibrated question used in the wrong seat still produces bottom-quartile outcomes.
 - **Not pipeline mathematics.** Forecast accuracy and pipeline coverage are L6. Choosing a firm whose pipeline math is favorable is L7.

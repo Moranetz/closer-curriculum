@@ -152,7 +152,7 @@
 
 ## F13 · CALIBRATED-QUESTION REGRESSION TO LEADING-QUESTION
 
-**Mechanism.** The `calibrated-question` (per MI / OARS literature: well-studied) is structurally an open + how/what stem that invites buyer-generated rationale. Under live pressure, operator regresses to leading-question phrasing ("Don't you think the implementation timeline favors moving sooner?") that signals as a calibrated question but functions as anchoring. The technique's empirical support does not transfer to its mis-execution.
+**Mechanism.** The `calibrated-question` (used in motivational interviewing) is structurally an open + how/what stem that invites buyer-generated rationale. Under live pressure, operator regresses to leading-question phrasing ("Don't you think the implementation timeline favors moving sooner?") that signals as a calibrated question but functions as anchoring. The technique's empirical support does not transfer to its mis-execution.
 
 **Observable signature.** Open questions trail into yes/no; buyer-elaboration averages <15 seconds per ask; operator's intended-vs-actual question text differs on transcript review.
 

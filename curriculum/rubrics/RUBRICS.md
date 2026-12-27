@@ -311,7 +311,7 @@ For every gate test on Stages 0–8:
 4. **Final score = mean of reviewer scores** if κ ≥ 0.7.
 5. **Student's self-prediction logged separately** as calibration data (not part of pass decision).
 
-For Phase A v0.1: rubrics are pre-registered but inter-rater validation has not yet been run. Phase B follow-up validation target: κ ≥ 0.7 on 5 independent graders across each rubric.
+For Phase A v0.1: rubrics were written in advance, but inter-rater validation has not yet been run. Phase B follow-up validation target: κ ≥ 0.7 on 5 independent graders across each rubric.
 
 ---
 

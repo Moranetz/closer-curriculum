@@ -1,6 +1,6 @@
 # Epistemic Weight Ranking — v0.1
 
-> The 1–5 epistemic-weight scale used in every extraction's frontmatter. Pre-registered. Locked at Gate A.
+> The 1–5 epistemic-weight scale used in every extraction's frontmatter. Written before the extractions and not registered anywhere.
 
 **Status:** v0.1 — **LOCKED at Gate A on 2026-05-12**.
 
@@ -10,7 +10,7 @@
 
 | Weight | What it means | Examples |
 |---|---|---|
-| **1** | Pre-registered meta-analysis with multiverse robustness; or systematic review of replication-resilient primary studies. The Atlas's own Bayesian aggregation outputs land here. | Burger 1999 FITD meta-analysis; Cochrane-style reviews; the Atlas itself once published. |
+| **1** | Pre-registered meta-analysis with multiverse robustness; or systematic review of replication-resilient primary studies. The Atlas's own pooled results don't count here: they were withdrawn in December 2026. | Burger 1999 FITD meta-analysis; Cochrane-style reviews; the Atlas itself once published. |
 | **2** | High-quality primary empirical study with adequate N, transparent methodology, and at least one independent replication. | Cialdini et al. 1978 lowball; Tan et al. 2016 ChangeMyView corpus study; longitudinal sales-performance studies (Roberge HubSpot N≥hundreds). |
 | **3** | Industry-data report with named methodology and N, but no independent replication. Practitioner book by a top-decile operator with case-study data. Top-performer interview corpora when multiple unrelated performers agree. | RepVue compensation surveys; Forrester B2B-buyer reports; Roberge *Sales Acceleration Formula* (data-backed); Pavilion benchmarking reports. |
 | **4** | Single top-performer practitioner book or extended interview. Named operator, traceable claims, but causal claims rest on personal track record only. | Voss 2016; Hormozi 2023 *$100M Offers*; Sandler 1996; SPIN-era Rackham. |

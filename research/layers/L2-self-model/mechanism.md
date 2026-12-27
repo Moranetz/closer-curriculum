@@ -1,6 +1,6 @@
 # L2 — Self-Model: Mechanism Decomposition
 
-> What Layer 2 actually is, in named primitives. Pre-registered before drill-set construction. Pre-Gate-A draft.
+> What Layer 2 actually is, in named primitives. Written before the drills. Pre-Gate-A draft.
 
 **Owner:** Marion Moranetz · **Layer:** L2 — Self-model · **Drafted:** 2026-05-12 · **Status:** draft v0.1.
 

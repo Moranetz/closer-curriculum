@@ -36,7 +36,7 @@ What is the mechanism of `commitment-consistency`?,Prior public stance creates p
 What is the Atlas prior on `commitment-consistency`?,Partially-studied. Public + written + effortful commitments compound the effect.,cialdini cc verdict
 What is the canonical practitioner source for `commitment-consistency`?,"Cialdini 1984; SPIN linkage questions (Rackham 1988); Sandler.",cialdini cc source
 What is the mechanism of `loss-framing`?,Asymmetric weighting of losses vs. gains; status-quo bias activated. Behavioral: prospect theory + endowment effect.,framing loss-framing mechanism
-What is the Atlas prior on `loss-framing`?,Well-studied (broad framing literature; Tversky & Kahneman 1981).,framing loss-framing verdict
+What is the Atlas prior on `loss-framing`?,Widely studied. Reviews that compare the two wordings directly find little or no difference between gain and loss framing.,framing loss-framing verdict
 What is the canonical practitioner source for `loss-framing`?,Tversky & Kahneman 1981; Dixon & Adamson 2011 ('cost of inaction'); Cialdini 2021.,framing loss-framing source
 What is the mechanism of `gain-framing`?,Outcome-positive framing matches promotion-focus regulatory state. Behavioral: regulatory-fit.,framing gain-framing mechanism
 What is the Atlas prior on `gain-framing`?,Partially-studied. Effect heterogeneous by buyer's regulatory focus; not a universal positive.,framing gain-framing verdict
@@ -64,11 +64,11 @@ What is the Atlas prior on `puppy-dog`?,Partially-studied (endowment literature 
 What is the mechanism of `sharp-angle` close?,Locks objection into commitment via conditional concession. Behavioral: commitment-consistency exploitation under live pressure.,close sharp-angle mechanism
 What is the Atlas prior on `sharp-angle`?,UNTESTED-IN-DATABASE. Folklore-risk-high. Ethics-flagged in repeat-game.,close sharp-angle verdict
 What is the mechanism of `calibrated-question`?,Open-ended how/what-stem invites buyer-generated elaboration; converts no-stance to problem-solving stance. Behavioral: open-question form + autonomy preservation.,question calibrated mechanism
-What is the Atlas prior on `calibrated-question`?,Well-studied via MI/OARS literature (1500+ RCTs in motivational-interviewing).,question calibrated verdict
+What is the Atlas prior on `calibrated-question`?,Studied as one part of motivational interviewing in counselling. That doesn't show it works alone or in sales.,question calibrated verdict
 What is the canonical practitioner source for `calibrated-question`?,"Voss 2016; Miller & Rollnick 2012 (MI); Rackham 1988 (SPIN implication/need-payoff is structurally calibrated).",question calibrated source
 What is the primary failure mode of `calibrated-question`?,Regression to leading-question phrasing under live pressure (L4 F13). 'Don't you think the timeline favors moving sooner?' signals as calibrated but functions as anchoring.,question calibrated failure
 What is the mechanism of `labeling` (affect labeling)?,Verbalizing emotion reduces amygdala activation (Lieberman 2007 fMRI); signals empathy. Behavioral: affect-labeling effect.,question labeling mechanism
-What is the Atlas prior on `labeling`?,Well-studied (Lieberman 2007 + replications).,question labeling verdict
+What is the Atlas prior on `labeling`?,Studied in labs as naming your own feelings. That isn't the same as naming a buyer's.,question labeling verdict
 What is the primary failure mode of `labeling`?,Deployed as script ('it seems like...' 6+ times per call) — persuasion-knowledge fires; effect inverts.,question labeling failure
 What is the mechanism of `mirroring`?,"Last-3-words echo signals attention; minimal-encourager extends counterparty turn. Behavioral: minimal-encouragers from MI.",question mirroring mechanism
 What is the Atlas prior on `mirroring`?,Partially-studied. Commercial-context studies thinner than MI clinical.,question mirroring verdict
@@ -101,4 +101,4 @@ What is the mechanism of `multi-threading`?,Parallel relationships across stakeh
 What is the Atlas prior on `multi-threading`?,"UNTESTED-IN-DATABASE academically; Challenger Customer (CEB 2015) commercial data strongly supports.",environment multi-threading verdict
 Which six techniques are folklore-risk-HIGH in the Atlas?,"`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`. All UNTESTED-IN-DATABASE. Stage 3 recognition only.",folklore-risk-high
 Which technique did this curriculum wrongly say had failed replication?,"`disrupt-then-reframe`. It cited a 2013 paper about a different technique, ""but you are free"". The real meta-analysis (Carpenter & Boster 2009) found an effect.",anti-folklore
-Which Atlas technique has the strongest empirical base?,"`calibrated-question` — backed by MI/OARS literature (1500+ RCTs). Closer rivals: `extreme-anchor`, `precise-anchor`, `loss-framing`, `labeling`.",strongest-evidence
+Which Atlas technique has the strongest empirical base?,"This card can't be answered from the Atlas. Its own pooled results were withdrawn in December 2026, and nobody has ranked these techniques since.",strongest-evidence

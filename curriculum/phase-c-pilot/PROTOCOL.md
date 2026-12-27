@@ -14,7 +14,7 @@ Three failure modes a public release without pilot cannot detect:
 2. **Gate-test rubrics fail inter-rater reliability at scale.** A first trial of the form surfaced schema-issues; pilot is where they're tested.
 3. **Stage-progression assumptions are wrong.** Estimated 44 weeks to Stage 9; actual may be 30 or 80 depending on substrate distributions in the pilot population.
 
-The pilot is the curriculum's own `sales-instrument`-style A/B test. Pre-registered, transparent, outcome-published.
+The pilot is the curriculum's own `sales-instrument`-style A/B test. It hasn't run and isn't registered anywhere. The plan is to publish the outcome either way.
 
 ---
 

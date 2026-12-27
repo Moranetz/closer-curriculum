@@ -1,6 +1,6 @@
 # Persona Library — v0.1
 
-> 15 personas across the 5 primary tracks. Each persona is a structured buyer-model for `closer-sparring` and curriculum Stage 4–6 drills. Schema is pre-registered. Drill harness target.
+> 15 personas across the 5 primary tracks. Each persona is a structured buyer-model for `closer-sparring` and curriculum Stage 4–6 drills. The schema was written before the personas. Drill harness target.
 
 **Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** Phase B v0.1. Phase B target was 30; v0.1 ships 15 — half the persona library. Remaining 15 in Phase B follow-up.
 

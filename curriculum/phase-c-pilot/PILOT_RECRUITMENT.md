@@ -1,6 +1,6 @@
 # Pilot Recruitment — v0.1
 
-> How the N=3 pilot cohort is recruited. Pre-registered selection criteria + outreach script + screening protocol. Honest about the cohort's selection effects.
+> How the N=3 pilot cohort is recruited. Selection criteria set in advance + outreach script + screening protocol. Honest about the cohort's selection effects.
 
 **Owner:** Marion Moranetz · **Drafted:** 2026-05-12 · **Status:** Phase C v0.1.
 

@@ -25,7 +25,7 @@
 └── curriculum/                                     # Phase B target — empty
 ```
 
-Total Phase A v0.1 file count: **71 markdown files** (excluding the 4 pre-registration schemas + 2 plan/methodology docs).
+Total Phase A v0.1 file count: **71 markdown files** (excluding the 4 schemas written in advance + 2 plan/methodology docs).
 
 ---
 

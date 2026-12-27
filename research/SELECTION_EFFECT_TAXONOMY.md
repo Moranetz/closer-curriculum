@@ -1,6 +1,6 @@
 # Selection-Effect Taxonomy — v0.1
 
-> The controlled vocabulary for `selection_effect_tags` in extraction frontmatter. Every source carries the selection effects that could produce its claims without the claims being causal. Pre-registered. Locked at Gate A.
+> The controlled vocabulary for `selection_effect_tags` in extraction frontmatter. Every source carries the selection effects that could produce its claims without the claims being causal. Written in advance and not registered anywhere. Locked at Gate A.
 
 **Status:** v0.1 — **LOCKED at Gate A on 2026-05-12**.
 
