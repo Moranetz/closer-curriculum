@@ -1,10 +1,14 @@
 # Closer Curriculum
 
-A draft course in selling, in ten stages. It starts with sleep, voice and nerves, and ends with choosing which company to sell for.
+A top seller's advice can be an accurate description of a good territory.
 
-Most sales books mix up three questions: what closes one deal, what builds a career, and what research supports. This course keeps them apart. It also counts luck. A great number can come from a good territory or a generous pay plan, and [this list](research/SELECTION_EFFECT_TAXONOMY.md) covers the ways a top seller's advice can mislead you.
+Someone sells more than everyone else and writes down what they do. Maybe those habits caused it. Maybe the best accounts went to them because they were already good, or the pay plan rewarded exactly that behaviour. The advice reads the same either way.
 
-**Nobody has taken the course yet.** I planned a test with three people and haven't run it.
+This is a draft course in ten stages, starting with sleep, voice and nerves and ending with choosing which company to sell for. Before each deal you write down your odds of winning and what you think will decide it. Afterwards you check. That's there to stop you doing to yourself what the bestsellers do to their readers.
+
+It applies the same suspicion to its own shelf. The 16 book summaries are drafts, several written without the book open, and I took the quotes out because nobody had checked them. I planned a test with three people and haven't run it. So this is a course about evidence that doesn't have any for itself yet.
+
+[This list](research/SELECTION_EFFECT_TAXONOMY.md) covers the ways a top seller's advice can mislead you.
 
 ## What's here
 
@@ -20,7 +24,7 @@ Start with [stage 0](curriculum/stage-0-substrate/README.md). To practice agains
 
 ## What to be careful with
 
-The source summaries are drafts. Several were written without the book open, and none has been checked by a second person. I've removed the quotes because they hadn't been checked. Go to the book before you repeat anything from them.
+No second person has checked the source summaries. Go to the book before you repeat anything from them.
 
 The ratings of how well each technique is studied came from [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas), which I've since had to correct.
 
