@@ -8,7 +8,7 @@
 
 ## Gaps in the source base
 
-- **G1 · Watkins *The First 90 Days* (2013) extraction.** Highest-priority L7 source not yet extracted. Onboarding-selection-effect mechanics are directly L7. Phase B candidate; coordinator did not reach it in this session.
+- **G1 · Watkins *The First 90 Days* (2013) extraction.** Highest-priority L7 source not yet extracted. Onboarding-selection-effect mechanics are directly L7. Not done yet.
 - **G2 · Moore *Crossing the Chasm* (1991; rev. 1999, 2014) extraction.** Bibliography references; the canonical category-stage taxonomy needed for L7 F8 (market-timing error).
 - **G3 · RepVue annual report extraction.** Most actionable single L7 source for comp + attainment data. Bibliography references; needs structured extraction per report year.
 - **G4 · Bridge Group "Sales Compensation" annual reports extraction.** Same as RepVue; complementary cohorting.
