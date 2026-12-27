@@ -48,7 +48,7 @@ No page numbers: I didn't have one edition in front of me to check them against.
 - **Claim 2.** The listing-presentation is a **scripted-shell, conversational-middle** sequence: the room-walk and the closing ask are choreographed; the property-discussion and price-discussion are improvised on the seller's reactions. (Chapter: "Get the Listing" / FKD model section)
   - *Practitioner mechanism*: Serhant teaches a memorized opening (the walk-in routine, the props, the first three sentences) and a memorized close (the explicit ask for the listing with a fixed sequence of objection-preempts), with the middle held loosely.
   - *Literal mechanism*: cognitive-load allocation — script-discipline at high-load moments (entry impression; commitment extraction) frees working memory for the buyer-reading task in the middle. Maps to `competence-signaling-cues` (entry) and `commitment-consistency` (close).
-  - *Atlas verdict*: survivor on the cognitive-load mechanism; the specific FKD sequence is `untested-in-database`.
+  - *Atlas verdict*: survivor on the cognitive-load mechanism; the specific FKD sequence is `no-test-listed`.
   - *Direction*: positive on listing-conversion outcome (the sample is Serhant's own listings; comparator is the same operator's pre-FKD performance, which is not an A/B).
   - *Cross-confirmed by*: [ferry-mike-scripts, belfort-2017-way-of-the-wolf, feldman-1969-method] — see `patterns.md` Pattern 2.
   - *Conflicts with*: []
@@ -57,7 +57,7 @@ No page numbers: I didn't have one edition in front of me to check them against.
 - **Claim 3.** **Tonal range and physical choreography do the persuasion lifting** in a listing presentation; the content of the price recommendation is largely fixed (it is the market's number, not the operator's).
   - *Practitioner mechanism*: Serhant describes deliberate pacing, room-walk staging, and prop use (clipboard, comparable sheets) as the persuasion channel; the actual price recommendation is the comparable-market analysis number which the seller could find without him.
   - *Literal mechanism*: prosodic and non-verbal channels dominate when the verbal content is fixed; the buyer's certainty update is non-verbally driven. Maps to `prosodic-certainty-signal`.
-  - *Atlas verdict*: partial — `prosodic-certainty-signal` is Atlas-named; the specific non-verbal-prop choreography is `untested-in-database`.
+  - *Atlas verdict*: partial — `prosodic-certainty-signal` is Atlas-named; the specific non-verbal-prop choreography is `no-test-listed`.
   - *Direction*: positive on conversion; `outcome-not-measured` against a no-prop baseline.
   - *Cross-confirmed by*: [belfort-2017-way-of-the-wolf, johnstone-1979-impro] — see `patterns.md` Pattern 4.
   - *Conflicts with*: []
@@ -75,7 +75,7 @@ No page numbers: I didn't have one edition in front of me to check them against.
 - **Claim 5.** The operator's **personal brand** is the durable asset; the brokerage / firm / employer is fungible. The book is explicit that the reader should build personal brand independent of any firm. (Chapter: "Develop a Brand of One")
   - *Practitioner mechanism*: Serhant attributes his ability to leave Nest Seekers / found SERHANT. to the personal brand he built independently (TV, YouTube, book).
   - *Literal mechanism*: in a 1099 / commission-only domain, the firm provides leads and back-office but does not own the operator's relationships; brand is the operator's BATNA against the firm.
-  - *Atlas verdict*: `untested-in-database` as a sales technique; it is more an industry-structure observation.
+  - *Atlas verdict*: `no-test-listed` as a sales technique; it is more an industry-structure observation.
   - *Direction*: positive on operator-level income; null or negative on firm-level retention (the firm loses the brand-builder).
   - *Cross-confirmed by*: [cardone-sell-or-be-sold, brunson-expert-secrets]
   - *Conflicts with*: []

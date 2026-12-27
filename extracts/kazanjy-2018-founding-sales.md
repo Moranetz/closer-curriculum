@@ -67,7 +67,7 @@ status: draft
 - **Claim 5.** The founder's calendar is the company's strategy document during the founder-led-sales window. Time-allocation drift is the leading indicator of motion failure. (ch. on founder time)
   - *Practitioner mechanism*: founders who spend <60% of their week on customer-facing work in the $0–$1M ARR band are deferring the learning that creates the playbook.
   - *Literal mechanism*: opportunity-cost framing on a non-fungible resource (founder hours).
-  - *Atlas verdict*: untested-in-database — quantitative version of this claim is not in the Atlas.
+  - *Atlas verdict*: no-test-listed — quantitative version of this claim is not in the Atlas.
   - *Direction*: positive on `playbook-emergence-by-$1M-ARR` outcome.
   - *Cross-confirmed by*: [paul-graham-essays-2009-2012 (pending)]
   - *Conflicts with*: []

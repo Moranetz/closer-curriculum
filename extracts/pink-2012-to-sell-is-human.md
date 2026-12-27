@@ -59,7 +59,7 @@ The book is structured in three Parts:
 - **Claim 3.** "Caveat emptor" is the wrong frame now; "caveat venditor" (seller-beware) is the right one — when buyers can independently verify almost every claim, sellers who cut corners lose faster than they ever could before. (Part One, Chapter 3)
   - *Practitioner mechanism*: argument from review-platform economics; sellers' bad behaviour is now persistent and discoverable.
   - *Literal mechanism*: reputation-asymmetry in repeated games; standard reciprocity / reputation literature applies.
-  - *Atlas verdict*: untested-in-database for the seller-beware framing directly; partial support via the reputation-systems literature.
+  - *Atlas verdict*: no-test-listed for the seller-beware framing directly; partial support via the reputation-systems literature.
   - *Direction*: positive on long-run-revenue outcome (honest sellers compound; aggressive closers decay).
   - *Cross-confirmed by*: []
   - *Conflicts with*: legacy high-pressure-closing literature (see Atlas's folklore tier).
@@ -95,7 +95,7 @@ The book is structured in three Parts:
 - **Claim 7 — Buoyancy, sub-claim.** *Interrogative self-talk* ("can I move this person?") outperforms *declarative self-talk* ("I will move this person") for actual task performance. Pink cites Senay / Albarracín / Noguchi 2010 *Psychological Science*. (Part Two, Chapter 5)
   - *Practitioner mechanism*: replace pre-call affirmations with interrogative form.
   - *Literal mechanism*: interrogative form prompts intrinsic motivation retrieval; declarative form does not.
-  - *Atlas verdict*: untested-in-database; the original Senay et al. result has had mixed replication attempts.
+  - *Atlas verdict*: no-test-listed; the original Senay et al. result has had mixed replication attempts.
   - *Direction*: claimed positive on task-performance.
   - *Cross-confirmed by*: [oettingen-mental-contrasting tradition (adjacent, not identical)]
   - *Conflicts with*: pure-affirmation self-help tradition.
@@ -122,7 +122,7 @@ The book is structured in three Parts:
 - **Claim 10 — Improvise.** When the script breaks down, three improvisational rules apply: (a) hear offers (treat the counterpart's words as proposals not obstacles), (b) say "yes, and…" (additive over corrective), (c) make your partner look good. (Part Three, Chapter 8)
   - *Practitioner mechanism*: explicit borrowing from theatrical improvisation (Johnstone-tradition).
   - *Literal mechanism*: status-coordination (see `extracts/johnstone-1979-impro.md`); reciprocity; face-management.
-  - *Atlas verdict*: untested-in-database for the specific Pink synthesis; component primitives (additive framing, reciprocity, face-management) have Atlas support.
+  - *Atlas verdict*: no-test-listed for the specific Pink synthesis; component primitives (additive framing, reciprocity, face-management) have Atlas support.
   - *Direction*: claimed positive on rapport / continued-engagement outcomes.
   - *Cross-confirmed by*: [johnstone-1979-impro]
   - *Conflicts with*: scripted-objection-handling tradition.

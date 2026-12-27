@@ -1,6 +1,6 @@
 # Layer 4 — Technique · Mechanism
 
-> What L4 *is*, decomposed. Not a re-list of the 35-technique Atlas taxonomy (the Atlas owns that). The named primitives of *technique mastery* — the operations a rep performs on a technique in order to deploy it without being deployed by it.
+> What L4 *is*, decomposed. Not a re-list of the 39-technique Atlas list (the Atlas owns that). The named primitives of *technique mastery* — the operations a rep performs on a technique in order to deploy it without being deployed by it.
 
 **Status:** v0.1 draft. Not locked.
 
@@ -86,7 +86,7 @@ This document decomposes those five operations into named primitives, with opera
 
 **Operational test.** Given five buyer-context cards, the rep names which techniques are contraindicated and why. Sub-mastery looks like "any technique can be deployed if executed well." (This is the Belfort-mind-virus signal.)
 
-**Failure mode if CONTRAINDICATION is missing.** Manipulation-reflex-in-repeat-game. The rep deploys a single-shot move in a multi-shot context. Visible in the data as high close-rate, low net-retention. The Closer Foundation's interest in delta-mechanics is partly to give reps a more durable substitute.
+**Failure mode if CONTRAINDICATION is missing.** Manipulation-reflex-in-repeat-game. The rep deploys a single-shot move in a multi-shot context. Visible in the data as high close-rate, low net-retention.
 
 ### 1.5 STACKING
 
@@ -108,9 +108,9 @@ This document decomposes those five operations into named primitives, with opera
 
 ## 2 · L4 ≠ technique inventory
 
-The 35-technique Atlas taxonomy is the noun layer L4 operates on. L4 mastery is *not*:
+The 39-technique Atlas list is the noun layer L4 operates on. L4 mastery is *not*:
 
-- Knowing all 35 technique names.
+- Knowing all 39 technique names.
 - Knowing the Atlas verdict on each.
 - Knowing which Cialdini principle each maps to.
 

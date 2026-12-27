@@ -26,7 +26,7 @@ For each named claim, page references are intentionally omitted because this ext
 - **Claim 1.** Every interaction encodes a status transaction; the actor (and by extension, the operator) can deliberately play higher or lower than the partner irrespective of formal rank. (§ "Status")
   - *Practitioner mechanism*: actors trained to play "one point above" or "one point below" the partner reliably alter how the scene reads to audience.
   - *Literal mechanism*: status posture (vertical posture, head stillness, gaze duration, pause comfort, volume floor, terminal-syllable drop) is read by observers within ~2 seconds and triggers prestige-route or dominance-route inference per Cheng et al. 2013.
-  - *Atlas verdict*: untested-in-database (status work has not been Atlas-tagged as a technique; vocabulary substrate only).
+  - *Atlas verdict*: no-test-listed (status work has not been Atlas-tagged as a technique; vocabulary substrate only).
   - *Direction*: positive on perceived-authority outcome (audience rating); not measured on commercial outcome.
   - *Cross-confirmed by*: [cheng-tracy-2013, anderson-john-keltner-2012-status]
   - *Conflicts with*: []
@@ -35,7 +35,7 @@ For each named claim, page references are intentionally omitted because this ext
 - **Claim 2.** Most untrained people have a "preferred status" they default to in every situation; this default is invisible to them but obvious to others. (§ "Status")
   - *Practitioner mechanism*: improv exercises that ask the actor to switch status reveal which direction is easy and which is uncomfortable; the uncomfortable direction is the default's complement.
   - *Literal mechanism*: SOKA (Vazire 2010) — observable behavioral defaults are better known to others than to self.
-  - *Atlas verdict*: untested-in-database.
+  - *Atlas verdict*: no-test-listed.
   - *Direction*: descriptive; not an outcome claim.
   - *Cross-confirmed by*: [vazire-2010-soka, meisner-longwell-1987-on-acting]
   - *Conflicts with*: []
@@ -44,7 +44,7 @@ For each named claim, page references are intentionally omitted because this ext
 - **Claim 3.** High-status play and low-status play are independently trainable; competence requires both, not preference for one. (§ "Status")
   - *Practitioner mechanism*: paired exercises where the actor plays high in one scene, low in the next, with feedback from director and audience.
   - *Literal mechanism*: behavioral range under volitional control; analogous to Ericsson's deliberate-practice expansion of motor repertoire (Ericsson et al. 1993).
-  - *Atlas verdict*: untested-in-database.
+  - *Atlas verdict*: no-test-listed.
   - *Direction*: positive on perceived-range outcome.
   - *Cross-confirmed by*: [rodenburg-2002-presence, meisner-longwell-1987-on-acting]
   - *Conflicts with*: []
@@ -53,7 +53,7 @@ For each named claim, page references are intentionally omitted because this ext
 - **Claim 4.** "Status specialists" — people who can only play one direction — make weak collaborators on stage. (§ "Status")
   - *Practitioner mechanism*: scenes between two high-status players collapse into competition; scenes between two low-status players collapse into mutual deference; in both cases, the dramatic engine dies.
   - *Literal mechanism*: status complementarity as a coordination mechanism. The Chameleon failure mode (`failure-modes.md` #7) is the inverse — the operator who can only mirror, with no anchor.
-  - *Atlas verdict*: untested-in-database; high face-validity in multi-stakeholder sales contexts.
+  - *Atlas verdict*: no-test-listed; high face-validity in multi-stakeholder sales contexts.
   - *Direction*: positive (status range) on perceived-collaboration outcome.
   - *Cross-confirmed by*: [cheng-tracy-2013]
   - *Conflicts with*: []
@@ -62,7 +62,7 @@ For each named claim, page references are intentionally omitted because this ext
 - **Claim 5.** Status play is physical first, verbal second; trying to play high status with low-status body fails. (§ "Status")
   - *Practitioner mechanism*: actor instructed to play high while keeping shoulders rolled forward and gaze averted produces a scene the audience reads as inauthentic high.
   - *Literal mechanism*: non-verbal channel dominates verbal channel when they conflict, consistent with non-verbal-leakage research (Ekman et al.).
-  - *Atlas verdict*: untested-in-database.
+  - *Atlas verdict*: no-test-listed.
   - *Direction*: positive on perceived-authenticity outcome.
   - *Cross-confirmed by*: [rodenburg-2002-presence, linklater-1976-freeing]
   - *Conflicts with*: []

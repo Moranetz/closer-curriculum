@@ -8,7 +8,7 @@
 
 ## F1 · DEPLOYING ATLAS-DEMOTED TECHNIQUES WITH CONFIDENCE
 
-**Mechanism.** Practitioner canon teaches roughly 35 named techniques. Per Atlas priors, ~13 are `untested-in-database`. An operator confident in folklore moves loses calibration without losing self-trust.
+**Mechanism.** Practitioner canon teaches 39 named techniques in this course's list. For about a third, the course has no direct test to point to. An operator confident in folklore moves loses calibration without losing self-trust.
 
 **Observable signature.** Operator names a structural-close ("Ben Franklin," "sharp-angle") as a go-to; cites a practitioner source; never references the empirical record.
 
@@ -128,7 +128,7 @@
 
 ## F11 · POST-OBJECTION SCRIPT CALCIFICATION
 
-**Mechanism.** The post-objection cluster (`feel-felt-found`, `isolate-and-conquer`, `reverse-objection`) is all `untested-in-database` per Atlas priors but heavily scripted in practitioner training. Operators reach for the script on objection-trigger without checking if the objection is genuine, performative, or misdirected.
+**Mechanism.** The post-objection cluster (`feel-felt-found`, `isolate-and-conquer`, `reverse-objection`) is all `no-test-listed` per Atlas priors but heavily scripted in practitioner training. Operators reach for the script on objection-trigger without checking if the objection is genuine, performative, or misdirected.
 
 **Observable signature.** Rep responds to "we're not ready" with `feel-felt-found` regardless of whether "we're not ready" was about timing, authority, status-quo bias, or competitive evaluation; the same canned response across taxonomically different objections.
 
@@ -140,13 +140,13 @@
 
 ## F12 · OVER-CONFIDENCE IN STRUCTURAL CLOSES
 
-**Mechanism.** Six of eight structural-close techniques (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, plus partials) are `untested-in-database` per Atlas priors. They feel powerful in the moment because they create binary commit-or-resist pressure. The feeling-of-effect inflates confidence in the technique's actual effect.
+**Mechanism.** Six of eight structural-close techniques (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, plus partials) are `no-test-listed` per Atlas priors. They feel powerful in the moment because they create binary commit-or-resist pressure. The feeling-of-effect inflates confidence in the technique's actual effect.
 
 **Observable signature.** Closes attributed to the structural move ("the alternative-choice closed it"); no comparison to counterfactual; folklore-risk-`high` techniques over-represented in self-reported go-to list.
 
 **Downstream consequence.** Layer 6 forecast calibration drifts because the operator over-weights deals where they "felt the close" via structural move.
 
-**Contraindication.** Per `atlas-crossref.md`, route these techniques to Stage-3 recognition only until Atlas-G3 publishes verdicts. Do not drill them as deployable in Stage 4/5.
+**Contraindication.** Per `atlas-crossref.md`, route these techniques to Stage-3 recognition only. Do not drill them as deployable in Stage 4/5.
 
 ---
 

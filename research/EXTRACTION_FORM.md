@@ -47,7 +47,7 @@ A numbered list. For every named claim in the source:
 - **Claim {n}.** ≤25-word paraphrase. (p.{page} | t={timestamp})
   - *Practitioner mechanism*: how the source says it works.
   - *Literal mechanism*: same mechanism in behavioral-science vocabulary.
-  - *Atlas verdict*: survivor | partial | folklore | untested-in-database | n/a
+  - *Atlas verdict*: survivor | partial | folklore | no-test-listed | n/a
   - *Direction*: positive | negative | null on outcome {name}.
   - *Cross-confirmed by*: [source_id, source_id, ...]
   - *Conflicts with*: [source_id, source_id, ...]

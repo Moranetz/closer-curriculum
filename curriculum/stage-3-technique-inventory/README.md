@@ -1,6 +1,6 @@
 # Stage 3 — Technique inventory
 
-> **Weeks 8–10.** Master the 35-technique Atlas taxonomy: mechanism, Atlas verdict, canonical example, failure mode, contraindication. The KNOWLEDGE stage — RECOGNITION primitive, not yet DELIVERY.
+> **Weeks 8–10.** Master the 39-technique Atlas list: mechanism, Atlas verdict, canonical example, failure mode, contraindication. The KNOWLEDGE stage — RECOGNITION primitive, not yet DELIVERY.
 
 **Trains:** L4 RECOGNITION primitive.
 **Prerequisites:** Stage 2 pass.

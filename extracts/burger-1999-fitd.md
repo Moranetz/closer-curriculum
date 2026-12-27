@@ -46,7 +46,7 @@ status: draft
 - **Claim 3.** FITD's effect is moderated by the *similarity* between the initial small request and the target request. Greater similarity → larger effect. (pp. 308–311)
   - *Practitioner mechanism*: a related small ask "primes" the buyer for the bigger ask.
   - *Literal mechanism*: self-perception inference about being a person-who-does-this-kind-of-thing requires construal continuity between requests.
-  - *Atlas verdict*: partial — moderator is well-established within the FITD lit; transfer to sales is untested-in-database.
+  - *Atlas verdict*: partial — moderator is well-established within the FITD lit; transfer to sales is no-test-listed.
   - *Direction*: positive on compliance when similar; null-to-negative when dissimilar.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []

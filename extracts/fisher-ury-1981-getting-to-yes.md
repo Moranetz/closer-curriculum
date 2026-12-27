@@ -31,7 +31,7 @@ Page references are intentionally omitted because this extraction was prepared w
 - **Claim 1.** Separate the people from the problem: negotiators are people first and substantive disputants second; relationship issues must be addressed in their own channel, not via the substantive terms. (Part II, Ch. 2)
   - *Practitioner mechanism*: distinguish *substantive* disagreement from *relationship* friction; address each in its own register so that relationship damage doesn't get smuggled into price concessions.
   - *Literal mechanism*: dual-channel emotion regulation in negotiation; reducing affective load on the substantive channel reduces escalation behaviors documented in conflict-research literature (Bazerman & Neale; Kahneman & Tversky on framing under affect).
-  - *Atlas verdict*: untested-in-database as a single technique; the underlying *affect-regulation* component is weight-2 in conflict-research literature.
+  - *Atlas verdict*: no-test-listed as a single technique; the underlying *affect-regulation* component is weight-2 in conflict-research literature.
   - *Direction*: positive on agreement-reached and on post-deal relationship continuity.
   - *Cross-confirmed by*: [mnookin-2000-beyond-winning, ury-1991-getting-past-no, noesner-2010-stalling-for-time]
   - *Conflicts with*: [camp-2002-start-with-no — Camp argues "warm" framing is itself a tactic the partner exploits]
@@ -49,7 +49,7 @@ Page references are intentionally omitted because this extraction was prepared w
 - **Claim 3.** Invent options for mutual gain: separate *generating* options from *deciding* among them; brainstorming under negotiation pressure is poor because evaluative judgment chills creative judgment. (Part II, Ch. 4)
   - *Practitioner mechanism*: a structured invention session in which no proposed option is evaluated until the set is complete; tools include the *circle chart* (problem → diagnosis → general approach → action ideas) and the *dovetailing differences* technique (parties' different valuations on the same issue create trade opportunities).
   - *Literal mechanism*: cognitive separation of divergent and convergent thinking under affective load; consistent with creativity-research findings on premature evaluation (Amabile).
-  - *Atlas verdict*: untested-in-database as a negotiation technique; underlying creativity-cognition literature is weight-2.
+  - *Atlas verdict*: no-test-listed as a negotiation technique; underlying creativity-cognition literature is weight-2.
   - *Direction*: positive on joint-gain outcome conditional on parties' willingness to invest the time.
   - *Cross-confirmed by*: [diamond-2010-getting-more, mnookin-2000-beyond-winning]
   - *Conflicts with*: []
@@ -85,7 +85,7 @@ Page references are intentionally omitted because this extraction was prepared w
 - **Claim 7.** What if they won't play? Use *negotiation jujitsu* — don't push back against the partner's positional argument; redirect their force back to the problem. (Part III, Ch. 7)
   - *Practitioner mechanism*: when the partner attacks your position, look behind it for interests; when they assert their position, ask the criteria behind it; when they attack you personally, recast the attack as an attack on the problem.
   - *Literal mechanism*: re-framing under provocation; refusing to ratify the partner's frame. Adjacent to motivational-interviewing's *rolling-with-resistance*.
-  - *Atlas verdict*: untested-in-database under that name; underlying re-framing literature is weight-2–3.
+  - *Atlas verdict*: no-test-listed under that name; underlying re-framing literature is weight-2–3.
   - *Direction*: positive on de-escalation outcome; effect on substantive outcome conditional on partner's tactics.
   - *Cross-confirmed by*: [ury-1991-getting-past-no — the entire book elaborates this, voss-2016 — same primitive under different naming]
   - *Conflicts with*: []
@@ -94,7 +94,7 @@ Page references are intentionally omitted because this extraction was prepared w
 - **Claim 8.** What if they use dirty tricks? Recognize the tactic; raise it explicitly with the partner; renegotiate the *rules of the game* before the substance. (Part III, Ch. 8)
   - *Practitioner mechanism*: three classes of dirty tricks — *deliberate deception* (phony facts, ambiguous authority, dubious intentions), *psychological warfare* (stressful situations, personal attacks, good-cop-bad-cop, threats), *positional pressure tactics* (refusal to negotiate, extreme demands, escalating demands, lock-in tactics, hardhearted partner, calculated delay, take-it-or-leave-it). Response: name the tactic, question its legitimacy, negotiate over it.
   - *Literal mechanism*: surfacing implicit-norms violations to the meta-level shifts the negotiation from substantive play to procedural play, where the violator is exposed.
-  - *Atlas verdict*: untested-in-database as a discrete technique; descriptive taxonomy of tactics has high field-validity.
+  - *Atlas verdict*: no-test-listed as a discrete technique; descriptive taxonomy of tactics has high field-validity.
   - *Direction*: positive on partner-tactic-cessation when the partner is *strategically* using tricks; null or negative when the partner believes the tactic is normal.
   - *Cross-confirmed by*: [ury-1991-getting-past-no, mnookin-2000-beyond-winning]
   - *Conflicts with*: [camp-2002-start-with-no — Camp would argue that *naming* the tactic gives it more force]

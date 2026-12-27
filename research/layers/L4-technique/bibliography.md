@@ -6,7 +6,7 @@
 
 **Status:** v0.1 draft. Not locked. Sources listed here are extraction *candidates*. Inclusion-gate verdicts happen at the per-source extraction step, not at bibliography assembly.
 
-**Source-of-truth taxonomy:** `closing-evidence-atlas/taxonomy/techniques.md` (39 techniques v0.1; expanding to 39 by Atlas-G1). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion in its change log.
+**Source-of-truth taxonomy:** `closing-evidence-atlas/taxonomy/techniques.md` (39 techniques). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion in its change log.
 
 **Atlas Stage-1 baseline** (from `closing-evidence-atlas/results/stage1_survivor_report.md`):
 - 14 techniques with 5 or more likely studies. The study calls these "survivors". That counts studies and says nothing about whether the technique works

@@ -82,9 +82,9 @@ Each track has `top-performers.md`, `patterns.md`, `failure-modes.md`, `selectio
 
 ## 4 · Atlas cross-reference state
 
-- `research/layers/L4-technique/atlas-crossref.md` — full 35-technique table with per-technique L4 mapping + folklore-risk + Stage-3/4/5 routing.
-- Atlas v0.1 taxonomy locked at 39 techniques. Closer Foundation memory notes Atlas grew to 39 during cataloging; sync after Atlas-G1 publishes v1.0.
-- 6 folklore-risk-`high` techniques flagged (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`). Routed to Stage-3 recognition-only until Atlas-G3 verdict.
+- `research/layers/L4-technique/atlas-crossref.md` — full 39-technique table with per-technique L4 mapping + folklore-risk + Stage-3/4/5 routing.
+- The table covers all 39 techniques in the study's list.
+- 6 folklore-risk-`high` techniques flagged (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`). Routed to Stage-3 recognition-only; the study that was meant to settle them was withdrawn.
 
 ---
 
@@ -95,7 +95,6 @@ Each track has `top-performers.md`, `patterns.md`, `failure-modes.md`, `selectio
 - **`tetlock-2015-superforecasting`** appears in L2, L6, L7, and T1, T2, T4, T5. Cross-layer source.
 - **`fisher-ury-1981`** appears in T4 and L3/L4/L5 (shared). One summary, kept under T4.
 - **`pink-2012-to-sell-is-human`** appears in T5 owner; L2/L3/L4 share. T5 explicitly avoided `cialdini-1984` collision by selecting Pink.
-- Atlas taxonomy version skew: v0.1 (35) here vs. v1.0+ (39) in Atlas program memory. Pending Atlas-G1 publish.
 
 ---
 

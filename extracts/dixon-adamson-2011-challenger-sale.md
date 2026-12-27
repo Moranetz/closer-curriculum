@@ -42,7 +42,7 @@ status: draft
 - **Claim 2.** Challengers are 4.5× more likely than the average rep to be top performers in complex/solution sales; in simple transactional sales the lift collapses (~2×, with Relationship Builders nearly matching).
   - *Practitioner mechanism*: complexity of the sale moderates which profile wins; complex deals reward reframing, simple deals reward responsiveness.
   - *Literal mechanism*: interaction effect between deal-complexity moderator and behavioral profile on top-performer status (top-quintile cutoff).
-  - *Atlas verdict*: untested-in-database (profile-level claim, not technique-level)
+  - *Atlas verdict*: no-test-listed (profile-level claim, not technique-level)
   - *Direction*: positive on outcome `top-quintile rep performance in complex B2B sales`.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -51,7 +51,7 @@ status: draft
 - **Claim 3.** The Challenger sequence is Teach → Tailor → Take Control, executed against the customer rather than for the customer.
   - *Practitioner mechanism*: deliver a commercial insight that reframes the customer's understanding of their own problem; tailor the insight to the specific stakeholder's economic drivers; assert control over price, process, and timeline.
   - *Literal mechanism*: a scripted sequence combining `authority` (insight-as-credential), `loss-framing` (status-quo cost made vivid), `concrete-construal` (specifics, numbers, named consequences), and assertive negotiation posture.
-  - *Atlas verdict*: partial — components (`authority`, `loss-framing`) are partially-to-well-studied; the integrated sequence is untested-in-database.
+  - *Atlas verdict*: partial — components (`authority`, `loss-framing`) are partially-to-well-studied; the integrated sequence is no-test-listed.
   - *Direction*: positive on outcome `complex-deal win rate`.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -87,7 +87,7 @@ status: draft
 - **Claim 7.** The Challenger model is the firm's capability, not the rep's personality — Challenger behavior can be taught and supported by sales-management infrastructure (insight content, deal-coaching frameworks).
   - *Practitioner mechanism*: organizational scaffolding produces Challenger behavior even from reps who don't naturally exhibit it.
   - *Literal mechanism*: shifts attribution from trait → environment + training; testable as a training-program effect, untested in the book.
-  - *Atlas verdict*: untested-in-database
+  - *Atlas verdict*: no-test-listed
   - *Direction*: positive on outcome `Challenger-behavior adoption rate`.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -109,7 +109,7 @@ status: draft
 - **Constructive-tension role-play** — *L5 / Stage 5.* Live role-play; rep must hold a contrary position when buyer pushes back on the reframe, without capitulating and without escalating to confrontation. Scoring rubric: capitulation moments (count, lower is better) + escalation moments (count, lower is better) + buyer-engagement signals (count, higher is better).
 - **Mutual close plan authoring** — *L4 / Stage 4.* From a discovery-call transcript, draft a one-page MAP with named stakeholder roles, decision dates, and rep-owned next steps. Scoring rubric: stakeholder coverage vs. 6.8-baseline + ownership-clarity per step + reversibility (which steps survive a stakeholder change).
 - **Multi-thread mapping** — *L4 / Stage 4.* For a given deal, identify the ≥3 parallel relationships needed; specify the asymmetric value each contact gets from the rep. Scoring rubric: relationship count + per-contact value-asymmetry described.
-- **Folklore-recognition exercise** — *L4 / Stage 3.* Read three Challenger-flavored transcripts; identify which moments are evidence-backed (`loss-framing`, `concrete-construal`, `silence`) and which are untested-in-database compound moves. Scoring rubric: per-move correct verdict against Atlas table.
+- **Folklore-recognition exercise** — *L4 / Stage 3.* Read three Challenger-flavored transcripts; identify which moments are evidence-backed (`loss-framing`, `concrete-construal`, `silence`) and which are no-test-listed compound moves. Scoring rubric: per-move correct verdict against Atlas table.
 
 ## 4. Failure modes named
 

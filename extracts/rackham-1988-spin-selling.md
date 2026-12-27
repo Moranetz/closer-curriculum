@@ -34,7 +34,7 @@ status: draft
 - **Claim 1.** Closing techniques (assumptive, alternative-choice, sharp-angle) correlate *negatively* with success on large-deal sales calls, though they remain effective on low-value calls. (Ch. 2)
   - *Practitioner mechanism*: high-pressure closes raise buyer anxiety; large-deal buyers have post-decision exposure that small-deal buyers don't, so anxiety dominates.
   - *Literal mechanism*: post-decision regret-avoidance inflates as deal size grows; pressure tactics that trigger reactance scale negatively with stakes.
-  - *Atlas verdict*: partial (consistent with `assumptive`, `alternative-choice`, `sharp-angle` sitting at `untested-in-database` with `high` folklore risk; Rackham's correlational evidence supports demotion, not promotion).
+  - *Atlas verdict*: partial (consistent with `assumptive`, `alternative-choice`, `sharp-angle` sitting at `no-test-listed` with `high` folklore risk; Rackham's correlational evidence supports demotion, not promotion).
   - *Direction*: negative on close-rate in large-deal segment.
   - *Cross-confirmed by*: []
   - *Conflicts with*: [the entire structural-close practitioner canon pre-1988]
@@ -70,7 +70,7 @@ status: draft
 - **Claim 5.** **Objection-handling skill** is overrated; the better predictor of large-deal success is **objection prevention** through earlier implication / need-payoff work. (Ch. 7)
   - *Practitioner mechanism*: most objections are reactions to premature advantage-giving; clean SPIN sequencing produces fewer objections per call rather than better responses to them.
   - *Literal mechanism*: front-loaded buyer self-persuasion crowds out the cognitive space objections occupy; objection-frequency is a lagging indicator of prior-question quality.
-  - *Atlas verdict*: untested-in-database as stated; reframes the post-objection cluster entirely.
+  - *Atlas verdict*: no-test-listed as stated; reframes the post-objection cluster entirely.
   - *Direction*: positive on advance-rate; negative on per-call objection count.
   - *Cross-confirmed by*: []
   - *Conflicts with*: [the feel-felt-found / boomerang / isolate-and-conquer canon — these all assume objections are the moment to do work]
@@ -79,7 +79,7 @@ status: draft
 - **Claim 6.** Small-call closes (assumptive / alternative-choice) increase close-rate when deal size is low and buyer has no post-purchase exposure; the SPIN framework does not claim to displace them in transactional contexts. (Ch. 2, scope note)
   - *Practitioner mechanism*: low-stakes buyers under-invest in deliberation; a structural prompt to decide tips them.
   - *Literal mechanism*: default-effect + decision-cost-avoidance; scales inversely with stakes.
-  - *Atlas verdict*: untested-in-database (Atlas tags `assumptive` and `alternative-choice` as untested; Rackham's claim is conditional and modest).
+  - *Atlas verdict*: no-test-listed (Atlas tags `assumptive` and `alternative-choice` as untested; Rackham's claim is conditional and modest).
   - *Direction*: positive in low-stakes; negative in high-stakes.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -114,7 +114,7 @@ status: draft
 
 ## 5. Anti-patterns surfaced
 
-- **The structural-close practitioner canon (assumptive / alternative-choice / sharp-angle as universal best-practice).** Conflicts with Rackham's correlational data on large-deal calls and with Atlas's tagging of these as `untested-in-database` + `high` folklore risk. Curriculum doctrine: teach as recognition (S3) only; do not drill as deployable in S4–S5 for any deal size > transactional.
+- **The structural-close practitioner canon (assumptive / alternative-choice / sharp-angle as universal best-practice).** Conflicts with Rackham's correlational data on large-deal calls and with Atlas's tagging of these as `no-test-listed` + `high` folklore risk. Curriculum doctrine: teach as recognition (S3) only; do not drill as deployable in S4–S5 for any deal size > transactional.
 - **Objection-handling-as-centerpiece pedagogy.** Conflicts with Claim 5. Curriculum doctrine: objection prevention via SPIN sequence is the upstream lever; objection-handling drills should be downstream and de-emphasized.
 - **Feature-dump training.** Conflicts with Claim 4. Curriculum doctrine: a statement is only a *benefit* if a buyer-articulated explicit need precedes it; features and advantages without that anchor are at best neutral and at worst negative.
 - **"Always Be Closing."** Rackham's data flatly contradicts ABC for large deals. Anti-pattern flagged for L5 sequencing.

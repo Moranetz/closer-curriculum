@@ -27,7 +27,7 @@ status: draft
 - **Claim 1.** The transition-type diagnosis (STARS: Start-up, Turnaround, Accelerated-growth, Realignment, Sustaining-success) determines which leadership moves produce results; same person + wrong-typed playbook = predictable failure.
   - *Practitioner mechanism*: Each STARS situation has distinct urgency, mandate, talent, and morale baselines; the leader's challenge / energy / criteria-for-success change accordingly.
   - *Literal mechanism*: Context-moderator selection effect — the situation pre-determines which of L1–L6 behaviors are rewarded. Variance attributed to "leadership skill" is partially the STARS-fit residual.
-  - *Atlas verdict*: untested-in-database (Atlas indexes closing techniques, not onboarding context; the claim is a Layer-7 candidate not a technique claim).
+  - *Atlas verdict*: no-test-listed (Atlas indexes closing techniques, not onboarding context; the claim is a Layer-7 candidate not a technique claim).
   - *Direction*: positive on outcome `time-to-first-meaningful-win` when type-matched; negative when type-mismatched.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -35,7 +35,7 @@ status: draft
 - **Claim 2.** New hires should secure "early wins" inside the first 90 days that visibly demonstrate value in terms the boss already cares about.
   - *Practitioner mechanism*: Early wins compound credibility, buy political capital, and unlock resources for the harder structural work in days 91–180.
   - *Literal mechanism*: Endowed-progress + reciprocity-of-trust at the principal–agent layer; identical to "first 30 days of a sales territory" dynamics in T1 ramp.
-  - *Atlas verdict*: untested-in-database
+  - *Atlas verdict*: no-test-listed
   - *Direction*: positive on outcome `tenure-survival-past-12-months` per Watkins's self-cited surveys.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -43,7 +43,7 @@ status: draft
 - **Claim 3.** "Negotiating success" with the new boss is itself a sequenced conversation set: situational diagnosis, expectations, style, resources, personal development — held in roughly that order across the first 30–60 days.
   - *Practitioner mechanism*: Front-loading the conversation about how success will be judged converts ambient ambiguity into a contract the leader can actually deliver against.
   - *Literal mechanism*: Goal-setting + criterion clarification; reduces the L7 manager-confound on later L1–L6 behaviors by making the evaluation function explicit.
-  - *Atlas verdict*: untested-in-database
+  - *Atlas verdict*: no-test-listed
   - *Direction*: positive on outcome `manager-rated-effectiveness-at-90-days`.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -51,7 +51,7 @@ status: draft
 - **Claim 4.** The leader who fails to "accelerate learning" in weeks 1–4 will be making structural decisions on a knowledge base shallower than the team they inherited — and the team will know.
   - *Practitioner mechanism*: Disciplined learning agenda (technical / cultural / political) precedes commitment to a direction.
   - *Literal mechanism*: Front-loaded discovery; in sales-onboarding terms, identical to ICP/competitive/product immersion before pipeline build.
-  - *Atlas verdict*: untested-in-database
+  - *Atlas verdict*: no-test-listed
   - *Direction*: positive on outcome `quality-of-90-day-strategic-decisions` (author-asserted, not measured).
   - *Cross-confirmed by*: []
   - *Conflicts with*: []
@@ -59,7 +59,7 @@ status: draft
 - **Claim 5.** "Match strategy to situation" — using STARS — is the highest-leverage single decision in the first 90 days, dominating both incumbent skill and personal style.
   - *Practitioner mechanism*: Wrong-typed strategy persists by inertia; the cost is measured in months of organizational drift before the mismatch is named.
   - *Literal mechanism*: Layer-7 (selection / situational fit) dominates Layer-1–6 (individual technique) when type-mismatch is severe — a structural argument for why the curriculum must teach situation-diagnosis before technique.
-  - *Atlas verdict*: untested-in-database
+  - *Atlas verdict*: no-test-listed
   - *Direction*: positive when matched; negative when mismatched.
   - *Cross-confirmed by*: []
   - *Conflicts with*: []

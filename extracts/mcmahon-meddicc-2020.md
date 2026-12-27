@@ -36,7 +36,7 @@ status: draft
 - **Claim 1.** Enterprise-deal forecast accuracy is governed by the operator's ability to inspect the deal against seven named elements (Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion, Competition); the absence of any one element is a forecast disqualifier. (Ch. "Introduction to MEDDICC")
   - *Practitioner mechanism*: each element is a falsifiable claim the operator must defend with named, dated buyer-side evidence. "I think we have it" is not evidence.
   - *Literal mechanism*: structured-judgment forecast aggregation; checklist-driven decision-making outperforms gestalt judgment in noisy, high-stakes domains (Kahneman *Noise* 2021; Tetlock superforecaster work).
-  - *Atlas verdict*: untested-in-database as a single technique; cross-confirmed at framework level by Force Management's hundreds of enterprise-org deployments.
+  - *Atlas verdict*: no-test-listed as a single technique; cross-confirmed at framework level by Force Management's hundreds of enterprise-org deployments.
   - *Direction*: positive on forecast-accuracy outcome; positive on win-rate within MEDDICC-qualified deals; possibly negative on raw pipeline-volume metric (disqualifying deals shrinks pipeline before it shrinks losses).
   - *Cross-confirmed by*: [roberge-2015, mcmahon-2021-qualified-sales-leader, iannarino-2017-lost-art]
   - *Conflicts with*: []
@@ -45,7 +45,7 @@ status: draft
 - **Claim 2.** *Metrics*: a qualified deal includes a buyer-stated, currency-denominated quantification of the cost of the status quo and the value of the proposed change. Operator-asserted ROI without buyer-confirmed metrics is not qualification. (Ch. "Metrics")
   - *Practitioner mechanism*: the operator must be able to repeat the buyer's metric, in the buyer's words, with the buyer's number, and have the buyer agree it is correct.
   - *Literal mechanism*: anchoring (Tversky & Kahneman 1974) applied to value, not price; pre-suasion (Cialdini 2016) of the evaluation frame.
-  - *Atlas verdict*: partial — anchoring is Atlas-survivor; specific application as a qualification gate is untested-in-database.
+  - *Atlas verdict*: partial — anchoring is Atlas-survivor; specific application as a qualification gate is no-test-listed.
   - *Direction*: positive on discount-magnitude outcome (less discounting when value is buyer-anchored).
   - *Cross-confirmed by*: [orlob-gong-2017-2022-corpus, iannarino-2017-lost-art]
   - *Conflicts with*: []
@@ -54,7 +54,7 @@ status: draft
 - **Claim 3.** *Economic buyer*: the qualification requires (a) the operator has met the economic buyer, (b) the operator can describe what the economic buyer cares about in the economic buyer's words, and (c) the economic buyer is aware the deal is in motion. (Ch. "Economic Buyer")
   - *Practitioner mechanism*: economic-buyer access is the most commonly missing element in late-stage enterprise deals; champion claims of "I have it covered" are systematically over-optimistic.
   - *Literal mechanism*: principal-agent problem internal to the buying organization; the champion has different incentives from the economic buyer and cannot reliably represent the latter's veto power.
-  - *Atlas verdict*: untested-in-database; high face validity; cross-confirmed by every named T1 operator.
+  - *Atlas verdict*: no-test-listed; high face validity; cross-confirmed by every named T1 operator.
   - *Direction*: positive on win-rate; positive on cycle-time (deals with EB access close 30–50% faster per Gong-derived commentary, weight 4 — figure not independently verified).
   - *Cross-confirmed by*: [reimer-2022-mega-deal-secrets, mcmahon-2021-qualified-sales-leader, iannarino-2018-eat-their-lunch]
   - *Conflicts with*: []
@@ -63,7 +63,7 @@ status: draft
 - **Claim 4.** *Decision criteria*: the operator must know, and ideally have helped shape, the written criteria against which competing offers will be evaluated. Criteria the operator has not influenced will be criteria the incumbent or strongest competitor has influenced. (Ch. "Decision Criteria")
   - *Practitioner mechanism*: ride the criteria-definition phase of the buyer's process; ghost-write the RFP if access permits.
   - *Literal mechanism*: pre-suasion (Cialdini 2016) at the evaluation-rubric layer; choice-architecture (Thaler & Sunstein 2008) applied to vendor selection.
-  - *Atlas verdict*: pre-suasion is partial-survivor in Atlas; specific application as criteria-shaping is untested-in-database.
+  - *Atlas verdict*: pre-suasion is partial-survivor in Atlas; specific application as criteria-shaping is no-test-listed.
   - *Direction*: positive on win-rate among RFP-driven deals.
   - *Cross-confirmed by*: [iannarino-2018-eat-their-lunch, sanders-2016-dealstorming]
   - *Conflicts with*: []
@@ -88,7 +88,7 @@ status: draft
 - **Claim 7.** *Champion*: a champion (a) has power and influence inside the buying org, (b) personally benefits from the deal closing, and (c) is willing to spend political capital to advance the deal in the operator's absence. Distinguished sharply from a *coach* (provides information but not advocacy). (Ch. "Champion")
   - *Practitioner mechanism*: champions are constructed through repeated risk-sharing transactions; they are not inherited from the inbound contact form.
   - *Literal mechanism*: reciprocity (Cialdini 1984) operating on information asymmetry — operator gives the champion information that makes the champion look better internally; champion reciprocates with advocacy.
-  - *Atlas verdict*: reciprocity is Atlas-survivor primitive; champion-construction is untested-in-database.
+  - *Atlas verdict*: reciprocity is Atlas-survivor primitive; champion-construction is no-test-listed.
   - *Direction*: strongly positive on win-rate (claimed); on cycle-time (variable; champion-driven deals can move faster or slower depending on champion's internal status).
   - *Cross-confirmed by*: [reimer-2022, iannarino-2018-eat-their-lunch, sanders-2016-dealstorming]
   - *Conflicts with*: []
@@ -97,7 +97,7 @@ status: draft
 - **Claim 8.** *Competition*: every enterprise deal has competition, including "no decision" and the internal-build option; the operator who claims "no competition" has not done the work to find it. (Ch. "Competition")
   - *Practitioner mechanism*: competition is mapped, not assumed-away. The named competitor's likely positioning, pricing, and champion are inventoried before the operator's own positioning is locked.
   - *Literal mechanism*: structured competitive analysis as decision-hygiene; analogous to pre-mortem (Klein 2007).
-  - *Atlas verdict*: pre-mortem is Atlas-adjacent; competitive-inventory specifically is untested-in-database.
+  - *Atlas verdict*: pre-mortem is Atlas-adjacent; competitive-inventory specifically is no-test-listed.
   - *Direction*: positive on win-rate in contested deals.
   - *Cross-confirmed by*: [iannarino-2018-eat-their-lunch, dixon-adamson-2011-challenger]
   - *Conflicts with*: []
@@ -105,7 +105,7 @@ status: draft
 - **Claim 9.** Forecast inspection should be a recurring weekly ritual at the manager level, with each deal defended against MEDDICC in the rep's own words. The ritual selects against "happy ears" (F2 in `failure-modes.md`). (Ch. on managerial inspection)
   - *Practitioner mechanism*: structured manager-rep cadence with falsifiable claims; deals failing inspection move out of commit.
   - *Literal mechanism*: pre-commitment (Schelling 1960) + accountability (Lerner & Tetlock 1999); operators inspected weekly behave differently from operators inspected at quarter-end.
-  - *Atlas verdict*: accountability effects are Atlas-survivor; specific MEDDICC-driven application is untested-in-database.
+  - *Atlas verdict*: accountability effects are Atlas-survivor; specific MEDDICC-driven application is no-test-listed.
   - *Direction*: positive on forecast accuracy.
   - *Cross-confirmed by*: [roberge-2015, mcmahon-2021-qualified-sales-leader]
   - *Conflicts with*: []

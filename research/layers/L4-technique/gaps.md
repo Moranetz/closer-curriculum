@@ -32,7 +32,7 @@
 
 ## Process gaps
 
-- **G16 · Atlas-version sync risk.** L4 cross-reference uses Atlas v0.1 (39 techniques); the umbrella program memory notes Atlas has grown to 39. Sync after Atlas-G1 lock.
+- **G16 · Unconfirmed evidence labels.** The study behind them was withdrawn, so each one needs its own search.
 - **G17 · No inter-rater pass on L4 yet.**
 - **G18 · No track-level drill mapping.** L4 has per-technique stage routing (in atlas-crossref.md); needs per-track refinement (which techniques are core to T1 vs T3 vs T4).
 
