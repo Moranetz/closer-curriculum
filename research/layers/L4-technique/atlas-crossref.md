@@ -131,4 +131,4 @@ Each Atlas cluster maps to a different curriculum-stage emphasis:
 - After every Atlas Phase-3 verdict batch: re-sync the verdict column.
 - After every taxonomy version bump: re-sync the technique list.
 - After every curriculum-stage rubric update: re-sync the stage column.
-- Deviations: logged in `~/Developer/closer-the original plan with date and reason.
+- Deviations: logged in the original plan

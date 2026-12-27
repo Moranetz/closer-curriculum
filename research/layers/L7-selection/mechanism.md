@@ -197,4 +197,4 @@ To be carried into extraction records' §6 (open questions):
 - `research/layers/L7-selection/bibliography.md` — ranked source list.
 - `research/layers/L6-system/` — pipeline-math primitives that the rep selects *into*, not the rep selects *for*.
 - `research/tracks/T1-enterprise/selection-data.md` (forthcoming) — track-specific instantiation of L7 primitives.
-- `~/Developer/closing-evidence-atlas/PROTOCOL.md` — Atlas discipline this layer inherits.
+- `closing-evidence-atlas/PROTOCOL.md` — Atlas discipline this layer inherits.

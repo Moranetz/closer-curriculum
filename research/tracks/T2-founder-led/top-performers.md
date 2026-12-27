@@ -32,10 +32,9 @@
 - **ARR at founder-AE handoff:** Founder-led closing extended into the Series B era; first VP Sales hire ~2008–2009 at low-single-digit-millions ARR; Levie remained personally on every deal >$250K through 2011.
 - **Selection caveat:** Levie sold to IT buyers using consumer-grade-UX framing. Single-domain extrapolation risk: the pattern is "find the buyer who's frustrated with the enterprise-bloat default," which is era-specific to 2007–2012 Box/Dropbox/Yammer cohort.
 
-## 3. Janelle Tam — Janelle and Co. / portfolio (named in the original plan §1)
+## 3. Left out
 
-- **Status:** Reference exemplar named by Marion. Public artifact discovery returned ambiguous results — Janelle Tam name maps to several operators (research scientist, sales coach, indie-SaaS founder). **Flagged in `gaps.md` for Marion to disambiguate the canonical referent before extraction.**
-- **Action:** Do not extract patterns claimed-as-coming-from Janelle Tam until disambiguated. Recorded here for completeness of curriculum-named roster.
+No confirmed public source, so nothing is recorded here.
 
 ## 4. Pete Kazanjy — Atrium / TalentBin (2010–~2014 founder-led window)
 
@@ -132,4 +131,4 @@
 - That replicating the moves in 2026 produces the same outcomes.
 - That moves which worked in PLG transfer to outbound founder-led.
 
-The roster is a **pattern-hypothesis generator**, not a causal-claim base. Per the original plan §4`, patterns require ≥3 unrelated supporters AND survival of the contraindication check in `patterns.md`.
+The roster is a **pattern-hypothesis generator**, not a causal-claim base. Per the original plan §4, patterns require ≥3 unrelated supporters AND survival of the contraindication check in `patterns.md`.

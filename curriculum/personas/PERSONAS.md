@@ -531,6 +531,6 @@ hidden_curve_ball: they have a new book coming out 6 months from now; timing mat
 
 ## 8 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L3-other-model/mechanism.md` — primitives these personas tag against.
-- `~/Developer/closer-sparring/` — drill harness target.
-- `~/Developer/closer-curriculum/curriculum/stage-4-technique-delivery/README.md` — primary drill target.
+- `research/layers/L3-other-model/mechanism.md` — primitives these personas tag against.
+- `closer-sparring/` — drill harness target.
+- `curriculum/stage-4-technique-delivery/README.md` — primary drill target.

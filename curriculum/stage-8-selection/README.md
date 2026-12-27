@@ -21,7 +21,7 @@ By gate-pass, the student has:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L7-selection/mechanism.md`:
+Per `research/layers/L7-selection/mechanism.md`:
 
 - **COMP-PLAN-DISTORTION** — modeled before joining a role, not discovered after.
 - **ICP-FIT** — operator's natural buyer-affinity vs. role's ICP.
@@ -119,8 +119,8 @@ Each year: re-open the selection memo. Re-evaluate against the leave-trigger con
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L7-selection/`.
-- `~/Developer/closer-curriculum/extracts/watkins-2013-first-90-days.md` (STARS taxonomy).
-- `~/Developer/closer-curriculum/extracts/roberge-2015.md` (hiring-scorecard framing).
-- `~/Developer/closer-curriculum/research/tracks/T*/selection-data.md` (per-track ground data).
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-8-selection-rubric.md`.
+- `research/layers/L7-selection/`.
+- `extracts/watkins-2013-first-90-days.md` (STARS taxonomy).
+- `extracts/roberge-2015.md` (hiring-scorecard framing).
+- `research/tracks/T*/selection-data.md` (per-track ground data).
+- `curriculum/rubrics/stage-8-selection-rubric.md`.

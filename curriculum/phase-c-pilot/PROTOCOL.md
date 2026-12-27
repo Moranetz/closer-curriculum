@@ -48,7 +48,6 @@ Three pilot students, each starting Stage 0 in Phase C Week 1, will reach:
 
 ### 2.1 Recruiting
 
-- See `PILOT_RECRUITMENT.md` (sibling file).
 - Cohort size N=3 (small for first pilot). Trade-off: low statistical power vs. tractable feedback loop.
 
 ### 2.2 Eligibility
@@ -146,8 +145,6 @@ Pilot is necessary, not sufficient.
 
 ## 8 · Cross-references
 
-- `PILOT_RECRUITMENT.md` — recruiting protocol.
 - `CALIBRATION_HARNESS_SPEC.md` — the technical infrastructure required.
 - All curriculum/stage-{0-4}/README.md files — what's being piloted.
 - All curriculum/rubrics/RUBRICS.md — what reviewers grade against.
-- `~/Developer/closer-the original plan §10` — Phase C original spec.

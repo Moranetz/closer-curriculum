@@ -75,7 +75,7 @@ These are the workhorse of L7. All are self-selected-respondent surveys; **every
 | 22 | `murphy-topel-2016-earnings` | Murphy, K. M., & Topel, R. H. (2016). "Human Capital Investment, Inequality, and Economic Growth." *Journal of Labor Economics* 34(S2). | 5 | Labor-econ baseline on income concentration in commission-rich fields. Useful for mechanism vocabulary, not directly causal on rep choice. |
 | 23 | `taleb-2007-fooled-randomness` | Taleb, N. N. (2007). *Fooled by Randomness.* Random House. | 5 | Adjacent-domain framing for survivorship in commission-paid careers; useful as vocabulary anchor for `author-survivorship` reasoning. |
 | 24 | `kahneman-2011-tf-slow` | Kahneman, D. (2011). *Thinking, Fast and Slow* — chapter on "Illusion of Validity" and hiring decisions. | 5 | Substrate for why managers over-attribute outcomes to individual rep skill rather than territory + plan + product fit. Indirect L7 evidence. |
-| 25 | `saastr-podcast-sales-era` | SaaStr Podcast. Founder-led-sales era transition episodes (Lemkin + guests). | 5 | Practitioner color, not pattern; included to satisfy the founder-led-era documentation requirement in the original plan §2` (referenced in methodology). |
+| 25 | `saastr-podcast-sales-era` | SaaStr Podcast. Founder-led-sales era transition episodes (Lemkin + guests). | 5 | Practitioner color, not pattern; included to satisfy the founder-led-era documentation requirement in the original plan §2 (referenced in methodology). |
 
 ---
 

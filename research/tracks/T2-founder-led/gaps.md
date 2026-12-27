@@ -6,9 +6,9 @@
 
 ---
 
-## 1. Disambiguate "Janelle Tam" referent
+## 1. Left out
 
-`top-performers.md` §3 flags this. Marion named Janelle Tam in the original plan §1` as a T2 exemplar; the public search space returns at least three plausible referents (research scientist, indie-SaaS founder, sales coach). **Action:** Marion identifies the canonical Janelle Tam before any patterns or extracts attributed to her can be ratified.
+One name on the first list had no confirmed public source, so it was removed.
 
 ---
 

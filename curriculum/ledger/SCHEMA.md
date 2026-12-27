@@ -20,7 +20,7 @@ Three reasons the ledger is non-optional:
 
 ## 1 · Per-deal record schema
 
-Every deal in the ledger is one record. File: `~/Developer/closer-curriculum/curriculum/ledger/deals/{deal_id}.yaml` for student-local; can also live in CRM-integrated form.
+Every deal in the ledger is one record. File: `curriculum/ledger/deals/{deal_id}.yaml` for student-local; can also live in CRM-integrated form.
 
 ```yaml
 deal_id: kebab-case (e.g., acme-corp-2026-q2)
@@ -152,10 +152,10 @@ A student running both can keep one of them as primary (typically the ledger her
 
 ## 7 · Cross-references
 
-- `~/Developer/sales-instrument/` — Marion's reference architecture.
-- `~/Developer/closer-curriculum/curriculum/stage-6-live-exposure/README.md` — first stage that requires the ledger.
-- `~/Developer/closer-curriculum/curriculum/stage-9-compounding/README.md` — ongoing ledger discipline as the post-curriculum compounding mechanism.
-- `~/Developer/closer-curriculum/extracts/tetlock-2015-superforecasting.md` — calibration substrate.
+- `sales-instrument/` — an example of a log.
+- `curriculum/stage-6-live-exposure/README.md` — first stage that requires the ledger.
+- `curriculum/stage-9-compounding/README.md` — ongoing ledger discipline as the post-curriculum compounding mechanism.
+- `extracts/tetlock-2015-superforecasting.md` — calibration substrate.
 
 ---
 

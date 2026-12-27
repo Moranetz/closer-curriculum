@@ -31,8 +31,7 @@ What "good Stage 9" looks like, observed across 3+ years:
 
 ### Quarterly Atlas + curriculum update digest (30 min)
 
-- Read the past quarter's `~/Developer/closing-evidence-atlas/PROTOCOL_the original plan for any technique demotion / promotion.
-- Read any `~/Developer/closer-the original plan entries.
+- Read the past quarter's `closing-evidence-atlas/PROTOCOL_DEVIATIONS.md` for any technique demotion / promotion.
 - Update personal drill schedule if any technique was demoted / new pattern added.
 
 ### Annual track-re-selection check (4 hours)
@@ -90,7 +89,6 @@ Operators who want external proof can publish their `sales-instrument`-style out
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-the original plan §10 — what "top salesman" actually means operationally.
-- `~/Developer/closer-curriculum/curriculum/ledger/SCHEMA.md` — outcome ledger continues from Stage 6.
-- `~/Developer/closing-evidence-atlas/` — quarterly digest source.
-- `~/Developer/sales-instrument/` — Marion's reference architecture for the operator-as-self-experimenter pattern.
+- `curriculum/ledger/SCHEMA.md` — outcome ledger continues from Stage 6.
+- `closing-evidence-atlas/` — quarterly digest source.
+- `sales-instrument/` — an example of a log for the operator-as-self-experimenter pattern.

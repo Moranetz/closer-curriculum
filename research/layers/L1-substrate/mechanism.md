@@ -125,4 +125,4 @@ A learner who passes 6 of 7 is **not** at L1 competence. The chain transmits at 
 
 - `failure-modes.md` — what goes wrong when each primitive is weak.
 - `bibliography.md` — ranked sources backing each primitive's threshold and mechanism.
-- `~/Developer/charisma-training-game/` — Marion's existing drill harness for the P4 + P5 (voice + presence) primitives.
+- `charisma-training-game/` — Marion's existing drill harness for the P4 + P5 (voice + presence) primitives.

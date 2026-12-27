@@ -3,7 +3,7 @@
 > Ranked source list for L5 (multi-turn deal choreography: discovery → demo → objection → close → expansion). Sorted by `epistemic_weight` ascending (1 = strongest), then by `year` descending within weight. One-line annotation per source; full extraction lives at `extracts/{source_id}.md` once written.
 
 **Owner:** Marion Moranetz · **Drafted:** 2026-05-12
-**Status:** v0.1 — first pass. Saturation target per the original plan §3` is ~35 sources; this is 22.
+**Status:** v0.1 — first pass. Saturation target per the original plan §3 is ~35 sources; this is 22.
 
 **Scope reminder.** Layer 5 is *sequence*: how individual moves (Layer 4) get strung into multi-turn, multi-stakeholder, multi-week deals. It is NOT individual technique selection (L4), NOT pipeline math (L6), NOT career strategy (L7). The most common pedagogy failure is collapsing L4 into L5 — treating "what move to run now" as identical to "what stage to advance the deal to next."
 
@@ -49,7 +49,7 @@
 | # | source_id | Title / venue | Year | Atlas-tagged | One-line annotation |
 |---|---|---|---|---|---|
 | 21 | lemkin-saastr-archives | SaaStr / Lemkin essays + podcast — public-access archives | 2012– | n/a | High-volume tactical sequencing essays (closing rates by stage, "9 sales clichés that are actually true"). Vocabulary candidate, not evidence-backed without replication. Selection: `author-also-practitioner`, `industry-specific`, `survivorship-of-bestseller` (SaaStr brand). |
-| 22 | topline-pavilion-interviews | Topline.fm + Pavilion interview archives — public episodes | 2020– | n/a | Multi-performer interview corpus; useful for *pattern* claims requiring ≥3 unrelated top performers (per the original plan §4.3`). Selection: `self-selected-respondents`, `author-survivorship`, `survivorship-of-bestseller` (only successful CROs invited). |
+| 22 | topline-pavilion-interviews | Topline.fm + Pavilion interview archives — public episodes | 2020– | n/a | Multi-performer interview corpus; useful for *pattern* claims requiring ≥3 unrelated top performers (per the original plan §4.3). Selection: `self-selected-respondents`, `author-survivorship`, `survivorship-of-bestseller` (only successful CROs invited). |
 
 ---
 
@@ -62,4 +62,4 @@
 
 ## Sort key
 
-Sorted by `epistemic_weight` ascending, then `year` descending within weight, per the original plan §11.1` and `EPISTEMIC_WEIGHT.md`.
+Sorted by `epistemic_weight` ascending, then `year` descending within weight, per the original plan §11.1 and `EPISTEMIC_WEIGHT.md`.

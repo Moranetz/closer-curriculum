@@ -21,7 +21,7 @@ By gate-pass, the student maintains:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L6-system/mechanism.md`:
+Per `research/layers/L6-system/mechanism.md`:
 
 - **PIPELINE-COVERAGE-RATIO** — actual ratio at the student's deal size + cycle, not folk 3x.
 - **FORECAST-CALIBRATION** — Brier-grade discipline, weekly.
@@ -117,9 +117,9 @@ A 4-week calibration check. Drift in mean abs error >0.05 → return to Drill 7.
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L6-system/`.
-- `~/Developer/closer-curriculum/extracts/roberge-2015.md` (velocity formula).
-- `~/Developer/closer-curriculum/extracts/tetlock-2015-superforecasting.md` (calibration).
-- `~/Developer/closer-curriculum/extracts/mcmahon-meddicc-2020.md` (qualification → forecast bridge).
-- `~/Developer/closer-curriculum/curriculum/ledger/SCHEMA.md`.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-7-system-rubric.md`.
+- `research/layers/L6-system/`.
+- `extracts/roberge-2015.md` (velocity formula).
+- `extracts/tetlock-2015-superforecasting.md` (calibration).
+- `extracts/mcmahon-meddicc-2020.md` (qualification → forecast bridge).
+- `curriculum/ledger/SCHEMA.md`.
+- `curriculum/rubrics/stage-7-system-rubric.md`.

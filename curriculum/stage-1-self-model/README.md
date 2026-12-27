@@ -20,7 +20,7 @@ By gate-pass, the student can:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L2-self-model/mechanism.md`:
+Per `research/layers/L2-self-model/mechanism.md`:
 
 - **STATUS-POSTURE** — vertical posture, head stillness, gaze duration, pause comfort, volume floor, terminal-syllable drop. Read in <2s by observers (Cheng-Tracy-Henrich prestige-dominance dual-model).
 - **CALIBRATION-ERROR** — gap between own predicted score and blind-graded score on persuasive output (Tetlock-grade).
@@ -115,8 +115,8 @@ A single Drill 1.3 trial — predict, deliver, calibrate. Drift > 1.5 on calibra
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L2-self-model/mechanism.md`.
-- `~/Developer/closer-curriculum/research/layers/L2-self-model/failure-modes.md`.
-- `~/Developer/closer-curriculum/extracts/johnstone-1979-impro.md` — status work.
-- `~/Developer/closer-curriculum/extracts/tetlock-2015-superforecasting.md` — calibration protocol.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-1-self-model-rubric.md`.
+- `research/layers/L2-self-model/mechanism.md`.
+- `research/layers/L2-self-model/failure-modes.md`.
+- `extracts/johnstone-1979-impro.md` — status work.
+- `extracts/tetlock-2015-superforecasting.md` — calibration protocol.
+- `curriculum/rubrics/stage-1-self-model-rubric.md`.

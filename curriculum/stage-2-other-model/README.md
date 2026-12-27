@@ -20,7 +20,7 @@ By gate-pass, the student can:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L3-other-model/mechanism.md`:
+Per `research/layers/L3-other-model/mechanism.md`:
 
 - **APPRAISAL / VALENCE / CERTAINTY / AGENCY** — Persuasion-Max primitives, used as tagging vocabulary.
 - **STAKEHOLDER-GRAPH** — named roles (economic / technical / user / champion / mobilizer / blocker) with claim-with-evidence per role.
@@ -122,10 +122,10 @@ Drill 2.6 redo with a novel persona. Pass criteria preserved. Drift indicates th
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L3-other-model/mechanism.md`.
-- `~/Developer/closer-curriculum/research/layers/L3-other-model/failure-modes.md`.
-- `~/Developer/closer-curriculum/extracts/eyal-steffel-epley-2018.md` (after Phase B7 extraction completes).
-- `~/Developer/closer-curriculum/extracts/voss-2016.md` — calibrated-question + labeling material.
-- `~/Developer/closer-curriculum/extracts/mcmahon-meddicc-2020.md` — stakeholder roles + power-mapping.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-2-other-model-rubric.md`.
-- `~/Developer/closer-curriculum/curriculum/personas/` — drill targets for 2.6.
+- `research/layers/L3-other-model/mechanism.md`.
+- `research/layers/L3-other-model/failure-modes.md`.
+- `extracts/eyal-steffel-epley-2018.md` (after Phase B7 extraction completes).
+- `extracts/voss-2016.md` — calibrated-question + labeling material.
+- `extracts/mcmahon-meddicc-2020.md` — stakeholder roles + power-mapping.
+- `curriculum/rubrics/stage-2-other-model-rubric.md`.
+- `curriculum/personas/` — drill targets for 2.6.

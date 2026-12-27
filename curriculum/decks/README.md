@@ -34,6 +34,6 @@ When Atlas updates `taxonomy/techniques.md` or publishes Phase-3 verdicts, this 
 
 ## Cross-references
 
-- `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` — source.
-- `~/Developer/closer-curriculum/research/layers/L4-technique/atlas-crossref.md` — full mapping table.
-- `~/Developer/closer-curriculum/curriculum/stage-3-technique-inventory/README.md` — drill specification.
+- `closing-evidence-atlas/taxonomy/techniques.md` — source.
+- `research/layers/L4-technique/atlas-crossref.md` — full mapping table.
+- `curriculum/stage-3-technique-inventory/README.md` — drill specification.

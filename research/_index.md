@@ -9,10 +9,7 @@
 ## 0 · Repo snapshot
 
 ```
-~/Developer/closer-curriculum/
-├── the original plan
-├── the original plan
-├── the original plan                                  # empty; Gate-A locked
+
 ├── research/
 │   ├── EXTRACTION_FORM.md                         # locked at Gate A
 │   ├── INCLUSION_CRITERIA.md                      # locked
@@ -85,7 +82,7 @@ Each track has `top-performers.md`, `patterns.md`, `failure-modes.md`, `selectio
 
 ## 4 · Atlas cross-reference state
 
-- `~/Developer/closer-curriculum/research/layers/L4-technique/atlas-crossref.md` — full 35-technique table with per-technique L4 mapping + folklore-risk + Stage-3/4/5 routing.
+- `research/layers/L4-technique/atlas-crossref.md` — full 35-technique table with per-technique L4 mapping + folklore-risk + Stage-3/4/5 routing.
 - Atlas v0.1 taxonomy locked at 39 techniques. Closer Foundation memory notes Atlas grew to 39 during cataloging; sync after Atlas-G1 publishes v1.0.
 - 6 folklore-risk-`high` techniques flagged (`assumptive`, `alternative-choice`, `ben-franklin`, `sharp-angle`, `feel-felt-found`, `reverse-objection`). Routed to Stage-3 recognition-only until Atlas-G3 verdict.
 
@@ -139,8 +136,6 @@ Deviations to this maintenance protocol logged in the original plan.
 
 ## 8 · Cross-references
 
-- `~/Developer/closer-the original plan — the curriculum the research substrate serves.
-- `~/Developer/closer-the original plan — the methodology.
-- `~/Developer/closer-curriculum/research/EXTRACTION_FORM.md` — the schema every extract follows.
-- `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` — the Atlas source-of-truth.
-- `~/Developer/closer-foundation/SERIES_PLAN.md` — umbrella program.
+- `research/EXTRACTION_FORM.md` — the schema every extract follows.
+- `closing-evidence-atlas/taxonomy/techniques.md` — the Atlas source-of-truth.
+- `closer-foundation/SERIES_PLAN.md` — umbrella program.

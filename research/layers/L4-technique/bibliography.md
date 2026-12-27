@@ -6,7 +6,7 @@
 
 **Status:** v0.1 draft. Not locked. Sources listed here are extraction *candidates*. Inclusion-gate verdicts happen at the per-source extraction step, not at bibliography assembly.
 
-**Source-of-truth taxonomy:** `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` (39 techniques v0.1; expanding to 39 by Atlas-G1). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion via `PROTOCOL_the original plan.
+**Source-of-truth taxonomy:** `closing-evidence-atlas/taxonomy/techniques.md` (39 techniques v0.1; expanding to 39 by Atlas-G1). Every L4 source is cross-referenced against this list. Sources naming techniques not in the taxonomy are flagged for Atlas taxonomy expansion in its change log.
 
 **Atlas Stage-1 baseline** (from `closing-evidence-atlas/results/stage1_survivor_report.md`):
 - 14 techniques with 5 or more likely studies. The study calls these "survivors". That counts studies and says nothing about whether the technique works
@@ -103,8 +103,8 @@ Methodology estimate is "~40 sources to saturation, heavy overlap with Atlas." C
 
 ## Cross-reference
 
-- `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` — technique source-of-truth
-- `~/Developer/closing-evidence-atlas/results/stage1_survivor_report.md` — survivor / fragile / desert verdicts
-- `~/Developer/closer-curriculum/research/EXTRACTION_FORM.md` — schema
-- `~/Developer/closer-curriculum/research/EPISTEMIC_WEIGHT.md` — 1–5 scale
-- `~/Developer/closer-curriculum/research/SELECTION_EFFECT_TAXONOMY.md` — selection-effect tags
+- `closing-evidence-atlas/taxonomy/techniques.md` — technique source-of-truth
+- `closing-evidence-atlas/results/stage1_survivor_report.md` — survivor / fragile / desert verdicts
+- `research/EXTRACTION_FORM.md` — schema
+- `research/EPISTEMIC_WEIGHT.md` — 1–5 scale
+- `research/SELECTION_EFFECT_TAXONOMY.md` — selection-effect tags

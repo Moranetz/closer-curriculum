@@ -22,7 +22,7 @@ These are not aspirational; they are measurable thresholds.
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L1-substrate/mechanism.md`:
+Per `research/layers/L1-substrate/mechanism.md`:
 
 - **AROUSAL-FLOOR** — resting autonomic baseline; vagally-mediated HRV.
 - **RECOVERY-RATE** — time from rejection-spike back to baseline affect.
@@ -114,7 +114,7 @@ A single 5-call cold-rejection-exposure session conducted at day 30. HRV recover
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L1-substrate/mechanism.md` — primitives.
-- `~/Developer/closer-curriculum/research/layers/L1-substrate/failure-modes.md` — F1–F12.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-0-substrate-rubric.md` — scoring details.
-- `~/Documents/charisma-training-game/` — existing voice + presence drill harness for Drill 0.4.
+- `research/layers/L1-substrate/mechanism.md` — primitives.
+- `research/layers/L1-substrate/failure-modes.md` — F1–F12.
+- `curriculum/rubrics/stage-0-substrate-rubric.md` — scoring details.
+- `charisma-training-game/` — existing voice + presence drill harness for Drill 0.4.

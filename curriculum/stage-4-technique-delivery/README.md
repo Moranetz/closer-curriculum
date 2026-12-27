@@ -21,7 +21,7 @@ By gate-pass, the student can:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`:
+Per `research/layers/L4-technique/mechanism.md`:
 
 - **DELIVERY** — clean execution; not stilted, not formulaic, not over-rehearsed.
 - **RECOVERY** — when the move misses, course-correct without compounding (per F2 in L4 failure-modes).
@@ -34,7 +34,7 @@ Per `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`:
 
 **Weeks 11–12, daily.**
 
-- Per session: persona selects from `~/Developer/closer-curriculum/curriculum/personas/`. Student is given one Atlas-survivor technique to deploy during a 10-min simulated discovery.
+- Per session: persona selects from `curriculum/personas/`. Student is given one Atlas-survivor technique to deploy during a 10-min simulated discovery.
 - Recorded.
 - Post-call self-review: when was the deploy moment? Was the delivery clean? Did the persona respond as the mechanism predicts?
 - Inter-rater review.
@@ -123,9 +123,9 @@ Component A redo with novel personas. Pass criteria preserved. Drift > 10pp → 
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`.
-- `~/Developer/closer-curriculum/research/layers/L4-technique/failure-modes.md` (esp. F2, F3, F4, F5, F6).
-- `~/Developer/closer-curriculum/research/layers/L4-technique/atlas-crossref.md` — survivor list.
-- `~/Developer/closer-curriculum/curriculum/personas/` — drill targets.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-4-technique-delivery-rubric.md`.
-- `~/Developer/closer-sparring/` (umbrella) — drill harness target.
+- `research/layers/L4-technique/mechanism.md`.
+- `research/layers/L4-technique/failure-modes.md` (esp. F2, F3, F4, F5, F6).
+- `research/layers/L4-technique/atlas-crossref.md` — survivor list.
+- `curriculum/personas/` — drill targets.
+- `curriculum/rubrics/stage-4-technique-delivery-rubric.md`.
+- `closer-sparring/` (umbrella) — drill harness target.

@@ -165,5 +165,5 @@ To prevent drift:
 - `extracts/johnstone-1979-impro.md` — STATUS-POSTURE substrate.
 - `extracts/tetlock-gardner-2015-superforecasting.md` — CALIBRATION-ERROR substrate.
 - `extracts/vazire-2010-soka.md` — the architectural constraint on every primitive.
-- `~/Documents/charisma-training-game/` — Stage-1 drill harness; needs scoring rubric calibrated against these primitives.
-- `~/Developer/Persuasion-Max/` — Layer-3 tagging primitives (appraisal/valence/certainty/agency) are the L3 sibling vocabulary; L2's AFFECT-LITERACY is the operator-side analogue.
+- `charisma-training-game/` — Stage-1 drill harness; needs scoring rubric calibrated against these primitives.
+- `Persuasion-Max/` — Layer-3 tagging primitives (appraisal/valence/certainty/agency) are the L3 sibling vocabulary; L2's AFFECT-LITERACY is the operator-side analogue.

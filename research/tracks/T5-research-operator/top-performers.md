@@ -81,6 +81,5 @@
 - **Jeb Blount** — fanatical-prospecting framework; B2B-training-heavy revenue model.
 - **Grant Cardone** — outlier on the high-volume / high-promotion end; selection-effect-tag density would dominate the row.
 - **Marcus Sheridan** — *They Ask You Answer*; content-marketing-as-sales translator.
-- **Marion (user-zero)** — Closer Foundation as the in-flight instance; tracked separately in the original plan §1.
 
 These are flagged in `gaps.md`.

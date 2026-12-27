@@ -21,7 +21,7 @@ By gate-pass, the student has:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L5-sequence/mechanism.md` and `~/Developer/closer-curriculum/research/layers/L6-system/mechanism.md`:
+Per `research/layers/L5-sequence/mechanism.md` and `research/layers/L6-system/mechanism.md`:
 
 - **CADENCE under live conditions** — the simulator's clean turn-taking is over.
 - **PIPELINE-COVERAGE-RATIO** — first-time real measurement; folk 3x rule explicitly tested.
@@ -108,8 +108,8 @@ A continued 8-week pipeline at maintained or improved metrics. Drift → return 
 
 ## 8 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L5-sequence/` + `L6-system/`.
-- `~/Developer/sales-instrument/` — outcome-ledger reference architecture.
-- `~/Developer/closer-curriculum/curriculum/ledger/SCHEMA.md` — generalized schema.
-- `~/Developer/closer-curriculum/extracts/tetlock-2015-superforecasting.md` — calibration discipline.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-6-live-exposure-rubric.md`.
+- `research/layers/L5-sequence/` + `L6-system/`.
+- `sales-instrument/` — outcome-ledger reference architecture.
+- `curriculum/ledger/SCHEMA.md` — generalized schema.
+- `extracts/tetlock-2015-superforecasting.md` — calibration discipline.
+- `curriculum/rubrics/stage-6-live-exposure-rubric.md`.

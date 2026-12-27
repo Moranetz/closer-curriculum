@@ -11,7 +11,7 @@
 1. **Decomposable mechanism.** The source proposes at least one named cause-effect claim about persuasion, sales behavior, buyer psychology, or sales-career outcomes — not pure motivation, pure narrative, or pure exhortation.
 2. **Traceable origin.** Author or speaker is named (or institutional authorship is named). Anonymous-author "ultimate guide" pages are excluded.
 3. **Relevance to ≥1 curriculum layer (L1–L7) or ≥1 primary track (T1–T5).** Listed explicitly in `layers_addressed` or `tracks_relevant`.
-4. **One of the source types in the original plan §1`.** New source types require a methodology amendment.
+4. **One of the source types in the original plan §1.** New source types require a methodology amendment.
 5. **Public-verifiable (preferred) or Marion-verifiable.** Paid books are fine; locked-down "buy my course for $5,000" funnels with no excerpted content are not.
 
 ---

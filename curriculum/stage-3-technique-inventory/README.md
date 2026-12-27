@@ -20,7 +20,7 @@ By gate-pass, the student can:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`:
+Per `research/layers/L4-technique/mechanism.md`:
 
 - **RECOGNITION** (primary in this stage) — when to deploy each technique.
 - **MECHANISM-LITERACY** — distinguishing techniques by precise mechanism, not by vibes (L4 F6).
@@ -32,7 +32,7 @@ Per `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`:
 
 **Weeks 8–10, daily.**
 
-- Spaced-repetition deck at `~/Developer/closer-curriculum/curriculum/decks/atlas-techniques.csv` (FSRS-compatible).
+- Spaced-repetition deck at `curriculum/decks/atlas-techniques.csv` (FSRS-compatible).
 - One card per (technique × prompt-type) pair. Prompt types: mechanism, Atlas verdict, canonical source, failure mode, contraindication, stacking partner.
 - Daily reviews per FSRS schedule.
 
@@ -106,9 +106,9 @@ Component A only — 50 random prompts from the locked card set. Pass = ≥90%. 
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L4-technique/atlas-crossref.md` — THE source-of-truth.
-- `~/Developer/closer-curriculum/research/layers/L4-technique/mechanism.md`.
-- `~/Developer/closer-curriculum/research/layers/L4-technique/failure-modes.md`.
-- `~/Developer/closer-curriculum/curriculum/decks/atlas-techniques.csv` — SRS deck.
-- `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` — Atlas master.
+- `research/layers/L4-technique/atlas-crossref.md` — THE source-of-truth.
+- `research/layers/L4-technique/mechanism.md`.
+- `research/layers/L4-technique/failure-modes.md`.
+- `curriculum/decks/atlas-techniques.csv` — SRS deck.
+- `closing-evidence-atlas/taxonomy/techniques.md` — Atlas master.
 - All 11 extracts referencing Atlas techniques.

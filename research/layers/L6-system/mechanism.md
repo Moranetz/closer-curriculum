@@ -157,5 +157,4 @@ Open questions that no source in the bibliography fully addresses, parked here f
 
 - `bibliography.md` — sources cited above.
 - `failure-modes.md` — the named failure modes when each primitive is weak.
-- the original plan §4 Stage 7 — gate criteria operationalized.
 - `closing-evidence-atlas/taxonomy/techniques.md` — L4 techniques that this layer governs the deployment of, not the execution of.

@@ -158,7 +158,7 @@ Three reasons, in priority order:
 
 ## 5 · Cross-reference
 
-- `~/Developer/closer-curriculum/research/layers/L4-technique/failure-modes.md` — the named failure modes implied above
-- `~/Developer/closing-evidence-atlas/taxonomy/techniques.md` — the noun layer
-- `~/Developer/closing-evidence-atlas/results/stage1_survivor_report.md` — current survivor/fragile/desert verdicts driving contraindication
-- `~/Developer/closer-curriculum/extracts/voss-2016.md`, `extracts/cialdini-1984.md`, `extracts/hormozi-2021-offers.md` — per-source extractions
+- `research/layers/L4-technique/failure-modes.md` — the named failure modes implied above
+- `closing-evidence-atlas/taxonomy/techniques.md` — the noun layer
+- `closing-evidence-atlas/results/stage1_survivor_report.md` — current survivor/fragile/desert verdicts driving contraindication
+- `extracts/voss-2016.md`, `extracts/cialdini-1984.md`, `extracts/hormozi-2021-offers.md` — per-source extractions

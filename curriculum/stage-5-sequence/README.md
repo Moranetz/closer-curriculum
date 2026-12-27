@@ -21,7 +21,7 @@ By gate-pass, the student can:
 
 ## 2 · Mechanism trained
 
-Per `~/Developer/closer-curriculum/research/layers/L5-sequence/mechanism.md`:
+Per `research/layers/L5-sequence/mechanism.md`:
 
 - **CADENCE** — between-call timing, channel choice, message density.
 - **STAGE-TRANSITION-CRITERIA** — what evidence promotes the deal to next stage.
@@ -120,8 +120,8 @@ A single multi-call cycle (Drill 5.1 redo) with novel persona. Pass criteria pre
 
 ## 7 · Cross-references
 
-- `~/Developer/closer-curriculum/research/layers/L5-sequence/mechanism.md`.
-- `~/Developer/closer-curriculum/research/layers/L5-sequence/failure-modes.md`.
-- `~/Developer/closer-curriculum/extracts/roberge-2015.md`, `mcmahon-meddicc-2020.md`, `rackham-1988-spin-selling.md`, `dixon-adamson-2011-challenger-sale.md`, `kazanjy-2018-founding-sales.md` — sequence sources.
-- `~/Developer/closer-curriculum/curriculum/personas/PERSONAS.md` — drill targets.
-- `~/Developer/closer-curriculum/curriculum/rubrics/stage-5-sequence-rubric.md`.
+- `research/layers/L5-sequence/mechanism.md`.
+- `research/layers/L5-sequence/failure-modes.md`.
+- `extracts/roberge-2015.md`, `mcmahon-meddicc-2020.md`, `rackham-1988-spin-selling.md`, `dixon-adamson-2011-challenger-sale.md`, `kazanjy-2018-founding-sales.md` — sequence sources.
+- `curriculum/personas/PERSONAS.md` — drill targets.
+- `curriculum/rubrics/stage-5-sequence-rubric.md`.

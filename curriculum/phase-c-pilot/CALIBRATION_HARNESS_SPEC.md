@@ -85,7 +85,7 @@ Per Stage 4–5 drill:
 
 ### Implementation
 
-- Extension of `~/Developer/closer-sparring/` (currently stub).
+- Extension of `closer-sparring/` (currently stub).
 - Persona schema (PERSONAS.md) is the input; LLM (Claude API recommended per Marion's stack) is the engine.
 - v0.1: CLI script that takes persona_id + atlas technique_id + scenario; runs 5–30 turn simulation; saves transcript.
 - v0.2: web app at `sparring.closer-curriculum.org`.
@@ -126,7 +126,7 @@ Per Stage 6+ deal: load template from `ledger-template.yaml`, populate, lock pre
 ### Implementation
 
 - v0.1: bare file system. Student copies `ledger-template.yaml` to `deals/{deal_id}.yaml`, edits manually. Local aggregation script computes Brier scores etc.
-- v0.2: CLI tool extending `~/Developer/sales-instrument/log_outreach.py`.
+- v0.2: CLI tool extending `sales-instrument/log_outreach.py`.
 - v1.0: web app at `ledger.closer-curriculum.org`.
 
 ### Build burden
@@ -216,8 +216,8 @@ Phase C pilot can run on this. v0.2 of any component is a Phase C+1 improvement.
 ## 11 · Cross-references
 
 - `PROTOCOL.md` — pilot mechanics that this harness serves.
-- `~/Developer/closer-sparring/` — Component 3 implementation target.
-- `~/Developer/sales-instrument/` — Component 5 implementation reference.
-- `~/Developer/closer-curriculum/curriculum/decks/atlas-techniques.csv` — Component 4 input.
-- `~/Developer/closer-curriculum/curriculum/personas/PERSONAS.md` — Component 3 input.
-- `~/Developer/closer-curriculum/curriculum/ledger/ledger-template.yaml` — Component 5 schema.
+- `closer-sparring/` — Component 3 implementation target.
+- `sales-instrument/` — Component 5 implementation reference.
+- `curriculum/decks/atlas-techniques.csv` — Component 4 input.
+- `curriculum/personas/PERSONAS.md` — Component 3 input.
+- `curriculum/ledger/ledger-template.yaml` — Component 5 schema.
