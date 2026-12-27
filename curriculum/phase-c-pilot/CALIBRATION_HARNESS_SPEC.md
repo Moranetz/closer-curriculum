@@ -86,7 +86,7 @@ Per Stage 4–5 drill:
 ### Implementation
 
 - Extension of `closer-sparring/` (currently stub).
-- Persona schema (PERSONAS.md) is the input; LLM (Claude API recommended per Marion's stack) is the engine.
+- Persona schema (PERSONAS.md) is the input; a language model plays the persona.
 - v0.1: CLI script that takes persona_id + atlas technique_id + scenario; runs 5–30 turn simulation; saves transcript.
 - v0.2: web app at `sparring.closer-curriculum.org`.
 
@@ -169,7 +169,7 @@ Pulls data from Components 1–6 weekly; produces digest:
 
 ### Implementation
 
-- Phase C v0.1: weekly manual aggregation by Marion + coordinator agents. Persisted in `pilot/aggregates/`.
+- Phase C v0.1: weekly aggregation by hand. Persisted in `pilot/aggregates/`.
 - Phase C v0.2: scripted aggregator.
 
 ### Build burden

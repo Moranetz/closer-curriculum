@@ -8,7 +8,7 @@
 
 ## 1. Missing operators (named, parkable)
 
-These operators were named in the user-prompt or surface inspection but are not yet rows in `top-performers.md`. None are blockers; each would extend the pattern coverage.
+These operators are known gaps: not yet rows in `top-performers.md`. None are blockers; each would extend the pattern coverage.
 
 - **Jeb Blount.** Fanatical-Prospecting framework; Sales Gravy training business. Sits between Iannarino (corpus-compounding) and Voss (single-domain). Would add a fourth supporter to pattern 4 (B2B training).
 - **Marcus Sheridan.** *They Ask You Answer*; content-marketing-as-sales translator. Most similar in shape to Pink; adds a second supporter to the translator-archetype hypothesis.
@@ -37,9 +37,9 @@ Patterns and failure modes above gesture at evidence (replication wave, B2B proc
 
 ## 3. Missing extractions (the `extracts/` queue for T5)
 
-Per the deliverable spec, this draft adds one extraction (`pink-2012-to-sell-is-human`). Remaining T5 priority queue:
+One summary is written so far (`pink-2012-to-sell-is-human`). Next in the queue:
 
-1. **`cialdini-1984` / `cialdini-2021-influence-new-and-expanded`.** Reserved for L4 by user-prompt. Highest-priority remaining extraction.
+1. **`cialdini-1984` / `cialdini-2021-influence-new-and-expanded`.** Belongs with L4. Highest priority.
 2. **`voss-2016-never-split-the-difference`.** Almost certainly the highest-weight practitioner book in T4 *and* T5; will be extracted in T4 first by convention.
 3. **`hormozi-2021-100m-offers`** + **`hormozi-2023-100m-leads`.** Modern operator-exit archetype. Needed to anchor pattern 1 variant (b).
 4. **`rackham-1988-spin-selling`.** Research-origin foundational. Higher weight than most of the rest of the queue (data-backed methodology); should be a near-priority.
@@ -54,7 +54,7 @@ Per the deliverable spec, this draft adds one extraction (`pink-2012-to-sell-is-
 ## 4. Open questions raised but not answered
 
 - **What is the *base rate* of T5 attempts that fail?** Visible failures are under-sampled. Could the publishing-industry data on debut-business-author advances vs. lifetime royalties give a rough base-rate? Worth a half-day investigation pre-L4.
-- **Is the "translator" archetype (Pink) reproducible without journalism credentials?** Marion's positioning depends on this question. Insufficient data in current sample.
+- **Is the "translator" archetype (Pink) reproducible without journalism credentials?** Insufficient data in current sample.
 - **What is the actual revenue-share between the four stack layers (royalties / speaking / consulting / training)?** Selection-data §1 gives ranges from public estimates; the *audited* version is invisible. Could be partially inferred from operator-firm 10-K equivalents (almost all are private). Mark as low-priority.
 - **AI substitution in B2B sales training — what's the empirical rate of contraction in 2025–2026?** Anchor for failure mode #12. Currently no primary source; this is a *current* uncertainty, not historical.
 - **Is "consistent corpus" (Iannarino-pattern) reproducible with a 5-year horizon rather than 15?** Modern social-distribution velocity suggests possibly yes; insufficient cases to test.
@@ -80,5 +80,5 @@ Notable gap: **L2 (interpersonal / status)** is largely absent from T5. This is 
 ## 6. Inter-rater + verification notes
 
 - **No page numbers** in any T5 deliverable in this draft, by deliberate constraint . The one extraction (`pink-2012`) uses chapter-level references only. To clear inter-rater, a second pass against a specified edition will fill page numbers.
-- **No fabricated quotes.** All quotes in the extraction are well-known passages from *To Sell Is Human* and would survive a publisher's-edition verification, but each is tagged for re-verification.
+- **Quotes.** The Pink summary has none yet, because the wording hasn't been checked against the book.
 - **Income figures.** Every dollar figure on every page of T5 v0.1 is order-of-magnitude. Inter-rater is asked to flag (not correct) any figure that could be tightened against a primary source.

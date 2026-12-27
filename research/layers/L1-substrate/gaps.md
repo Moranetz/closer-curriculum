@@ -28,7 +28,7 @@
 
 ## Process gaps
 
-- **G12 · No inter-rater reliability check yet.** The methodology requires 10% random-sample re-extraction by a second agent; this layer has none yet.
+- **G12 · No inter-rater reliability check yet.** The methodology requires 10% random-sample re-extraction by a second person; this layer has none yet.
 - **G13 · Bibliography weights are estimates.** The first draft applied weight 1–5 ratings; not yet audited against EPISTEMIC_WEIGHT.md criteria.
 
 ## Cross-references

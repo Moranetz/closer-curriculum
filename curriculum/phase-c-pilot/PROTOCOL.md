@@ -116,7 +116,7 @@ The Phase D public README will include:
 - Inter-rater κ across all gate-test dimensions.
 - Estimated transfer cohort size before Phase D public scaling.
 
-Negative findings ("technique delivery transfers worse than expected") are themselves curriculum-load-bearing per Marion's positioning thesis.
+Negative findings ("technique delivery transfers worse than expected") matter as much as positive ones.
 
 ---
 
@@ -134,7 +134,7 @@ Coordinator cannot replace human reviewers in the gate-test loop. Reviewer recru
 
 ## 7 · What this protocol cannot do
 
-- **Run itself.** The pilot needs N=3 humans + ≥2 reviewers + Marion as program owner.
+- **Run itself.** The pilot needs N=3 humans + ≥2 reviewers + someone to run it.
 - **Validate Stages 5–9.** Those require live deal exposure, which the pilot doesn't include.
 - **Generalize to top-decile production.** N=3 pilot through Stage 4 validates pedagogy, not market outcomes.
 - **Replace top-performer ride-along corpora.** Even with successful pilot, the L5 evidence-gap remains.

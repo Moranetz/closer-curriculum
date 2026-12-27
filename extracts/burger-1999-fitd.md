@@ -130,5 +130,5 @@ status: draft
 
 ## 7. Quotes
 
-Verbatim quotes pending direct full-text access. Placeholder structure preserved so a second-pass extractor with the PDF can populate ≤5 quotes for voice-faithful curriculum copy without restructuring the file. Flagged in §6 as a verification step.
+No quotes: I haven't read the full paper, only what's public about it.
 

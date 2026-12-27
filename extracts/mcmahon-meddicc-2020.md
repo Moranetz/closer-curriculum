@@ -27,7 +27,7 @@ selection_effect_tags:
 status: draft
 ---
 
-> Pagination note: page numbers below are intentionally omitted because this extraction was prepared without page-level verification against a specified edition. The book exists in (a) the 2020 self-published paperback and (b) a 2022 updated edition; pagination differs. Section-level references (chapter / MEDDICC element) given instead; page numbers will be filled at inter-rater review against a specified edition. Per `EXTRACTION_FORM.md`, fabricated page numbers are not permitted.
+> No page numbers: I didn't have one edition in front of me to check them against. References are by chapter.
 
 > Authorship note: Whyte authored this book, but the framework's intellectual origin is John McMahon's team at PTC in the mid-1990s. Whyte 2020 is the canonical extracted artifact; McMahon's own *The Qualified Sales Leader* (2021) is the supplementary CRO-perspective companion (extracted separately).
 

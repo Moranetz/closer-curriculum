@@ -2,7 +2,7 @@
 
 > A list of every source extracted to schema, every per-layer/per-track artifact, and every cross-link. Read this first when navigating the research base.
 
-**Owner:** Marion Moranetz · **Last sync:** 2026-05-12. **Status:** Phase A v0.1 — Gate-A pending Marion's review.
+**Owner:** Marion Moranetz · **Last sync:** 2026-05-12. **Status:** Phase A v0.1 — draft.
 
 ---
 
@@ -93,7 +93,7 @@ Each track has `top-performers.md`, `patterns.md`, `failure-modes.md`, `selectio
 - **`voss-2016`** appears in L3, L4, L5, and T1, T2, T4. Single extract; multiple cross-references. No duplicate extractions.
 - **`roberge-2015`** appears in L5, L6, L7, and T1, T2. Single extract.
 - **`tetlock-2015-superforecasting`** appears in L2, L6, L7, and T1, T2, T4, T5. Cross-layer source.
-- **`fisher-ury-1981`** appears in T4 and L3/L4/L5 (shared). Single extract owned by T4 agent.
+- **`fisher-ury-1981`** appears in T4 and L3/L4/L5 (shared). One summary, kept under T4.
 - **`pink-2012-to-sell-is-human`** appears in T5 owner; L2/L3/L4 share. T5 explicitly avoided `cialdini-1984` collision by selecting Pink.
 - Atlas taxonomy version skew: v0.1 (35) here vs. v1.0+ (39) in Atlas program memory. Pending Atlas-G1 publish.
 

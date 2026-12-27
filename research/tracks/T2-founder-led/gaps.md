@@ -56,7 +56,7 @@ Every artifact in `top-performers.md` is from a founder whose company did not di
 
 ## 9. Founder-to-first-AE handoff transcript / artifact corpus is empty
 
-Selection-data §3 lists hiring-trigger signals derived from founder retrospectives. No actual *handoff document* — the literal playbook that transferred from a founder to a first AE — is in the corpus. These exist (Lemkin has referenced sharing his; some YC alumni share theirs internally) but are mostly private. **Action:** ask Marion / her network for any redacted founder-to-AE handoff documents; offer to anonymize and donate to the corpus.
+Selection-data §3 lists hiring-trigger signals derived from founder retrospectives. No actual *handoff document* — the literal playbook that transferred from a founder to a first AE — is in the corpus. These exist (Lemkin has referenced sharing his; some YC alumni share theirs internally) but are mostly private. **Action:** ask founders I know for any redacted founder-to-AE handoff documents; offer to anonymize and donate to the corpus.
 
 ---
 

@@ -12,7 +12,7 @@
 2. **Traceable origin.** Author or speaker is named (or institutional authorship is named). Anonymous-author "ultimate guide" pages are excluded.
 3. **Relevance to ≥1 curriculum layer (L1–L7) or ≥1 primary track (T1–T5).** Listed explicitly in `layers_addressed` or `tracks_relevant`.
 4. **One of the source types in the original plan §1.** New source types require a methodology amendment.
-5. **Public-verifiable (preferred) or Marion-verifiable.** Paid books are fine; locked-down "buy my course for $5,000" funnels with no excerpted content are not.
+5. **Public-verifiable (preferred) or checkable by me.** Paid books are fine; locked-down "buy my course for $5,000" funnels with no excerpted content are not.
 
 ---
 
@@ -25,7 +25,7 @@
 5. **LLM-generated listicles.** "Best closing techniques 2024" content-marketing pages with no named author or sources.
 6. **Self-published Kindle "secrets" with no source list.** Author identifiable but bibliography absent.
 7. **Sales-bro Instagram / TikTok with no longform companion.** Not extractable; not falsifiable.
-8. **Content that exists only behind a paywall I cannot access.** Logged in `rejected.md` with `unread-paywall` reason so Marion can choose to fund access.
+8. **Content that exists only behind a paywall I cannot access.** Logged in `rejected.md` with `unread-paywall` reason so I can decide whether to buy it.
 
 ---
 

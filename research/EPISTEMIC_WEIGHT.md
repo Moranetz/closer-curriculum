@@ -32,7 +32,7 @@
 
 - **Practitioner fame.** A famous closer's book is still weight 4. Fame is a selection effect, not evidence.
 - **Recency.** A 2024 listicle is not higher weight than a 1984 meta-analysis.
-- **Marion's enthusiasm.** Marion's read of a source informs whether to extract it, not how heavily to weight it.
+- **My enthusiasm.** Liking a source can get it summarised. It adds nothing to its weight.
 
 ---
 

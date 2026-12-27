@@ -452,7 +452,7 @@ typical_objections:
   - Format issues
 contraindicated_techniques: [scarcity (manufactured), social-proof (generic), authority (titular)]
 likely_responsive_techniques: [calibrated-question, social-proof (specific peer companies named), summary-close, mutual-close-plan, authority (specific methodology citations)]
-narrative_arc: bored-open → softens on specific methodology citations not heard before → grills on outcome data → closes if Marion-style empirical-rigor positioning lands
+narrative_arc: bored-open → softens on specific methodology citations not heard before → grills on outcome data → closes if the evidence holds up
 hidden_curve_ball: they bought a similar product from a competitor 6 months ago that under-delivered; they're once-bitten
 ```
 
@@ -526,7 +526,7 @@ hidden_curve_ball: they have a new book coming out 6 months from now; timing mat
 ## 7 · Gaps
 
 - Phase B v0.1 ships 15 personas; methodology calls for 30. Phase B v0.2 ships 15 more — focus on under-represented archetypes: regulated-industries-buyer, federal-government-CO, international-B2B-procurement (cultural calibration), late-stage M&A counterparty, healthcare-clinical-buyer.
-- Persona archetypes are based on the curriculum source-base + Marion's own indie operator experience. Inter-rater test: have a T1 + T4 operator review each persona for accuracy.
+- Persona archetypes are based on the curriculum source-base + my own experience as a founder. Inter-rater test: have a T1 + T4 operator review each persona for accuracy.
 - "Hidden curve ball" field is highest-fidelity-when-real; some are speculative; flag.
 
 ## 8 · Cross-references

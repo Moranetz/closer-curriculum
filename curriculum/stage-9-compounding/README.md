@@ -85,7 +85,7 @@ The honest answer is operator-specific.
 
 There is no certificate from this curriculum. Top-decile sales performance does not need a certificate; the income record is the certificate.
 
-Operators who want external proof can publish their `sales-instrument`-style outreach corpus + outcomes (mirroring Marion's positioning thesis). This is optional, not gated.
+Operators who want external proof can publish their `sales-instrument`-style outreach corpus + outcomes. This is optional, not gated.
 
 ## 7 · Cross-references
 

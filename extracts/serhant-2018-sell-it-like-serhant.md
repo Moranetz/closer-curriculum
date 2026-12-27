@@ -30,7 +30,7 @@ status: draft
 
 ## Note on pagination
 
-Page references in this extraction are intentionally omitted. The 2018 Hachette hardback, the 2019 paperback, and the audiobook all differ in pagination; verbatim citation requires pinning to a specific edition. Chapter-level references are given throughout; page numbers will be added at inter-rater review against a specified edition. **No page number in this file should be fabricated downstream; absence of a page number is the correct state until verified.**
+No page numbers: I didn't have one edition in front of me to check them against. References are by chapter.
 
 ---
 

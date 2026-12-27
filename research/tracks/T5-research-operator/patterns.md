@@ -90,7 +90,7 @@
 ## Hypotheses (1–2 unrelated supporters; not yet patterns)
 
 - **Consistent-corpus authority compounding.** Iannarino (daily blog 15+ years) and Hormozi (high-volume short-form distribution) suggest that *consistent corpus over time* can substitute for credential. Only two unrelated supporters in current sample; not a pattern yet. Park for L4.
-- **The "translator" archetype.** Pink — synthesises rather than originates — is a viable T5 variant with one strong exemplar. Park; check Sheridan and Marion (user-zero) as second/third instances.
+- **The "translator" archetype.** Pink — synthesises rather than originates — is a viable T5 variant with one strong exemplar. Park; check Sheridan as a second instance.
 - **Counter-positioning against the field.** Iannarino's *Eat Their Lunch* (2018) and Hormozi's anti-guru-guru positioning are stylistically adjacent; insufficient unrelated supporters to call this a pattern. Park.
 
 ---

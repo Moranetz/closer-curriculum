@@ -27,7 +27,7 @@ status: draft
 
 ## Edition note
 
-Page numbers are omitted in this extraction because the draft was prepared without verified access to a single canonical edition. *To Sell Is Human* has been published in: Riverhead hardback 2012, Riverhead paperback 2013, Canongate UK 2012, and multiple audiobook / e-book editions with non-corresponding pagination. Chapter and Part references are used throughout; page numbers will be added at inter-rater pass against a specified edition. **No page numbers have been fabricated.**
+No page numbers: I didn't have one edition in front of me to check them against. References are by chapter.
 
 The book is structured in three Parts:
 - Part One — "Rebirth of a Salesman" (Chapters 1–3): the *what*.
@@ -185,7 +185,7 @@ The book is structured in three Parts:
 ## 6. Open questions raised
 
 - **Is "non-sales selling" really 8/9 of work?** The original "What Do You Do at Work?" survey methodology is non-public-domain; replication with a 2026-era panel would either confirm the base rate has held or reveal AI-substitution has shifted the activity allocation. Worth a half-day investigation pre-L4.
-- **Does the Pink-archetype "translator role" depend on journalism credentials?** Pink had speech-writing + journalism credentials before *To Sell Is Human*. Whether a non-credentialled translator can land the same downstream business is an open question — and a load-bearing one for Marion's Closer Foundation positioning. See `gaps.md` §4.
+- **Does the Pink-archetype "translator role" depend on journalism credentials?** Pink had speech-writing + journalism credentials before *To Sell Is Human*. Whether a non-credentialled translator can land the same downstream business is an open question. See `gaps.md` §4.
 - **Are the six pitch forms still right in 2026?** The Twitter pitch is tied to a 280-char constraint that no longer constrains the same way; LinkedIn / TikTok have different formats with different memorability laws. A 2026 audit of the form-list against current channels is overdue.
 - **Does the "perspective-taking > empathy" claim survive replication-crisis-era scrutiny?** Pink's primary citation (Galinsky et al. 2008) has had mixed replication. Whether the *direction* of the claim survives even if the *magnitude* does not is the curriculum-relevant version of the question.
 
@@ -193,12 +193,10 @@ The book is structured in three Parts:
 
 ## 7. Quotes
 
-The following are well-known passages from *To Sell Is Human* paraphrased from the published structure. Each is flagged for verbatim re-verification at inter-rater pass against a specified edition; **none has been silently fabricated**. If verbatim cannot be confirmed at inter-rater, the entry will be removed rather than paraphrased.
+No quotes here yet: I haven't checked the wording against the book. These are the five passages I'd quote, in my own words.
 
-- *(verbatim TK — Part One)* The "1 in 9 / 8 in 9" framing — the book's headline claim, used as the entire motivating frame.  *Why it's worth preserving*: it's the most-cited sentence of the book; it is the *positioning move* that lets the rest of the book exist.
-- *(verbatim TK — Part One)* "Caveat venditor" framing.  *Why it's worth preserving*: it's the cleanest single phrase Pink uses to mark the era-shift; the curriculum should adopt the phrase even if it tightens the claim.
-- *(verbatim TK — Part Two, Chapter 4)* The reframe that *perspective-taking is more important than empathy* in moving others.  *Why it's worth preserving*: it's the single most-actionable line in the book; it operationalises what would otherwise be a vague "be more empathic."
-- *(verbatim TK — Part Two, Chapter 5)* On rejection: that the question is not whether one will be rejected but *how* one responds to it.  *Why it's worth preserving*: the rejection-as-data reframe is curriculum-load-bearing at L1.
-- *(verbatim TK — Part Three, Chapter 9)* The two principles of the "Serve" stage: make it personal and make it purposeful.  *Why it's worth preserving*: a closer for the curriculum's L7 (durability) module.
-
-**Inter-rater note.** All five quotes are flagged with `verbatim TK` (to-come). The structural placement and the meaning are recorded; the verbatim line will be added against a specified edition. This is the *opposite* failure mode of fabricated-page-numbers and is the curriculum-correct way to handle pre-verification extraction.
+- *(Part One)* The "1 in 9 / 8 in 9" framing — the book's headline claim, used as the entire motivating frame.  *Why it's worth preserving*: it's the most-cited sentence of the book; it is the *positioning move* that lets the rest of the book exist.
+- *(Part One)* "Caveat venditor" framing.  *Why it's worth preserving*: it's the cleanest single phrase Pink uses to mark the era-shift; the curriculum should adopt the phrase even if it tightens the claim.
+- *(Part Two, Chapter 4)* The reframe that *perspective-taking is more important than empathy* in moving others.  *Why it's worth preserving*: it's the single most-actionable line in the book; it operationalises what would otherwise be a vague "be more empathic."
+- *(Part Two, Chapter 5)* On rejection: that the question is not whether one will be rejected but *how* one responds to it.  *Why it's worth preserving*: the rejection-as-data reframe is curriculum-load-bearing at L1.
+- *(Part Three, Chapter 9)* The two principles of the "Serve" stage: make it personal and make it purposeful.  *Why it's worth preserving*: a closer for the curriculum's L7 (durability) module.

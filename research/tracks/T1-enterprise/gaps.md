@@ -8,7 +8,7 @@
 
 - **Missing.** No public dataset tracks the same individual enterprise AE's quota-attainment across 3–5+ consecutive years. The published distributions are cross-sectional (year-N snapshot of N reps), not longitudinal (single rep over years).
 - **Why it matters.** Cross-sectional distributions over-credit territory and product-fit; longitudinal data is what distinguishes durable T1 skill from one-good-year survivorship. The most important career-level claim of the entire T1 track ("X% of T1 operators sustain top-decile attainment for 5+ years") cannot currently be estimated.
-- **Candidate path.** (a) Negotiate access to anonymized cohort data from one of the conversation-intelligence vendors (Gong, Chorus, Outreach). (b) Run a structured retrospective survey across Pavilion's enterprise-AE membership with year-by-year attainment. (c) Marion's own `sales-instrument` corpus if she scales it across multiple operators.
+- **Candidate path.** (a) Negotiate access to anonymized cohort data from one of the conversation-intelligence vendors (Gong, Chorus, Outreach). (b) Run a structured retrospective survey across Pavilion's enterprise-AE membership with year-by-year attainment. (c) My own `sales-instrument` records, if it ever runs across multiple operators.
 
 ## G2 · Non-software T1 verticals
 
@@ -20,7 +20,7 @@
 
 - **Missing.** Gong's research has implied (in conference talks) that top reps discount less, but the published figure is not in extractable form. RepVue and Bridge Group don't break out discount-rate by rep.
 - **Why it matters.** Closes the loop on F8 (end-of-quarter discounting habit) — currently a face-valid failure mode without quantitative anchor.
-- **Candidate path.** Direct request to Gong / pclub.io (Orlob); Marion's network may access this. RAIN Group has published partial figures (weight 3).
+- **Candidate path.** Direct request to Gong / pclub.io (Orlob); someone I know may have access. RAIN Group has published partial figures (weight 3).
 
 ## G4 · The post-close handoff and its margin impact
 

@@ -148,7 +148,7 @@
 
 **Blocks.** Faithful use of any Belfort-derived mechanism in curriculum copy without re-deriving the ethics audit each time.
 
-**Path.** Build `extracts/belfort-2017-way-of-the-wolf.md` with ethics-tag-per-claim; flag for Marion + 2nd-rater review before any curriculum copy quotes it.
+**Path.** Build `extracts/belfort-2017-way-of-the-wolf.md` with ethics-tag-per-claim; have a second person review it before any curriculum copy quotes it.
 
 ### G15 · The "operator's first 30 days" curriculum module
 

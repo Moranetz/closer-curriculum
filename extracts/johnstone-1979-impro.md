@@ -112,8 +112,8 @@ For each named claim, page references are intentionally omitted because this ext
 
 ## 7. Quotes
 
-Verbatim quotes are deferred to inter-rater review against a specified edition (Faber 1979 / Methuen 1981 / Routledge 1987 paginations differ). The five quote slots are reserved for: (i) Johnstone's definition of status; (ii) the "preferred status" passage; (iii) the high-body-low-status leak example; (iv) the "spontaneity is killed by schooling" passage; (v) the "status specialist" passage. Marion or inter-rater fills these with verified page numbers before this extraction moves from `status: draft` to `status: reviewed`.
+No quotes yet: I haven't checked the wording against the book. I'd quote five passages: Johnstone's definition of status, the "preferred status" passage, the high-body-low-status leak example, the passage on schooling and spontaneity, and the one on status specialists.
 
 ---
 
-*Schema-compliance note. Per the original plan §10, this extraction does not invent page numbers. Section-level references are used in the interim; the §7 quotes block is reserved but unfilled rather than fabricated.*
+*No page numbers, for the same reason. References are by section.*

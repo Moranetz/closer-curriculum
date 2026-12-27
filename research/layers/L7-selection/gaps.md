@@ -17,8 +17,8 @@
 - **G7 · ZS Associates research on sales-comp structures.** Industry consulting research; partial bibliography presence; not extracted.
 - **G8 · Lazear and Murphy / Topel labor-economics on commission-based income concentration.** Academic L7 grounding; bibliography references.
 - **G9 · Glassdoor / Levels.fyi / Blind comp-data scrapes.** Public sources; self-selected-respondent caveat. Worth structured snapshot at minimum.
-- **G10 · `mcmahon-meddicc-2020.md` extracted by T1 agent.** Shared L7 relevance — MEDDPICC's role-and-power qualification is itself L7 work at the deal level. Cross-link.
-- **G11 · `kazanjy-2018-founding-sales.md` extracted by T2 agent.** Founder-led selection-of-first-hire is L7 work; cross-link.
+- **G10 · `mcmahon-meddicc-2020.md` sits under T1.** Shared L7 relevance — MEDDPICC's role-and-power qualification is itself L7 work at the deal level. Cross-link.
+- **G11 · `kazanjy-2018-founding-sales.md` sits under T2.** Founder-led selection-of-first-hire is L7 work; cross-link.
 
 ## Gaps in mechanism coverage
 

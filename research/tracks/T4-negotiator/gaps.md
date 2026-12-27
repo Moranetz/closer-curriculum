@@ -18,13 +18,13 @@
 - **Gap.** The three popular doctrines (Voss tactical-empathy / Ury principled / Camp Start-With-No) have *philosophical* conflicts but no published commercial outcome data comparing them.
 - **Why it matters.** P3 and P4 are in direct philosophical conflict; the curriculum has to pick a default or articulate the contextual switching rule. Picking without data is folklore-tier.
 - **What closing it would require.** Either an RCT (unrealistic) or a structured retrospective on matched commercial cohorts trained in each system. Black Swan Group and Camp Negotiations both keep client outcome data; both are commercial entities with incentive to withhold.
-- **Risk if open.** Curriculum picks based on Marion's preference rather than evidence.
+- **Risk if open.** Curriculum picks based on my preference rather than evidence.
 
 ## G3. Sovereign-debt and M&A sub-domains are under-extracted
 
 - **Gap.** No formal extracts of Buchheit's *How to Negotiate Eurocurrency Loan Agreements* or any M&A-banker primary source were created in this pass; only `top-performers.md` references.
 - **Why it matters.** These are the highest-stakes T4 exemplars and the ones with the cleanest *structural* match to enterprise selling. Their absence as extracts means their mechanisms enter the curriculum only via secondary characterization.
-- **What closing it would require.** Two more extracts: Buchheit 1995/2000 (chapter-level, no fabricated page numbers); Cohan 2007 *The Last Tycoons* as a Lazard-corpus secondary source. Plus at least one current M&A banker interview (gated).
+- **What closing it would require.** Two more extracts: Buchheit 1995/2000 (by chapter); Cohan 2007 *The Last Tycoons* as a Lazard-corpus secondary source. Plus at least one current M&A banker interview (gated).
 - **Risk if open.** T4's strongest transfer cases (M&A, sovereign-debt) become the *least* present in curriculum substrate.
 
 ## G4. No empirical calibration of concession schedules
@@ -51,7 +51,7 @@
 ## G7. Cultural / cross-national variation untouched
 
 - **Gap.** All T4 exemplars cited are US/UK-anglophone. Sovereign-debt is the partial exception (works with non-US counterparties), but the *teaching* is in English-language law.
-- **Why it matters.** Marion's eventual operators will negotiate cross-culturally. Patterns P2, P4, P6 have *known* cultural-calibration issues (mirror reads differently in high-context cultures; accusation audit lands differently with East-Asian counterparties; calibrated questions read as evasive in cultures where direct answers are expected).
+- **Why it matters.** Anyone who takes this will negotiate cross-culturally. Patterns P2, P4, P6 have *known* cultural-calibration issues (mirror reads differently in high-context cultures; accusation audit lands differently with East-Asian counterparties; calibrated questions read as evasive in cultures where direct answers are expected).
 - **What closing it would require.** At least one extract from the cross-cultural negotiation literature (Brett, *Negotiating Globally*; Gelfand on tight/loose cultures).
 - **Risk if open.** Curriculum ships Anglo-default doctrine and re-invents the wheel when applied internationally.
 

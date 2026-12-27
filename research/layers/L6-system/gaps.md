@@ -29,7 +29,7 @@
 
 ## Process gaps
 
-- **G13 · No `sales-instrument` cross-reference.** Marion's own `sales-instrument` repo is the L6 calibration data source she's building; current L6 doesn't yet name it as Phase-C dependency.
+- **G13 · No `sales-instrument` cross-reference.** The `sales-instrument` repo was meant to supply L6's calibration data. It has none yet, and L6 doesn't say so.
 - **G14 · No inter-rater pass on L6 yet.**
 - **G15 · Bibliography under-weights manager-level system literature.** Sales-rep system literature is well-represented; manager-system (territory design, quota-setting, comp-design) is thinner.
 

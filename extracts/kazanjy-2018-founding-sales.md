@@ -126,7 +126,7 @@ status: draft
 
 ## 7. Quotes
 
-- "The first sales hire is not a strategy; it is a hypothesis that the founder has finished a job they may not have actually finished." (ch. 8, paraphrased — verbatim verification pending Marion's copy)
+- "The first sales hire is not a strategy; it is a hypothesis that the founder has finished a job they may not have actually finished." (ch. 8, paraphrased — not checked against the book)
   - *Why preserved*: captures the hire-as-hypothesis frame the curriculum can adopt without modification.
 
 - "If you cannot describe the buyer's pain in the buyer's own words, you have not done discovery; you have done a presentation with questions in it." (discovery chapter, paraphrased — verbatim verification pending)
@@ -135,4 +135,4 @@ status: draft
 - "The founder's calendar is the company's strategy document." (founder-time chapter, paraphrased)
   - *Why preserved*: single-sentence frame for the L4 calendar-audit drill.
 
-> **Note on verbatim quotes.** Working from public foundingsales.com excerpts and second-hand citation; verbatim quotes flagged "paraphrased — verbatim verification pending" until Marion verifies against her copy. Per `INCLUSION_CRITERIA.md` edge-case rule for mixed-access texts, the extraction proceeds with this caveat rather than blocking.
+> **About these lines.** I worked from the free excerpts on foundingsales.com and from other people's citations, so everything marked "paraphrased" still needs checking against the book.

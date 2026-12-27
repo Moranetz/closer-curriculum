@@ -129,7 +129,7 @@ Optional aggregated form (for curriculum's own audit): the student can submit an
 
 ## 5 · `sales-instrument` parity
 
-Marion's `sales-instrument` repo is the reference architecture. The schema here generalizes it:
+The `sales-instrument` repo is the reference architecture. The schema here generalizes it:
 
 | `sales-instrument` field | This ledger field | Notes |
 |---|---|---|

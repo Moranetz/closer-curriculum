@@ -1,6 +1,6 @@
 # T5 — Top Performers (Research-Operator Track)
 
-> The named operators whose top-decile income derives from selling *the act of selling rigorously* — not from quota carry, but from authorship, speaking, consulting, frameworks, and training. Marion (Closer Foundation) is the user-zero case.
+> The named operators whose top-decile income derives from selling *the act of selling rigorously* — not from quota carry, but from authorship, speaking, consulting, frameworks, and training.
 
 **Status:** v0.1 draft — drafted 2026-05-12. Inter-rater pending.
 
@@ -50,7 +50,7 @@
 - **Business-model pipeline.** Trade book → speaking circuit (six-figure keynote fees publicly reported via speaker-bureau listings) → workshop business → podcast → masterclass → next book.
 - **Income tier.** Top-decile. Royalty + keynote stack dominant; Pink is the canonical example of *the translator role* — someone who never claims original research, but whose ability to synthesise drives the income.
 - **Tag set unique to this row.** `publication-bias-candidate` (Pink synthesises published findings; the underlying base-rate of replication failure transfers in), `author-also-practitioner` (sells the act of selling about selling), `single-domain-extrapolation` ("everyone is in sales now" is itself a contested claim).
-- **Why this row matters.** Demonstrates that a T5 operator does not need original research, *only* the ability to synthesise it credibly. This is the most accessible variant of the track and the closest mirror to Marion's Closer Foundation positioning.
+- **Why this row matters.** Demonstrates that a T5 operator does not need original research, *only* the ability to synthesise it credibly. This is the most accessible variant of the track.
 
 ## 6. Anthony Iannarino
 

@@ -59,7 +59,6 @@ Royalty-only path almost never reaches Tier 3. The exception is a runaway crosso
 | Translator-journalist (Pink-pattern) | ~3–5 years post-book | ~8–12 years | No pre-built credential; ramp is paid by serial book releases (one every 3–5 years) and accumulating speaking inventory. |
 | Practitioner-corpus (Iannarino-pattern) | ~8–15 years from start of corpus | ~15–20+ years | Slowest ramp; relies on compounding through consistent daily publication for over a decade. |
 
-**Marion's positioning.** Closer Foundation's research-program shape (Atlas + Detector + Sparring + delta-mechanics + sales-instrument; 5-repo program per the memory) maps closest to the **academic-origin pattern** in structure (rigorous-evidence body precedes any trade book), but with **operator-exit ramp speed** because the audience build is happening in parallel via LinkedIn / GitHub. This is a *hybrid path*; the curriculum should not assume it reproduces the canonical 20-year academic ramp.
 
 ---
 

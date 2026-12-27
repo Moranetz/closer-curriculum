@@ -52,7 +52,7 @@
 
 | source_id | Title | Author | Year | Venue | Annotation |
 |---|---|---|---|---|---|
-| chastain-1990-acting-onstage | *Acting Onstage and Off* | Robert Barton | 1990 (rev. ed.) | Wadsworth | Undergraduate acting textbook; useful for vocabulary on physical centering, breath, and projection in performance contexts. Marion-verifiable but no comparison data. |
+| chastain-1990-acting-onstage | *Acting Onstage and Off* | Robert Barton | 1990 (rev. ed.) | Wadsworth | Undergraduate acting textbook; useful for vocabulary on physical centering, breath, and projection in performance contexts. I can check it, but it has no comparison data. |
 | brown-1989-physical-actor | *Physical Actor* | Lorna Marshall | 2001 | Routledge | Body-as-instrument vocabulary. Used by some sales-coaching programs (un-cited). Layer-2 vocabulary candidate only. |
 
 ---
